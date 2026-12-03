@@ -1,0 +1,9 @@
+{
+  "game": "JetBike Jousting",
+  "commit": "6de7611",
+  "subject": "Infinite 8 scores the joust's way: landed blows score their zone (helm 3 / torso 2 / shield 1), an unseating adds 3; first team to 120",
+  "build": 1796259501864,
+  "gate": "joust + modes passed",
+  "released": "2026-12-03T00:58:22.536Z",
+  "url": "https://n8cox.github.io/jetbike-play/"
+}
