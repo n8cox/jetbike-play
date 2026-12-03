@@ -1,9 +1,9 @@
 {
   "game": "JetBike Jousting",
-  "commit": "6510d3c",
-  "subject": "Journey scores a challenge the joust's way: landed blows score their zone, the pass goes to the higher score (10 $im$ a point); an unseating still decides it",
-  "build": 1796267533495,
+  "commit": "57fda45",
+  "subject": "QA build: controllers (iPad / Steam Deck / desktop), install to the home screen, opt-in tester telemetry + feedback",
+  "build": 1796340794517,
   "gate": "joust + modes passed",
-  "released": "2026-12-03T03:12:19.999Z",
+  "released": "2026-12-03T23:33:14.606Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
