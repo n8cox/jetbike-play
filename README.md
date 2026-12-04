@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `57fda45` (build 1796340794517), 2026-12-03: QA build: controllers (iPad / Steam Deck / desktop), install to the home screen, opt-in tester telemetry + feedback
+This repository holds only the built game. Release `9b0b81c` (build 1796344969540), 2026-12-04: QA: the telemetry collector is live (endpoint.txt)
