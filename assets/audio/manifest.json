@@ -251,7 +251,7 @@
     "hit_body_4.mp3"
    ],
    "bus": "sfx",
-   "lufs": -13.9
+   "lufs": -21.6
   },
   "hit_shield": {
    "files": [
@@ -260,7 +260,7 @@
     "hit_shield_3.mp3"
    ],
    "bus": "sfx",
-   "lufs": -13.6
+   "lufs": -22.2
   },
   "hit_helm": {
    "files": [
@@ -269,7 +269,7 @@
     "hit_helm_3.mp3"
    ],
    "bus": "sfx",
-   "lufs": -21.6
+   "lufs": -23.9
   },
   "hit_sub": {
    "files": [
@@ -277,7 +277,7 @@
     "hit_sub_2.mp3"
    ],
    "bus": "sfx",
-   "lufs": -8.6
+   "lufs": -24.7
   },
   "hit_splinter": {
    "files": [
@@ -295,7 +295,7 @@
     "hit_tail_3.mp3"
    ],
    "bus": "sfx",
-   "lufs": -18.1
+   "lufs": -28.5
   }
  },
  "bpm": 76

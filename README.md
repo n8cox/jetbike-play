@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `1435bd9` (build 1796380615035), 2026-12-04: Audio: the blow, derived from physics and punched up — no longer basic and hollow
+This repository holds only the built game. Release `79b6c2a` (build 1796405671566), 2026-12-04: Revert "Rock kit: modelled sandstone pieces replace the primitive mesas"

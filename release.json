@@ -1,9 +1,9 @@
 {
   "game": "JetBike Jousting",
-  "commit": "1435bd9",
-  "subject": "Audio: the blow, derived from physics and punched up — no longer basic and hollow",
-  "build": 1796380615035,
+  "commit": "79b6c2a",
+  "subject": "Revert \"Rock kit: modelled sandstone pieces replace the primitive mesas\"",
+  "build": 1796405671566,
   "gate": "joust + modes passed",
-  "released": "2026-12-04T10:36:55.215Z",
+  "released": "2026-12-04T17:34:31.675Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
