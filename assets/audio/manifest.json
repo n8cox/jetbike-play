@@ -17,7 +17,7 @@
     "lance_break_4.mp3"
    ],
    "bus": "sfx",
-   "lufs": -22.9
+   "lufs": -22.8
   },
   "armor_hit": {
    "files": [
@@ -26,7 +26,7 @@
     "armor_hit_3.mp3"
    ],
    "bus": "sfx",
-   "lufs": -18.9
+   "lufs": -20.3
   },
   "clang": {
    "files": [
@@ -232,6 +232,70 @@
    "bus": "sfx",
    "loop": 4.0,
    "lufs": -18.7
+  },
+  "hit_crack": {
+   "files": [
+    "hit_crack_1.mp3",
+    "hit_crack_2.mp3",
+    "hit_crack_3.mp3",
+    "hit_crack_4.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -26.3
+  },
+  "hit_body": {
+   "files": [
+    "hit_body_1.mp3",
+    "hit_body_2.mp3",
+    "hit_body_3.mp3",
+    "hit_body_4.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -13.9
+  },
+  "hit_shield": {
+   "files": [
+    "hit_shield_1.mp3",
+    "hit_shield_2.mp3",
+    "hit_shield_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -13.6
+  },
+  "hit_helm": {
+   "files": [
+    "hit_helm_1.mp3",
+    "hit_helm_2.mp3",
+    "hit_helm_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -21.6
+  },
+  "hit_sub": {
+   "files": [
+    "hit_sub_1.mp3",
+    "hit_sub_2.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -8.6
+  },
+  "hit_splinter": {
+   "files": [
+    "hit_splinter_1.mp3",
+    "hit_splinter_2.mp3",
+    "hit_splinter_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -27.3
+  },
+  "hit_tail": {
+   "files": [
+    "hit_tail_1.mp3",
+    "hit_tail_2.mp3",
+    "hit_tail_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -18.1
   }
  },
  "bpm": 76

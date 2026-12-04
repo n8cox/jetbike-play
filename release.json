@@ -1,9 +1,9 @@
 {
   "game": "JetBike Jousting",
-  "commit": "f7deada",
-  "subject": "Rock pipeline: pick the concept with the cleanest frame (a horizon becomes floating plates in Hunyuan3D)",
-  "build": 1796377831498,
+  "commit": "1435bd9",
+  "subject": "Audio: the blow, derived from physics and punched up — no longer basic and hollow",
+  "build": 1796380615035,
   "gate": "joust + modes passed",
-  "released": "2026-12-04T09:50:31.635Z",
+  "released": "2026-12-04T10:36:55.215Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

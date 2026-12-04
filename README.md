@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `f7deada` (build 1796377831498), 2026-12-04: Rock pipeline: pick the concept with the cleanest frame (a horizon becomes floating plates in Hunyuan3D)
+This repository holds only the built game. Release `1435bd9` (build 1796380615035), 2026-12-04: Audio: the blow, derived from physics and punched up — no longer basic and hollow
