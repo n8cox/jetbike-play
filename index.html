@@ -40,7 +40,7 @@
     #verdict span:empty { display: none; }
     #verdict.pop b, #verdict.pop span { animation: pop 1.5s ease-out forwards; }   /* the verdict stays up through the slowed blow (about 1.1 s), then goes */
     @keyframes pop { 0% { transform: scale(1.7); opacity: 1; } 15% { transform: scale(1); } 75% { opacity: 1; } 100% { opacity: 0; } }
-    #boost { position: absolute; right: 32px; bottom: 44px; width: 108px; height: 108px; border-radius: 50%;
+    #boost { position: absolute; right: calc(32px + env(safe-area-inset-right)); bottom: calc(44px + env(safe-area-inset-bottom)); width: 108px; height: 108px; border-radius: 50%;
       border: 5px solid var(--ink); background: radial-gradient(#ffb15a, var(--orange)); color: #fff;
       font-weight: 900; font-size: 20px; display: grid; place-items: center; padding-top: 18px; box-sizing: border-box; box-shadow: 4px 4px 0 var(--ink); }
     #boost.held { transform: scale(.92); background: radial-gradient(#fff3c4, #ffb15a); }
@@ -78,13 +78,15 @@
     .demo-toggle input:checked + .box { background: #ffd34d; }
     .demo-toggle input:checked + .box::after { content: ""; position: absolute; left: 6px; top: 1px; width: 6px; height: 12px; border: solid #0b0806; border-width: 0 4px 4px 0; transform: rotate(45deg); }
     /* the speedo (11-29): between the thumbs, gold Bangers on ink (ART_STANDARDS §5), hot ember while boosting or slinging */
-    #speedo { position: absolute; left: 50%; transform: translateX(-50%) skewX(-8deg); bottom: calc(58px + env(safe-area-inset-bottom)); text-align: center; pointer-events: none; color: #ffd34d; line-height: .9; }
+    /* 12-03 Nathan: the HUD is one cluster, lower right, on every device — [speed] [COUCH] [BOOST], centres on one line */
+    #speedo { position: absolute; right: calc(266px + env(safe-area-inset-right)); transform: skewX(-8deg); bottom: calc(58px + env(safe-area-inset-bottom)); text-align: center; pointer-events: none; color: #ffd34d; line-height: .9; }
     #speedo b { display: block; font: 400 40px Bangers, sans-serif; letter-spacing: .02em; }
     #speedo small { display: block; font: 400 14px Bangers, sans-serif; letter-spacing: .14em; color: #f4ead8; }
     #speedo span { display: block; margin-top: 3px; font: 700 13px "Trebuchet MS", system-ui, sans-serif; color: #f4ead8; -webkit-text-stroke: 0; text-shadow: 1px 1px 0 #0b0806, -1px -1px 0 #0b0806, 1px -1px 0 #0b0806, -1px 1px 0 #0b0806; }
     #speedo.hot b { color: #ff7a1a; }
-    #lance { position: absolute; left: 32px; bottom: calc(44px + env(safe-area-inset-bottom)); width: 108px; height: 108px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 400 24px Bangers, sans-serif; letter-spacing: .06em; color: #fff; background: radial-gradient(circle at 35% 30%, #ff9cc6, #c2386f 70%); border: 5px solid #0b0806; box-shadow: 0 5px 0 #0b0806, inset 0 -6px 0 rgba(0,0,0,.25); pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; }
+    #lance { position: absolute; right: calc(156px + env(safe-area-inset-right)); bottom: calc(52px + env(safe-area-inset-bottom)); width: 92px; height: 92px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 400 24px Bangers, sans-serif; letter-spacing: .06em; color: #fff; background: radial-gradient(circle at 35% 30%, #8ff4ff, #0f93ad 72%); text-shadow: 0 2px 0 #0b0806, 2px 0 0 #0b0806, -2px 0 0 #0b0806, 0 -2px 0 #0b0806; border: 5px solid #0b0806; box-shadow: 0 5px 0 #0b0806, inset 0 -6px 0 rgba(0,0,0,.25); pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; }
     #lance:active { transform: scale(.92); }
+    #lance.on { transform: translateY(4px); box-shadow: 0 1px 0 #0b0806, inset 0 6px 0 rgba(0,0,0,.25), 0 0 0 5px #0b0806, 0 0 0 10px #8ff4ff; }   /* locked down: pressed in, a teal ring */
     #marker { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; transform: rotate(45deg);
       border: 4px solid #fff; outline: 3px solid var(--ink); pointer-events: none; }
     #marker.on { border-color: var(--good); }
@@ -151,12 +153,17 @@
     /* CONTROLLERS (gamepad.ts): the focused menu button, and the pad's own button names on the HUD while a pad drives */
     .padfocus { outline: 5px solid #ffd34d !important; outline-offset: 3px; box-shadow: 0 0 0 9px rgba(11,8,6,.85), 0 0 26px 10px rgba(255,211,77,.55) !important; z-index: 5; position: relative; }
     #lance.padfocus, #boost.padfocus { position: absolute; }
+    /* 12-03 Nathan: both action buttons semi-transparent, so the track reads through them; solid while pressed or locked */
+    #lance, #boost { opacity: .6; transition: opacity .12s; }
+  /* 12-03 Nathan: "make all of the map hud elements semi-transparent as well" (Infinite 8 + Out of Town minimaps) */
+  #i8map, #jtrace { opacity: .6; }
+    #lance:active, #lance.on, #boost:active, #boost.held { opacity: .95; }
     html.qa #b-demo-wrap, html.qa #b-auto-wrap { display: none !important; }
     .padglyph { display: none; position: absolute; left: 50%; top: -34px; transform: translateX(-50%); white-space: nowrap; z-index: 3; -webkit-text-stroke: 0;
       font: 400 17px Bangers, sans-serif; letter-spacing: .05em; color: #ffd34d; background: #0b0806; padding: 2px 9px; border-radius: 9px; pointer-events: none; }
     html.pad .padglyph { display: block; }
   </style>
-  <script type="module" crossorigin src="./assets/index-BBtdzr42.js"></script>
+  <script type="module" crossorigin src="./assets/index-PWGnQs4k.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-ChcqrqXs.css">
 </head>
 <body>

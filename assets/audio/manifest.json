@@ -1,0 +1,238 @@
+{
+ "v": 1,
+ "sounds": {
+  "burner": {
+   "files": [
+    "burner.mp3"
+   ],
+   "bus": "sfx",
+   "loop": 2.0,
+   "lufs": -9.3
+  },
+  "lance_break": {
+   "files": [
+    "lance_break_1.mp3",
+    "lance_break_2.mp3",
+    "lance_break_3.mp3",
+    "lance_break_4.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -21.7
+  },
+  "armor_hit": {
+   "files": [
+    "armor_hit_1.mp3",
+    "armor_hit_2.mp3",
+    "armor_hit_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -18.9
+  },
+  "clang": {
+   "files": [
+    "clang_1.mp3",
+    "clang_2.mp3",
+    "clang_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -14.7
+  },
+  "knock": {
+   "files": [
+    "knock_1.mp3",
+    "knock_2.mp3",
+    "knock_3.mp3",
+    "knock_4.mp3",
+    "knock_5.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -21.9
+  },
+  "arc": {
+   "files": [
+    "arc.mp3"
+   ],
+   "bus": "sfx",
+   "loop": 2.0,
+   "lufs": -18.5
+  },
+  "tap": {
+   "files": [
+    "tap_1.mp3",
+    "tap_2.mp3"
+   ],
+   "bus": "ui",
+   "lufs": -25.5
+  },
+  "boost_ignite": {
+   "files": [
+    "boost_ignite_1.mp3",
+    "boost_ignite_2.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -10.6
+  },
+  "wind": {
+   "files": [
+    "wind.mp3"
+   ],
+   "bus": "amb",
+   "loop": 8.0,
+   "lufs": -18.8
+  },
+  "passby": {
+   "files": [
+    "passby_1.mp3",
+    "passby_2.mp3"
+   ],
+   "bus": "sfx",
+   "center": 1.0,
+   "lufs": -16.5
+  },
+  "body_hit": {
+   "files": [
+    "body_hit_1.mp3",
+    "body_hit_2.mp3",
+    "body_hit_3.mp3",
+    "body_hit_4.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -18.7
+  },
+  "scrape": {
+   "files": [
+    "scrape_1.mp3",
+    "scrape_2.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -15.4
+  },
+  "crowd_bed": {
+   "files": [
+    "crowd_bed.mp3"
+   ],
+   "bus": "amb",
+   "loop": 8.0,
+   "lufs": -18.8
+  },
+  "cheer_small": {
+   "files": [
+    "cheer_small_1.mp3",
+    "cheer_small_2.mp3"
+   ],
+   "bus": "amb",
+   "lufs": -14.5
+  },
+  "cheer_big": {
+   "files": [
+    "cheer_big_1.mp3",
+    "cheer_big_2.mp3"
+   ],
+   "bus": "amb",
+   "lufs": -14.3
+  },
+  "ooh": {
+   "files": [
+    "ooh.mp3"
+   ],
+   "bus": "amb",
+   "lufs": -14.4
+  },
+  "airhorn": {
+   "files": [
+    "airhorn.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -8.1
+  },
+  "ding": {
+   "files": [
+    "ding.mp3"
+   ],
+   "bus": "ui",
+   "lufs": -8.2
+  },
+  "wall_up": {
+   "files": [
+    "wall_up.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -19.6
+  },
+  "tether": {
+   "files": [
+    "tether.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -21.2
+  },
+  "release": {
+   "files": [
+    "release.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -19.8
+  },
+  "snap": {
+   "files": [
+    "snap_1.mp3",
+    "snap_2.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -22.5
+  },
+  "sting_hit": {
+   "files": [
+    "sting_hit.mp3"
+   ],
+   "bus": "music",
+   "lufs": -17.2
+  },
+  "sting_unhorse": {
+   "files": [
+    "sting_unhorse.mp3"
+   ],
+   "bus": "music",
+   "lufs": -13.7
+  },
+  "sting_win": {
+   "files": [
+    "sting_win.mp3"
+   ],
+   "bus": "music",
+   "lufs": -11.6
+  },
+  "sting_lose": {
+   "files": [
+    "sting_lose.mp3"
+   ],
+   "bus": "music",
+   "lufs": -10.1
+  },
+  "mus_song": {
+   "files": [
+    "mus_song.mp3"
+   ],
+   "bus": "music",
+   "loop": 75.78947368421052,
+   "lufs": -9.9
+  },
+  "jet_whine": {
+   "files": [
+    "jet_whine.mp3"
+   ],
+   "bus": "sfx",
+   "loop": 2.0,
+   "lufs": -9.7
+  },
+  "jet_roar": {
+   "files": [
+    "jet_roar.mp3"
+   ],
+   "bus": "sfx",
+   "loop": 4.0,
+   "lufs": -18.7
+  }
+ },
+ "bpm": 76
+}

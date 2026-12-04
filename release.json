@@ -1,9 +1,9 @@
 {
   "game": "JetBike Jousting",
-  "commit": "9b0b81c",
-  "subject": "QA: the telemetry collector is live (endpoint.txt)",
-  "build": 1796344969540,
+  "commit": "3477301",
+  "subject": "Terrain: architecture note + rock-kit tools (WIP; the kit is not placed yet)",
+  "build": 1796370064700,
   "gate": "joust + modes passed",
-  "released": "2026-12-04T00:42:49.628Z",
+  "released": "2026-12-04T07:41:04.824Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `9b0b81c` (build 1796344969540), 2026-12-04: QA: the telemetry collector is live (endpoint.txt)
+This repository holds only the built game. Release `3477301` (build 1796370064700), 2026-12-04: Terrain: architecture note + rock-kit tools (WIP; the kit is not placed yet)
