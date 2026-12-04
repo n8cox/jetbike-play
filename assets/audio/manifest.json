@@ -17,7 +17,7 @@
     "lance_break_4.mp3"
    ],
    "bus": "sfx",
-   "lufs": -21.7
+   "lufs": -22.9
   },
   "armor_hit": {
    "files": [
@@ -46,7 +46,7 @@
     "knock_5.mp3"
    ],
    "bus": "sfx",
-   "lufs": -21.9
+   "lufs": -21.8
   },
   "arc": {
    "files": [
@@ -97,7 +97,7 @@
     "body_hit_4.mp3"
    ],
    "bus": "sfx",
-   "lufs": -18.7
+   "lufs": -19.3
   },
   "scrape": {
    "files": [
@@ -179,7 +179,7 @@
     "snap_2.mp3"
    ],
    "bus": "sfx",
-   "lufs": -22.5
+   "lufs": -21.2
   },
   "sting_hit": {
    "files": [
