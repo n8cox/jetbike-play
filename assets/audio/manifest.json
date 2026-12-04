@@ -200,7 +200,7 @@
     "sting_win.mp3"
    ],
    "bus": "music",
-   "lufs": -11.6
+   "lufs": -12.7
   },
   "sting_lose": {
    "files": [
@@ -214,8 +214,8 @@
     "mus_song.mp3"
    ],
    "bus": "music",
-   "loop": 75.78947368421052,
-   "lufs": -9.9
+   "loop": 66.20689655172414,
+   "lufs": -11.9
   },
   "jet_whine": {
    "files": [
@@ -296,7 +296,16 @@
    ],
    "bus": "sfx",
    "lufs": -28.5
+  },
+  "hit_shear": {
+   "files": [
+    "hit_shear_1.mp3",
+    "hit_shear_2.mp3",
+    "hit_shear_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -15.0
   }
  },
- "bpm": 76
+ "bpm": 116
 }

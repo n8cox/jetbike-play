@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `79b6c2a` (build 1796405671566), 2026-12-04: Revert "Rock kit: modelled sandstone pieces replace the primitive mesas"
+This repository holds only the built game. Release `3c0068d` (build 1796413387473), 2026-12-04: Merge audio-jet: FNL-style score, shearing-metal impact

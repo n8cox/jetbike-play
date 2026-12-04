@@ -1,9 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "commit": "79b6c2a",
-  "subject": "Revert \"Rock kit: modelled sandstone pieces replace the primitive mesas\"",
-  "build": 1796405671566,
+  "version": "v0.9.285",
+  "commit": "3c0068d",
+  "subject": "Merge audio-jet: FNL-style score, shearing-metal impact",
+  "build": 1796413387473,
+  "releases": 9,
+  "builds": 285,
+  "iterations": 640,
+  "manHours": 225,
+  "sittings": 93,
+  "tokens": {
+    "total": 4049665068,
+    "output": 10222593,
+    "since": "2026-11-14"
+  },
   "gate": "joust + modes passed",
-  "released": "2026-12-04T17:34:31.675Z",
+  "released": "2026-12-04T19:43:07.805Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
