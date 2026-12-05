@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.9.285",
-  "commit": "3c0068d",
-  "subject": "Merge audio-jet: FNL-style score, shearing-metal impact",
-  "build": 1796413387473,
-  "releases": 9,
-  "builds": 285,
-  "iterations": 640,
-  "manHours": 225,
-  "sittings": 93,
+  "version": "v0.10.293",
+  "commit": "c6460a4",
+  "subject": "Music by scene: the garage keeps its song, the open modes play the GarageBand recording, the joust gets a conducted score",
+  "build": 1796434156431,
+  "releases": 10,
+  "builds": 293,
+  "iterations": 650,
+  "manHours": 227,
+  "sittings": 94,
   "tokens": {
-    "total": 4049665068,
-    "output": 10222593,
+    "total": 4100081554,
+    "output": 10456967,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-04T19:43:07.805Z",
+  "released": "2026-12-05T01:29:16.724Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

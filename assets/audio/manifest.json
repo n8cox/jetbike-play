@@ -304,7 +304,23 @@
     "hit_shear_3.mp3"
    ],
    "bus": "sfx",
-   "lufs": -15.0
+   "lufs": -19.6
+  },
+  "hit_steel": {
+   "files": [
+    "hit_steel_1.mp3",
+    "hit_steel_2.mp3",
+    "hit_steel_3.mp3"
+   ],
+   "bus": "sfx",
+   "lufs": -15.6
+  },
+  "mus_open": {
+   "files": [
+    "mus_open.mp3"
+   ],
+   "bus": "music",
+   "loop": 66.20689655172414
   }
  },
  "bpm": 116
