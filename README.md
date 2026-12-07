@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `f085beb` (build 1796672266807), 2026-12-07: The title's JOUST is a width, not a min-width: 82vw plus padding ran off the right of a 390 phone (QA suite layout audit)
+This repository holds only the built game. Release `e39ff25` (build 1796675706604), 2026-12-07: Live-site QA fixes: the tester build's 💬 FEEDBACK is an edge tab on a portrait phone (it sat on BUY and JOUST); bout telemetry posts to /__tel only on localhost (GitHub Pages answered 405, a console error a bout); ?qa plays the intro like the live build
