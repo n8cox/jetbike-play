@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.15.326",
-  "commit": "e39ff25",
-  "subject": "Live-site QA fixes: the tester build's 💬 FEEDBACK is an edge tab on a portrait phone (it sat on BUY and JOUST); bout telemetry posts to /__tel only on localhost (GitHub Pages answered 405, a console error a bout); ?qa plays the intro like the live build",
-  "build": 1796675706604,
-  "releases": 15,
-  "builds": 326,
-  "iterations": 697,
-  "manHours": 244,
+  "version": "v0.16.332",
+  "commit": "c6a038c",
+  "subject": "QA suite: LOW quality is a lower pixel ratio than HIGH, not exactly 1 — the measured quality ladder (8063043) renders a phone's LOW at 1.5",
+  "build": 1796683197611,
+  "releases": 16,
+  "builds": 332,
+  "iterations": 710,
+  "manHours": 247,
   "sittings": 100,
   "tokens": {
-    "total": 4367389430,
-    "output": 11261492,
+    "total": 4451999280,
+    "output": 11507606,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-07T20:35:06.835Z",
+  "released": "2026-12-07T22:39:57.949Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

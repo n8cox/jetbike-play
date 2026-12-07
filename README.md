@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `e39ff25` (build 1796675706604), 2026-12-07: Live-site QA fixes: the tester build's 💬 FEEDBACK is an edge tab on a portrait phone (it sat on BUY and JOUST); bout telemetry posts to /__tel only on localhost (GitHub Pages answered 405, a console error a bout); ?qa plays the intro like the live build
+This repository holds only the built game. Release `c6a038c` (build 1796683197611), 2026-12-07: QA suite: LOW quality is a lower pixel ratio than HIGH, not exactly 1 — the measured quality ladder (8063043) renders a phone's LOW at 1.5
