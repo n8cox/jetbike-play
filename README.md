@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `b960826` (build 1796639520447), 2026-12-07: QA tracker: QA-003 to QA-009 fixed (not released); queue empty
+This repository holds only the built game. Release `f085beb` (build 1796672266807), 2026-12-07: The title's JOUST is a width, not a min-width: 82vw plus padding ran off the right of a 390 phone (QA suite layout audit)

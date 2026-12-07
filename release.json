@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.13.320",
-  "commit": "b960826",
-  "subject": "QA tracker: QA-003 to QA-009 fixed (not released); queue empty",
-  "build": 1796639520447,
-  "releases": 13,
-  "builds": 320,
-  "iterations": 689,
-  "manHours": 242,
-  "sittings": 99,
+  "version": "v0.14.325",
+  "commit": "f085beb",
+  "subject": "The title's JOUST is a width, not a min-width: 82vw plus padding ran off the right of a 390 phone (QA suite layout audit)",
+  "build": 1796672266807,
+  "releases": 14,
+  "builds": 325,
+  "iterations": 696,
+  "manHours": 243,
+  "sittings": 100,
   "tokens": {
-    "total": 4312669605,
-    "output": 11125994,
+    "total": 4359435404,
+    "output": 11248722,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-07T10:32:00.682Z",
+  "released": "2026-12-07T19:37:47.134Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
