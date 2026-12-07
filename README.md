@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `c6a038c` (build 1796683197611), 2026-12-07: QA suite: LOW quality is a lower pixel ratio than HIGH, not exactly 1 — the measured quality ladder (8063043) renders a phone's LOW at 1.5
+This repository holds only the built game. Release `780b7a4` (build 1796685162719), 2026-12-07: QA-010: a JOUST while the last one is still loading no longer leaves its bikes and riders on the lists

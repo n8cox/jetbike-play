@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.16.332",
-  "commit": "c6a038c",
-  "subject": "QA suite: LOW quality is a lower pixel ratio than HIGH, not exactly 1 — the measured quality ladder (8063043) renders a phone's LOW at 1.5",
-  "build": 1796683197611,
-  "releases": 16,
+  "version": "v0.17.332",
+  "commit": "780b7a4",
+  "subject": "QA-010: a JOUST while the last one is still loading no longer leaves its bikes and riders on the lists",
+  "build": 1796685162719,
+  "releases": 17,
   "builds": 332,
-  "iterations": 710,
+  "iterations": 712,
   "manHours": 247,
   "sittings": 100,
   "tokens": {
-    "total": 4451999280,
-    "output": 11507606,
+    "total": 4455634283,
+    "output": 11511827,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-07T22:39:57.949Z",
+  "released": "2026-12-07T23:12:43.018Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
