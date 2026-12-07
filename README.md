@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `c6460a4` (build 1796434156431), 2026-12-05: Music by scene: the garage keeps its song, the open modes play the GarageBand recording, the joust gets a conducted score
+This repository holds only the built game. Release `2be64f0` (build 1796602319143), 2026-12-07: Infinite 8 AI: keeps off the walls of light, burns again, and meets head-on

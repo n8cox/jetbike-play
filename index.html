@@ -163,12 +163,39 @@
     .padglyph { display: none; position: absolute; left: 50%; top: -34px; transform: translateX(-50%); white-space: nowrap; z-index: 3; -webkit-text-stroke: 0;
       font: 400 17px Bangers, sans-serif; letter-spacing: .05em; color: #ffd34d; background: #0b0806; padding: 2px 9px; border-radius: 9px; pointer-events: none; }
     html.pad .padglyph { display: block; }
+    /* THE FINALE (bout.ts DRAMA): the result waits for the monument shot (#ui.held), then rises as a sheet from the bottom
+       (.sheet) clear of him; the bars close on the stop; the herald names him on the apex */
+    #ui.held > * { opacity: 0 !important; pointer-events: none !important; }
+    #ui.sheet > * { animation: finIn .5s ease-out both; }
+    #ui.sheet > .screen { top: auto; max-height: 40%; justify-content: flex-end; padding-top: 34px; animation: sheetUp .55s cubic-bezier(.2,.9,.3,1) both;
+      background: linear-gradient(to top, rgba(10,7,5,.94) 0%, rgba(10,7,5,.8) 70%, rgba(10,7,5,0) 100%); }
+    @keyframes sheetUp { from { transform: translateY(100%); } to { transform: none; } }
+    @keyframes finIn { from { opacity: 0; } to { opacity: 1; } }
+    .lbox { position: fixed; left: 0; right: 0; height: 6vh; background: #050302; pointer-events: none; transition: transform .45s cubic-bezier(.2,.9,.3,1); z-index: 1; }
+    .lbox.top { top: 0; transform: translateY(-100%); } .lbox.bot { bottom: 0; transform: translateY(100%); }
+    body[data-fin] #ui.held ~ .lbox { transform: none; }
+    /* THE INSTANT REPLAY (bout.ts REPLAY): the bars close, the HUD goes, a REPLAY bug in the corner, a white wipe on each cut */
+    body[data-replay] .lbox { transform: none; }
+    body[data-replay] #ui > * { opacity: 0 !important; pointer-events: none !important; }
+    #rptag { position: fixed; left: 16px; top: calc(6vh + 10px + env(safe-area-inset-top)); font: 400 28px Bangers, sans-serif; letter-spacing: .08em;
+      color: #ffd34d; pointer-events: none; z-index: 2; opacity: 0; transform: translateX(-12px) rotate(-3deg); transition: opacity .25s, transform .35s cubic-bezier(.2,.9,.3,1); }
+    #rptag::before { content: ""; display: inline-block; width: .42em; height: .42em; border-radius: 50%; background: #ff4b3a; margin-right: .3em; vertical-align: .12em; animation: rpdot 1s steps(2) infinite; }
+    @keyframes rpdot { 50% { opacity: 0; } }
+    body[data-replay] #rptag { opacity: 1; transform: rotate(-3deg); }
+    #rpflash { position: fixed; inset: 0; background: #fff8e8; opacity: 0; pointer-events: none; z-index: 3; }
+    #herald { position: fixed; left: 0; right: 0; top: calc(13vh + env(safe-area-inset-top)); text-align: center; pointer-events: none; z-index: 2;
+      font: 400 56px Bangers, sans-serif; letter-spacing: .1em; color: var(--gold); opacity: 0; transform: scale(1.25); transition: opacity .35s, transform .5s cubic-bezier(.2,1.4,.4,1); }
+    #herald small { display: block; font-size: 17px; letter-spacing: .3em; color: var(--paper); margin-top: 6px; }
+    body[data-fin=herald] #ui.held ~ #herald { opacity: 1; transform: rotate(-3deg); }
   </style>
-  <script type="module" crossorigin src="./assets/index-D7to9tJN.js"></script>
+  <script type="module" crossorigin src="./assets/index-RPmv6h8C.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-ChcqrqXs.css">
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="ui"></div>
+  <div class="lbox top"></div><div class="lbox bot"></div>
+  <div id="rptag" class="ink">REPLAY</div><div id="rpflash"></div>
+  <div id="herald" class="ink">CHAMPION<small>OF THE LISTS</small></div>
 </body>
 </html>
