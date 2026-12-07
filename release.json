@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.11.309",
-  "commit": "2be64f0",
-  "subject": "Infinite 8 AI: keeps off the walls of light, burns again, and meets head-on",
-  "build": 1796602319143,
-  "releases": 11,
-  "builds": 309,
-  "iterations": 672,
-  "manHours": 236,
-  "sittings": 97,
+  "version": "v0.12.313",
+  "commit": "50c47ca",
+  "subject": "QA tracker: live playtest blocked — release not live after 3 h (still v0.11.309)",
+  "build": 1796626070319,
+  "releases": 12,
+  "builds": 313,
+  "iterations": 678,
+  "manHours": 238,
+  "sittings": 99,
   "tokens": {
-    "total": 4195969877,
-    "output": 10803142,
+    "total": 4264342269,
+    "output": 11011202,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-07T00:11:59.669Z",
+  "released": "2026-12-07T06:47:50.653Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
