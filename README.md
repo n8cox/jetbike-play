@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `50c47ca` (build 1796626070319), 2026-12-07: QA tracker: live playtest blocked — release not live after 3 h (still v0.11.309)
+This repository holds only the built game. Release `b960826` (build 1796639520447), 2026-12-07: QA tracker: QA-003 to QA-009 fixed (not released); queue empty

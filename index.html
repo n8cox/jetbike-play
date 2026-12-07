@@ -55,6 +55,9 @@
     #boost::before { content: "🔥"; position: absolute; top: 12px; font-size: 22px; -webkit-text-stroke: 0; }
     #boost.low::after { background: conic-gradient(#ff4d3a calc(var(--fuel) * 1%), rgba(20,16,12,.85) 0); }
     #fuel { display: none; }
+    /* QA-008 (12-07): in the open modes the shoulder lens keeps the rider right of centre on a tall screen, where the corner
+       BOOST sat on his bike; with no LANCE button there, it moves to the free bottom-left corner (portrait only) */
+    @media (orientation: portrait) { #boost.open-l { right: auto; left: calc(32px + env(safe-area-inset-left)); } }
     /* the timing joust: the strip, the grade call, the dodge button */
     #timing { position: absolute; left: 24px; right: 24px; bottom: calc(176px + env(safe-area-inset-bottom)); height: 22px; background: rgba(10,7,5,.78); border: 3px solid #0b0806; border-radius: 4px; transition: opacity .2s; pointer-events: none; }
     #timing u { position: absolute; top: 0; bottom: 0; text-decoration: none; }
@@ -181,8 +184,8 @@
       color: #ffd34d; pointer-events: none; z-index: 2; opacity: 0; transform: translateX(-12px) rotate(-3deg); transition: opacity .25s, transform .35s cubic-bezier(.2,.9,.3,1); }
     #rptag::before { content: ""; display: inline-block; width: .42em; height: .42em; border-radius: 50%; background: #ff4b3a; margin-right: .3em; vertical-align: .12em; animation: rpdot 1s steps(2) infinite; }
     @keyframes rpdot { 50% { opacity: 0; } }
-    #rptag small { display: block; font-size: 12px; letter-spacing: .2em; color: var(--paper, #f4ead5); opacity: 0; transition: opacity .4s 1.5s; }
-    body[data-replay] #rptag small { opacity: .75; }
+    #rptag small { display: block; font-size: 12px; letter-spacing: .2em; color: var(--paper, #f4ead5); opacity: 0; transition: opacity .3s; }
+    body[data-rpskip] #rptag small { opacity: .75; }   /* QA-006: only once a skip will be taken (main.ts replayPrompt) */
     body[data-replay] #rptag { opacity: 1; transform: rotate(-3deg); }
     #rpflash { position: fixed; inset: 0; background: #fff8e8; opacity: 0; pointer-events: none; z-index: 3; }
     #herald { position: fixed; left: 0; right: 0; top: calc(13vh + env(safe-area-inset-top)); text-align: center; pointer-events: none; z-index: 2;
@@ -190,14 +193,14 @@
     #herald small { display: block; font-size: 17px; letter-spacing: .3em; color: var(--paper); margin-top: 6px; }
     body[data-fin=herald] #ui.held ~ #herald { opacity: 1; transform: rotate(-3deg); }
   </style>
-  <script type="module" crossorigin src="./assets/index-D6dWuuMs.js"></script>
+  <script type="module" crossorigin src="./assets/index-By8_yiqp.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-ChcqrqXs.css">
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="ui"></div>
   <div class="lbox top"></div><div class="lbox bot"></div>
-  <div id="rptag" class="ink">REPLAY<small>TAP TO SKIP</small></div><div id="rpflash"></div>
+  <div id="rptag" class="ink">REPLAY<small></small></div><div id="rpflash"></div>
   <div id="herald" class="ink">CHAMPION<small>OF THE LISTS</small></div>
 </body>
 </html>
