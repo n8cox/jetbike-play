@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `048b581` (build 1796733046837), 2026-12-08: Merge the FTUE pass (Nathan 12-08: "Yes, merge and release")
+This repository holds only the built game. Release `1985196` (build 1796742806597), 2026-12-08: steward: QUIET means stalled mid-turn, not parked

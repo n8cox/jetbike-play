@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.19.344",
-  "commit": "048b581",
-  "subject": "Merge the FTUE pass (Nathan 12-08: \"Yes, merge and release\")",
-  "build": 1796733046837,
-  "releases": 19,
-  "builds": 344,
-  "iterations": 738,
-  "manHours": 250,
+  "version": "v0.20.346",
+  "commit": "1985196",
+  "subject": "steward: QUIET means stalled mid-turn, not parked",
+  "build": 1796742806597,
+  "releases": 20,
+  "builds": 346,
+  "iterations": 743,
+  "manHours": 252,
   "sittings": 102,
   "tokens": {
-    "total": 4630932694,
-    "output": 11929571,
+    "total": 4656328466,
+    "output": 11960177,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-08T12:30:47.297Z",
+  "released": "2026-12-08T15:13:26.972Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
