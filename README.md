@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `72d7dbd` (build 1796713261738), 2026-12-08: Worn helm and cuirass replace the stock armour under them instead of stacking on it
+This repository holds only the built game. Release `048b581` (build 1796733046837), 2026-12-08: Merge the FTUE pass (Nathan 12-08: "Yes, merge and release")
