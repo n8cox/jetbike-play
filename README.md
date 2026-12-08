@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `780b7a4` (build 1796685162719), 2026-12-07: QA-010: a JOUST while the last one is still loading no longer leaves its bikes and riders on the lists
+This repository holds only the built game. Release `72d7dbd` (build 1796713261738), 2026-12-08: Worn helm and cuirass replace the stock armour under them instead of stacking on it
