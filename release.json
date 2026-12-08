@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.20.346",
-  "commit": "1985196",
-  "subject": "steward: QUIET means stalled mid-turn, not parked",
-  "build": 1796742806597,
-  "releases": 20,
-  "builds": 346,
-  "iterations": 743,
-  "manHours": 252,
-  "sittings": 102,
+  "version": "v0.21.348",
+  "commit": "6a6f2b4",
+  "subject": "Ink pass scrubs NaN/inf before bloom — likely iPhone 15 black flashing (12-08)",
+  "build": 1796764598412,
+  "releases": 21,
+  "builds": 348,
+  "iterations": 745,
+  "manHours": 253,
+  "sittings": 103,
   "tokens": {
-    "total": 4656328466,
-    "output": 11960177,
+    "total": 4708362633,
+    "output": 12094812,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-08T15:13:26.972Z",
+  "released": "2026-12-08T21:16:39.274Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

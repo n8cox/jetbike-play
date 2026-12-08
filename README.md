@@ -48,4 +48,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `1985196` (build 1796742806597), 2026-12-08: steward: QUIET means stalled mid-turn, not parked
+This repository holds only the built game. Release `6a6f2b4` (build 1796764598412), 2026-12-08: Ink pass scrubs NaN/inf before bloom — likely iPhone 15 black flashing (12-08)
