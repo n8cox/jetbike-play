@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.25.364",
-  "commit": "c08b67f",
-  "subject": "release_play: gate check matches only node gate processes, not shell loops that wait on them",
-  "build": 1796848170679,
-  "releases": 25,
-  "builds": 364,
-  "iterations": 774,
-  "manHours": 262,
+  "version": "v0.26.370",
+  "commit": "5d79b6d",
+  "subject": "Merge remote-tracking branch 'origin/qa017-garage'",
+  "build": 1796858730422,
+  "releases": 26,
+  "builds": 370,
+  "iterations": 784,
+  "manHours": 265,
   "sittings": 107,
   "tokens": {
-    "total": 4983118381,
-    "output": 12739440,
+    "total": 4995301772,
+    "output": 12763013,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-09T20:29:31.051Z",
+  "released": "2026-12-09T23:25:30.698Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

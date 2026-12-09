@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `c08b67f` (build 1796848170679), 2026-12-09: release_play: gate check matches only node gate processes, not shell loops that wait on them
+This repository holds only the built game. Release `5d79b6d` (build 1796858730422), 2026-12-09: Merge remote-tracking branch 'origin/qa017-garage'
