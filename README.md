@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `8d211e6` (build 1796782976413), 2026-12-09: Merge branch 'refs/heads/mp-link'
+This repository holds only the built game. Release `7b1cb45` (build 1796809815705), 2026-12-09: Replay: open on the attacker. A chase shot over his outside shoulder until u=-0.5, then the side shot and the dirt shot as before. Probe: attacker in frame 100% of the approach (was first seen at u=-0.08), fallen rider 92%.
