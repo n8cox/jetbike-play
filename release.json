@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.21.348",
-  "commit": "6a6f2b4",
-  "subject": "Ink pass scrubs NaN/inf before bloom — likely iPhone 15 black flashing (12-08)",
-  "build": 1796764598412,
-  "releases": 21,
-  "builds": 348,
-  "iterations": 745,
-  "manHours": 253,
-  "sittings": 103,
+  "version": "v0.22.354",
+  "commit": "8d211e6",
+  "subject": "Merge branch 'refs/heads/mp-link'",
+  "build": 1796782976413,
+  "releases": 22,
+  "builds": 354,
+  "iterations": 752,
+  "manHours": 255,
+  "sittings": 104,
   "tokens": {
-    "total": 4708362633,
-    "output": 12094812,
+    "total": 4769173580,
+    "output": 12231895,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-08T21:16:39.274Z",
+  "released": "2026-12-09T02:22:56.828Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

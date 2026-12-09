@@ -1,6 +1,9 @@
 # JetBike Jousting — play it
 
-**https://n8cox.github.io/jetbike-play/** — phone, iPad, Steam Deck or desktop browser; touch or a Bluetooth controller.
+**https://n8cox.github.io/jetbike-play/** — the AI ACTIVE TESTING build: every release lands here, and its loot stays here.
+**https://n8cox.github.io/jetbike-play/verified/** — the LAST HUMAN VERIFICATION: a release a person played and signed off (verified/verified.json).
+
+Phone, iPad, Steam Deck or desktop browser; touch or a Bluetooth controller.
 
 ## Testing it
 
@@ -48,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `6a6f2b4` (build 1796764598412), 2026-12-08: Ink pass scrubs NaN/inf before bloom — likely iPhone 15 black flashing (12-08)
+This repository holds only the built game. Release `8d211e6` (build 1796782976413), 2026-12-09: Merge branch 'refs/heads/mp-link'
