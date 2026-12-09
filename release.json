@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.24.361",
-  "commit": "147bcc2",
-  "subject": "Merge cuirass-roll: the ink fix, the lean-range tuck and the waist taking 0.6 of the lean. Across 32 cases: rays into the shell 135 → 69, cases at or over 5% 16 → 10, leg clipping 30.1 → 6.3, READY unchanged. Strategy gate on the branch 7/7. Picked over the fauld (legs 2.5, but a new seam at the belt and the band sliding over the glow strip in bastion's dodge).",
-  "build": 1796837367912,
-  "releases": 24,
-  "builds": 361,
-  "iterations": 766,
-  "manHours": 259,
+  "version": "v0.25.364",
+  "commit": "c08b67f",
+  "subject": "release_play: gate check matches only node gate processes, not shell loops that wait on them",
+  "build": 1796848170679,
+  "releases": 25,
+  "builds": 364,
+  "iterations": 774,
+  "manHours": 262,
   "sittings": 107,
   "tokens": {
-    "total": 4897140049,
-    "output": 12547995,
+    "total": 4983118381,
+    "output": 12739440,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-09T17:29:28.235Z",
+  "released": "2026-12-09T20:29:31.051Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

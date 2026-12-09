@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `147bcc2` (build 1796837367912), 2026-12-09: Merge cuirass-roll: the ink fix, the lean-range tuck and the waist taking 0.6 of the lean. Across 32 cases: rays into the shell 135 → 69, cases at or over 5% 16 → 10, leg clipping 30.1 → 6.3, READY unchanged. Strategy gate on the branch 7/7. Picked over the fauld (legs 2.5, but a new seam at the belt and the band sliding over the glow strip in bastion's dodge).
+This repository holds only the built game. Release `c08b67f` (build 1796848170679), 2026-12-09: release_play: gate check matches only node gate processes, not shell loops that wait on them
