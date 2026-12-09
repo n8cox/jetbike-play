@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `7b1cb45` (build 1796809815705), 2026-12-09: Replay: open on the attacker. A chase shot over his outside shoulder until u=-0.5, then the side shot and the dirt shot as before. Probe: attacker in frame 100% of the approach (was first seen at u=-0.08), fallen rider 92%.
+This repository holds only the built game. Release `147bcc2` (build 1796837367912), 2026-12-09: Merge cuirass-roll: the ink fix, the lean-range tuck and the waist taking 0.6 of the lean. Across 32 cases: rays into the shell 135 → 69, cases at or over 5% 16 → 10, leg clipping 30.1 → 6.3, READY unchanged. Strategy gate on the branch 7/7. Picked over the fauld (legs 2.5, but a new seam at the belt and the band sliding over the glow strip in bastion's dodge).
