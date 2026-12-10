@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `5d79b6d` (build 1796858730422), 2026-12-09: Merge remote-tracking branch 'origin/qa017-garage'
+This repository holds only the built game. Release `e6d33aa` (build 1796863941870), 2026-12-10: Garage portrait: RIDE OUT · JOUST is a drop-down that folds the mode panels away, giving the room the space

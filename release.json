@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.26.370",
-  "commit": "5d79b6d",
-  "subject": "Merge remote-tracking branch 'origin/qa017-garage'",
-  "build": 1796858730422,
-  "releases": 26,
-  "builds": 370,
-  "iterations": 784,
-  "manHours": 265,
+  "version": "v0.27.372",
+  "commit": "e6d33aa",
+  "subject": "Garage portrait: RIDE OUT · JOUST is a drop-down that folds the mode panels away, giving the room the space",
+  "build": 1796863941870,
+  "releases": 27,
+  "builds": 372,
+  "iterations": 788,
+  "manHours": 267,
   "sittings": 107,
   "tokens": {
-    "total": 4995301772,
-    "output": 12763013,
+    "total": 5008977791,
+    "output": 12790142,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-09T23:25:30.698Z",
+  "released": "2026-12-10T00:52:22.183Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
