@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `f532200` (build 1796890698514), 2026-12-10: The rival's arm tires later (rivalFresh 2.0 s): with the player's 1.4 s his blows stopped unseating anyone — an honest player was unhorsed in 0 of 104 losses (gate: losing-has-stakes)
+This repository holds only the built game. Release `afc27b1` (build 1796898037103), 2026-12-10: FTUE: the game's held aim is steadied by the game (GOOD's 0.65), not the burn's assist — a missed burn in the bout that teaches it swung the lance wide for the whole bout (probe blank bouts 4/24 → 1/32 with the mouse-aim fix)

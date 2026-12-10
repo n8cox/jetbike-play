@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.28.397",
-  "commit": "f532200",
-  "subject": "The rival's arm tires later (rivalFresh 2.0 s): with the player's 1.4 s his blows stopped unseating anyone — an honest player was unhorsed in 0 of 104 losses (gate: losing-has-stakes)",
-  "build": 1796890698514,
-  "releases": 28,
-  "builds": 397,
-  "iterations": 816,
-  "manHours": 272,
+  "version": "v0.29.399",
+  "commit": "afc27b1",
+  "subject": "FTUE: the game's held aim is steadied by the game (GOOD's 0.65), not the burn's assist — a missed burn in the bout that teaches it swung the lance wide for the whole bout (probe blank bouts 4/24 → 1/32 with the mouse-aim fix)",
+  "build": 1796898037103,
+  "releases": 29,
+  "builds": 399,
+  "iterations": 818,
+  "manHours": 274,
   "sittings": 108,
   "tokens": {
-    "total": 5165286661,
-    "output": 13160356,
+    "total": 5201896549,
+    "output": 13221316,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T08:18:18.985Z",
+  "released": "2026-12-10T10:20:37.483Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
