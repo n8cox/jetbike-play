@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.30.403",
-  "commit": "69dfa85",
-  "subject": "Pad sticks: only near-centre stillness (< 0.15) counts as rest — a gentle lean held still never grows the deadzone",
-  "build": 1796900799672,
-  "releases": 30,
-  "builds": 403,
-  "iterations": 823,
-  "manHours": 275,
+  "version": "v0.31.405",
+  "commit": "f09b595",
+  "subject": "FTUE aim hand-over: the game's held aim lands like the DEMO rider's (0.9); the tutorial's steadying damps a mistimed beat's shake by the same share; the fade steps 0.75 → 0.65 → 0.5 (8 novice probe seeds: blank bouts 4/32 → 1/32, first bout won 8/8)",
+  "build": 1796909829210,
+  "releases": 31,
+  "builds": 405,
+  "iterations": 828,
+  "manHours": 278,
   "sittings": 108,
   "tokens": {
-    "total": 5207144443,
-    "output": 13225570,
+    "total": 5227494698,
+    "output": 13246158,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T11:06:40.069Z",
+  "released": "2026-12-10T13:37:09.465Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

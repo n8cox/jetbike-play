@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `69dfa85` (build 1796900799672), 2026-12-10: Pad sticks: only near-centre stillness (< 0.15) counts as rest — a gentle lean held still never grows the deadzone
+This repository holds only the built game. Release `f09b595` (build 1796909829210), 2026-12-10: FTUE aim hand-over: the game's held aim lands like the DEMO rider's (0.9); the tutorial's steadying damps a mistimed beat's shake by the same share; the fade steps 0.75 → 0.65 → 0.5 (8 novice probe seeds: blank bouts 4/32 → 1/32, first bout won 8/8)
