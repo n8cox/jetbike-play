@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `afc27b1` (build 1796898037103), 2026-12-10: FTUE: the game's held aim is steadied by the game (GOOD's 0.65), not the burn's assist — a missed burn in the bout that teaches it swung the lance wide for the whole bout (probe blank bouts 4/24 → 1/32 with the mouse-aim fix)
+This repository holds only the built game. Release `69dfa85` (build 1796900799672), 2026-12-10: Pad sticks: only near-centre stillness (< 0.15) counts as rest — a gentle lean held still never grows the deadzone

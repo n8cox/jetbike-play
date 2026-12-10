@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.29.399",
-  "commit": "afc27b1",
-  "subject": "FTUE: the game's held aim is steadied by the game (GOOD's 0.65), not the burn's assist — a missed burn in the bout that teaches it swung the lance wide for the whole bout (probe blank bouts 4/24 → 1/32 with the mouse-aim fix)",
-  "build": 1796898037103,
-  "releases": 29,
-  "builds": 399,
-  "iterations": 818,
-  "manHours": 274,
+  "version": "v0.30.403",
+  "commit": "69dfa85",
+  "subject": "Pad sticks: only near-centre stillness (< 0.15) counts as rest — a gentle lean held still never grows the deadzone",
+  "build": 1796900799672,
+  "releases": 30,
+  "builds": 403,
+  "iterations": 823,
+  "manHours": 275,
   "sittings": 108,
   "tokens": {
-    "total": 5201896549,
-    "output": 13221316,
+    "total": 5207144443,
+    "output": 13225570,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T10:20:37.483Z",
+  "released": "2026-12-10T11:06:40.069Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
