@@ -55,6 +55,18 @@
     #boost::before { content: "🔥"; position: absolute; top: 12px; font-size: 22px; -webkit-text-stroke: 0; }
     #boost.low::after { background: conic-gradient(#ff4d3a calc(var(--fuel) * 1%), rgba(20,16,12,.85) 0); }
     #fuel { display: none; }
+    /* THE ONE BUTTON's word (actbtn.ts, 12-09): over the button and its fuel ring; the timing strip stops short of it */
+    #actlbl { right: calc(32px + env(safe-area-inset-right)); width: 108px; bottom: calc(176px + env(safe-area-inset-bottom)); }
+    body:has(#actlbl) #timing { right: calc(160px + env(safe-area-inset-right)); }
+    /* A CONTROLLER DRIVES (gamepad.ts padhud): no touch button; the hint stays, centred in the space the button left,
+       and names the pad's button */
+    html.padhud #boost { display: none; }
+    html.padhud body:has(#actlbl) #timing { right: 24px; }
+    html.padhud #actlbl { right: calc(14px + env(safe-area-inset-right)); width: 144px; bottom: calc(66px + env(safe-area-inset-bottom)); font-size: 36px; }   /* the square the button left */
+    html.padhud #actlbl::before { content: attr(data-btn); display: block; width: max-content; margin: 0 auto 4px; font-size: 18px; letter-spacing: .05em;
+      color: #ffd34d; background: #0b0806; padding: 2px 10px; border-radius: 9px; -webkit-text-stroke: 0; text-shadow: none; }
+    html.padhud #actlbl:not([data-btn])::before { content: none; }
+    html.padhud #actlbl::after { content: none; }
     /* QA-008 (12-07): in the open modes the shoulder lens keeps the rider right of centre on a tall screen, where the corner
        BOOST sat on his bike; with no LANCE button there, it moves to the free bottom-left corner (portrait only) */
     html[data-orient=portrait] #boost.open-l { right: auto; left: calc(32px + env(safe-area-inset-left)); }
@@ -210,7 +222,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-Dg5Kv8MZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-nwZ7sgDg.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-ChcqrqXs.css">
 </head>
 <body>

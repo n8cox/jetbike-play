@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.27.372",
-  "commit": "e6d33aa",
-  "subject": "Garage portrait: RIDE OUT · JOUST is a drop-down that folds the mode panels away, giving the room the space",
-  "build": 1796863941870,
-  "releases": 27,
-  "builds": 372,
-  "iterations": 788,
-  "manHours": 267,
-  "sittings": 107,
+  "version": "v0.28.397",
+  "commit": "f532200",
+  "subject": "The rival's arm tires later (rivalFresh 2.0 s): with the player's 1.4 s his blows stopped unseating anyone — an honest player was unhorsed in 0 of 104 losses (gate: losing-has-stakes)",
+  "build": 1796890698514,
+  "releases": 28,
+  "builds": 397,
+  "iterations": 816,
+  "manHours": 272,
+  "sittings": 108,
   "tokens": {
-    "total": 5008977791,
-    "output": 12790142,
+    "total": 5165286661,
+    "output": 13160356,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T00:52:22.183Z",
+  "released": "2026-12-10T08:18:18.985Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

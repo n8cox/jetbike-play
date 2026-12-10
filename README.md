@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `e6d33aa` (build 1796863941870), 2026-12-10: Garage portrait: RIDE OUT · JOUST is a drop-down that folds the mode panels away, giving the room the space
+This repository holds only the built game. Release `f532200` (build 1796890698514), 2026-12-10: The rival's arm tires later (rivalFresh 2.0 s): with the player's 1.4 s his blows stopped unseating anyone — an honest player was unhorsed in 0 of 104 losses (gate: losing-has-stakes)
