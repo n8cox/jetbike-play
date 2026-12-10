@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.31.405",
-  "commit": "f09b595",
-  "subject": "FTUE aim hand-over: the game's held aim lands like the DEMO rider's (0.9); the tutorial's steadying damps a mistimed beat's shake by the same share; the fade steps 0.75 → 0.65 → 0.5 (8 novice probe seeds: blank bouts 4/32 → 1/32, first bout won 8/8)",
-  "build": 1796909829210,
-  "releases": 31,
-  "builds": 405,
-  "iterations": 828,
-  "manHours": 278,
+  "version": "v0.32.408",
+  "commit": "a63db9b",
+  "subject": "Gate: the GOOD couch is ideal - 0.4 s (inside the 1.6-3.1 s window), not the old fixed 1.1 s",
+  "build": 1796924235871,
+  "releases": 32,
+  "builds": 408,
+  "iterations": 836,
+  "manHours": 282,
   "sittings": 108,
   "tokens": {
-    "total": 5227494698,
-    "output": 13246158,
+    "total": 5284285629,
+    "output": 13372099,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T13:37:09.465Z",
+  "released": "2026-12-10T17:37:16.193Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
