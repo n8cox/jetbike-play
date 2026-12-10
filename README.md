@@ -51,4 +51,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `a63db9b` (build 1796924235871), 2026-12-10: Gate: the GOOD couch is ideal - 0.4 s (inside the 1.6-3.1 s window), not the old fixed 1.1 s
+This repository holds only the built game. Release `1107b0a` (build 1796946393110), 2026-12-10: App icon: JBJ over the sunset, the rider on a jet engine with one afterburner (Nathan 12-10: "Love it! ship")

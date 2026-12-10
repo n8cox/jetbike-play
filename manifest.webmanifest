@@ -1,6 +1,6 @@
 {
   "name": "JetBike Jousting",
-  "short_name": "JetBike",
+  "short_name": "JBJ",
   "description": "Jousting on jet bikes — lance, launch, unhorse.",
   "start_url": "./",
   "scope": "./",

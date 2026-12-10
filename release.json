@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.32.408",
-  "commit": "a63db9b",
-  "subject": "Gate: the GOOD couch is ideal - 0.4 s (inside the 1.6-3.1 s window), not the old fixed 1.1 s",
-  "build": 1796924235871,
-  "releases": 32,
-  "builds": 408,
-  "iterations": 836,
-  "manHours": 282,
-  "sittings": 108,
+  "version": "v0.33.413",
+  "commit": "1107b0a",
+  "subject": "App icon: JBJ over the sunset, the rider on a jet engine with one afterburner (Nathan 12-10: \"Love it! ship\")",
+  "build": 1796946393110,
+  "releases": 33,
+  "builds": 413,
+  "iterations": 855,
+  "manHours": 284,
+  "sittings": 110,
   "tokens": {
-    "total": 5284285629,
-    "output": 13372099,
+    "total": 5315934575,
+    "output": 13480056,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T17:37:16.193Z",
+  "released": "2026-12-10T23:46:33.372Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
