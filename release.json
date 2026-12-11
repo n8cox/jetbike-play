@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.33.413",
-  "commit": "1107b0a",
-  "subject": "App icon: JBJ over the sunset, the rider on a jet engine with one afterburner (Nathan 12-10: \"Love it! ship\")",
-  "build": 1796946393110,
-  "releases": 33,
-  "builds": 413,
-  "iterations": 855,
-  "manHours": 284,
+  "version": "v0.34.414",
+  "commit": "c0c30cb",
+  "subject": "Link preview and tester README use the key art",
+  "build": 1796949351934,
+  "releases": 34,
+  "builds": 414,
+  "iterations": 858,
+  "manHours": 285,
   "sittings": 110,
   "tokens": {
-    "total": 5315934575,
-    "output": 13480056,
+    "total": 5327242944,
+    "output": 13521621,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-10T23:46:33.372Z",
+  "released": "2026-12-11T00:35:52.335Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

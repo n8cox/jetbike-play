@@ -1,3 +1,5 @@
+[![JetBike Jousting](keyart.jpg)](https://n8cox.github.io/jetbike-play/)
+
 # JetBike Jousting — play it
 
 **https://n8cox.github.io/jetbike-play/** — the AI ACTIVE TESTING build: every release lands here, and its loot stays here.
@@ -51,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `1107b0a` (build 1796946393110), 2026-12-10: App icon: JBJ over the sunset, the rider on a jet engine with one afterburner (Nathan 12-10: "Love it! ship")
+This repository holds only the built game. Release `c0c30cb` (build 1796949351934), 2026-12-11: Link preview and tester README use the key art
