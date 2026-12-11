@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.36.416",
-  "commit": "b67a08d",
-  "subject": "Home-screen name: JetBike Jousting in full (the icon already says JBJ)",
-  "build": 1796956168037,
-  "releases": 36,
-  "builds": 416,
-  "iterations": 860,
-  "manHours": 287,
+  "version": "v0.37.421",
+  "commit": "f24db03",
+  "subject": "devlog: session update (27 commits)",
+  "build": 1796962605806,
+  "releases": 37,
+  "builds": 421,
+  "iterations": 867,
+  "manHours": 288,
   "sittings": 110,
   "tokens": {
-    "total": 5352927923,
-    "output": 13639072,
+    "total": 5379197522,
+    "output": 13801490,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-11T02:29:28.395Z",
+  "released": "2026-12-11T04:16:46.206Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

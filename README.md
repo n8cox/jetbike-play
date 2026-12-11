@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `b67a08d` (build 1796956168037), 2026-12-11: Home-screen name: JetBike Jousting in full (the icon already says JBJ)
+This repository holds only the built game. Release `f24db03` (build 1796962605806), 2026-12-11: devlog: session update (27 commits)
