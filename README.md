@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `f24db03` (build 1796962605806), 2026-12-11: devlog: session update (27 commits)
+This repository holds only the built game. Release `97fc591` (build 1797013088724), 2026-12-11: Merge ftue-practice: longer lists, new controls, Pro Controller tuning

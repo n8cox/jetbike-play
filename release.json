@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.37.421",
-  "commit": "f24db03",
-  "subject": "devlog: session update (27 commits)",
-  "build": 1796962605806,
-  "releases": 37,
-  "builds": 421,
-  "iterations": 867,
-  "manHours": 288,
+  "version": "v0.38.470",
+  "commit": "97fc591",
+  "subject": "Merge ftue-practice: longer lists, new controls, Pro Controller tuning",
+  "build": 1797013088724,
+  "releases": 38,
+  "builds": 470,
+  "iterations": 926,
+  "manHours": 303,
   "sittings": 110,
   "tokens": {
-    "total": 5379197522,
-    "output": 13801490,
+    "total": 5516115709,
+    "output": 14464840,
     "since": "2026-11-14"
   },
-  "gate": "joust + modes passed",
-  "released": "2026-12-11T04:16:46.206Z",
+  "gate": "skipped (--skip-gate)",
+  "released": "2026-12-11T18:18:09.053Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
