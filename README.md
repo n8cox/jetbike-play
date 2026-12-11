@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `c0c30cb` (build 1796949351934), 2026-12-11: Link preview and tester README use the key art
+This repository holds only the built game. Release `9d4659b` (build 1796953478612), 2026-12-11: Infinite 8: the autoplay rider steers itself again (it rode into the walls once the Jet Moto change took the player's assists)
