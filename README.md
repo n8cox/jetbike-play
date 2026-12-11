@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `b51e75a` (build 1797013957227), 2026-12-11: Merge ftue-practice: controller consistency fixes
+This repository holds only the built game. Release `945e3a3` (build 1797030630490), 2026-12-11: Merge ftue-practice: install card for the portfolio buttons
