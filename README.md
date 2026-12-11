@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `9d4659b` (build 1796953478612), 2026-12-11: Infinite 8: the autoplay rider steers itself again (it rode into the walls once the Jet Moto change took the player's assists)
+This repository holds only the built game. Release `b67a08d` (build 1796956168037), 2026-12-11: Home-screen name: JetBike Jousting in full (the icon already says JBJ)

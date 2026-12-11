@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.35.415",
-  "commit": "9d4659b",
-  "subject": "Infinite 8: the autoplay rider steers itself again (it rode into the walls once the Jet Moto change took the player's assists)",
-  "build": 1796953478612,
-  "releases": 35,
-  "builds": 415,
-  "iterations": 859,
-  "manHours": 286,
+  "version": "v0.36.416",
+  "commit": "b67a08d",
+  "subject": "Home-screen name: JetBike Jousting in full (the icon already says JBJ)",
+  "build": 1796956168037,
+  "releases": 36,
+  "builds": 416,
+  "iterations": 860,
+  "manHours": 287,
   "sittings": 110,
   "tokens": {
-    "total": 5335183091,
-    "output": 13541177,
+    "total": 5352927923,
+    "output": 13639072,
     "since": "2026-11-14"
   },
   "gate": "joust + modes passed",
-  "released": "2026-12-11T01:44:38.992Z",
+  "released": "2026-12-11T02:29:28.395Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
