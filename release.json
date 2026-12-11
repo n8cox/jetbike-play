@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.40.475",
-  "commit": "945e3a3",
-  "subject": "Merge ftue-practice: install card for the portfolio buttons",
-  "build": 1797030630490,
-  "releases": 40,
-  "builds": 475,
-  "iterations": 936,
-  "manHours": 308,
+  "version": "v0.41.476",
+  "commit": "f492018",
+  "subject": "Merge ftue-practice: install link for phones and tablets",
+  "build": 1797031415696,
+  "releases": 41,
+  "builds": 476,
+  "iterations": 938,
+  "manHours": 309,
   "sittings": 110,
   "tokens": {
-    "total": 5529835256,
-    "output": 14492487,
+    "total": 5532467311,
+    "output": 14495806,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-11T23:10:30.751Z",
+  "released": "2026-12-11T23:23:35.946Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
