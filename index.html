@@ -101,15 +101,13 @@
     /* the timing joust: the strip, the grade call, the dodge button */
     #timing { position: absolute; left: 24px; right: 24px; bottom: calc(176px + env(safe-area-inset-bottom)); height: 22px; background: rgba(10,7,5,.78); border: 3px solid #0b0806; border-radius: 4px; transition: opacity .2s; pointer-events: none; }
     #timing u { position: absolute; top: 0; bottom: 0; text-decoration: none; }
-    /* ONE PATTERN for every input: its window is a thick UNDERLINE, the moment it pays most a BLOCK in the bar (the aim's underline sits a row lower) */
-    #timing :is(.b, .bp, .eb) { display: none; }   /* boost is not a timed input: it is not on the bar (12-11, Nathan) */
-    #timing :is(.b, .d, .c) { top: auto; bottom: -9px; height: 7px; border-radius: 3px; box-shadow: 0 0 0 2px #0b0806; }
-    #timing .b { background: #ffb15a; } #timing .bp { background: #ffd34d; }
-    #timing .d { background: #48d6c8; } #timing .dp { background: #7dfff0; }
-    #timing .c { background: #ff78aa; } #timing .cp { background: #ff8fc0; } #timing .ec { color: #ff8fc0; }
+    /* 12-11 (Nathan): back to bars IN the timing bar: each window a semi-transparent bar, its best moment an opaque one */
+    #timing .b { background: rgba(255,177,90,.45); } #timing .bp { background: #ffd34d; }
+    #timing .d { background: rgba(72,214,200,.45); } #timing .dp { background: #7dfff0; }
+    #timing .c { background: rgba(255,120,170,.42); } #timing .cp { background: #ff8fc0; } #timing .ec { color: #ff8fc0; }
     #timing i { position: absolute; top: -7px; bottom: -7px; width: 5px; margin-left: -2px; background: #fff; box-shadow: 0 0 0 2px #0b0806; }
     #timing em { position: absolute; top: -26px; padding: 0 5px; background: rgba(11,8,6,.82); border-radius: 4px; transform: translateX(-50%); font: 400 17px Bangers, sans-serif; letter-spacing: .08em; font-style: normal; }
-    #timing .a { top: auto; bottom: -19px; height: 7px; border-radius: 3px; background: #ff9d3c; box-shadow: 0 0 0 2px #0b0806; } #timing .h { background: #fff3d6; box-shadow: 0 0 0 2px #0b0806; }   /* the aim: a thick underline, then the hit */
+    #timing .a { background: rgba(255,157,60,.45); } #timing .h { background: #fff3d6; box-shadow: 0 0 0 2px #0b0806; }   /* the aim: a semi-transparent window, then the hit */
     #timing .eb { color: #ffd34d; } #timing .ed { color: #7dfff0; }
     #grade { position: absolute; left: 0; right: 0; bottom: calc(236px + env(safe-area-inset-bottom)); text-align: center; font: 400 34px Bangers, sans-serif; letter-spacing: .05em; opacity: 0; pointer-events: none; }
     #grade.perfect { color: var(--good); } #grade.good { color: #ffd34d; } #grade.early, #grade.late { color: var(--bad); }
@@ -318,7 +316,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-2H0cVter.js"></script>
+  <script type="module" crossorigin src="./assets/index-dWTpP2Ho.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-ChcqrqXs.css">
 </head>
 <body>
