@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `57857de` (build 1797049363625), 2026-12-12: Merge ftue-practice: boost is ZR held; dummy face is the hit
+This repository holds only the built game. Release `e894d8a` (build 1797049825283), 2026-12-12: Merge ftue-practice: hits are physical (qualifier blows count, boost never decides a hit, dummy face on the strike plane)
