@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `b441f9b` (build 1797050435771), 2026-12-12: Merge ftue-practice: Mario Kart start, no crawl after the turn
+This repository holds only the built game. Release `6669241` (build 1797051015621), 2026-12-12: Merge ftue-practice: rocket on GO, boost off the bar

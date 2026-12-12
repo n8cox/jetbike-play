@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.49.517",
-  "commit": "b441f9b",
-  "subject": "Merge ftue-practice: Mario Kart start, no crawl after the turn",
-  "build": 1797050435771,
-  "releases": 49,
-  "builds": 517,
-  "iterations": 987,
+  "version": "v0.50.518",
+  "commit": "6669241",
+  "subject": "Merge ftue-practice: rocket on GO, boost off the bar",
+  "build": 1797051015621,
+  "releases": 50,
+  "builds": 518,
+  "iterations": 989,
   "manHours": 314,
   "sittings": 110,
   "tokens": {
-    "total": 5554075653,
-    "output": 14542835,
+    "total": 5555086538,
+    "output": 14545608,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-12T04:40:36.254Z",
+  "released": "2026-12-12T04:50:16.003Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

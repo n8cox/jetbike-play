@@ -102,7 +102,7 @@
     #timing { position: absolute; left: 24px; right: 24px; bottom: calc(176px + env(safe-area-inset-bottom)); height: 22px; background: rgba(10,7,5,.78); border: 3px solid #0b0806; border-radius: 4px; transition: opacity .2s; pointer-events: none; }
     #timing u { position: absolute; top: 0; bottom: 0; text-decoration: none; }
     /* 12-11 (Nathan): back to bars IN the timing bar: each window a semi-transparent bar, its best moment an opaque one */
-    #timing .b { background: rgba(255,177,90,.45); } #timing .bp { background: #ffd34d; }
+    #timing .b, #timing .bp, #timing .eb { display: none !important; }   /* boost is free (12-11): it has no window and no mark on the bar */
     #timing .d { background: rgba(72,214,200,.45); } #timing .dp { background: #7dfff0; }
     #timing .c { background: rgba(255,120,170,.42); } #timing .cp { background: #ff8fc0; } #timing .ec { color: #ff8fc0; }
     #timing i { position: absolute; top: -7px; bottom: -7px; width: 5px; margin-left: -2px; background: #fff; box-shadow: 0 0 0 2px #0b0806; }
@@ -316,7 +316,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-C0YugaJg.js"></script>
+  <script type="module" crossorigin src="./assets/index-DFqtwH9e.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-ChcqrqXs.css">
 </head>
 <body>
