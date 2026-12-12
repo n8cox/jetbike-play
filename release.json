@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.44.509",
-  "commit": "50417a9",
-  "subject": "Merge ftue-practice: dummy lance clash off",
-  "build": 1797047998760,
-  "releases": 44,
-  "builds": 509,
-  "iterations": 974,
-  "manHours": 313,
+  "version": "v0.45.511",
+  "commit": "57857de",
+  "subject": "Merge ftue-practice: boost is ZR held; dummy face is the hit",
+  "build": 1797049363625,
+  "releases": 45,
+  "builds": 511,
+  "iterations": 977,
+  "manHours": 314,
   "sittings": 110,
   "tokens": {
-    "total": 5539440561,
-    "output": 14510441,
+    "total": 5543646123,
+    "output": 14521258,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-12T03:59:59.120Z",
+  "released": "2026-12-12T04:22:44.023Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

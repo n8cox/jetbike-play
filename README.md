@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `50417a9` (build 1797047998760), 2026-12-12: Merge ftue-practice: dummy lance clash off
+This repository holds only the built game. Release `57857de` (build 1797049363625), 2026-12-12: Merge ftue-practice: boost is ZR held; dummy face is the hit
