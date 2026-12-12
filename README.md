@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `b615e2e` (build 1797047360653), 2026-12-12: Merge ftue-practice: free boost, qualifier, FTUE batch
+This repository holds only the built game. Release `50417a9` (build 1797047998760), 2026-12-12: Merge ftue-practice: dummy lance clash off
