@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.46.513",
-  "commit": "e894d8a",
-  "subject": "Merge ftue-practice: hits are physical (qualifier blows count, boost never decides a hit, dummy face on the strike plane)",
-  "build": 1797049825283,
-  "releases": 46,
-  "builds": 513,
-  "iterations": 980,
+  "version": "v0.47.515",
+  "commit": "d762a30",
+  "subject": "Merge ftue-practice: physics, not grades, decides play",
+  "build": 1797049964640,
+  "releases": 47,
+  "builds": 515,
+  "iterations": 983,
   "manHours": 314,
   "sittings": 110,
   "tokens": {
-    "total": 5547150794,
-    "output": 14527371,
+    "total": 5548760375,
+    "output": 14532229,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-12T04:30:25.685Z",
+  "released": "2026-12-12T04:32:45.010Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
