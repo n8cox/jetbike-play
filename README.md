@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `2362163` (build 1797190831027), 2026-12-13: Merge ftue-practice: idle throttle
+This repository holds only the built game. Release `9c9628e` (build 1797191192896), 2026-12-13: Merge ftue-practice: refresh icon
