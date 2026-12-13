@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.57.525",
-  "commit": "e7e586f",
-  "subject": "Merge ftue-practice: open track, Tractor Beam Towers, rider minds",
-  "build": 1797193015787,
-  "releases": 57,
-  "builds": 525,
-  "iterations": 1004,
-  "manHours": 318,
+  "version": "v0.58.526",
+  "commit": "72c4a9d",
+  "subject": "Merge ftue-practice: live check on release, deeper refresh",
+  "build": 1797198596573,
+  "releases": 58,
+  "builds": 526,
+  "iterations": 1006,
+  "manHours": 320,
   "sittings": 111,
   "tokens": {
-    "total": 5585188284,
-    "output": 14656202,
+    "total": 5588868419,
+    "output": 14670042,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-13T20:16:56.018Z",
+  "released": "2026-12-13T21:49:57.058Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
