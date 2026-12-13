@@ -202,7 +202,16 @@
     .tally span { font-size: 20px; text-align: center; } .tally b { font-size: 44px; font-weight: 400; color: #ffd34d; } .tally i { font-style: normal; font-size: 14px; opacity: .7; }
     .tally small { grid-column: 1 / -1; text-align: center; font-size: 15px; opacity: .85; }
     .record { font-size: 13px; opacity: .7; letter-spacing: .06em; }
-    #b-qual, #pz-qual, #in-qual { position: relative; overflow: hidden; } :is(#b-qual, #pz-qual, #in-qual) .tut-stamp { position: absolute; top: 8px; right: -34px; transform: rotate(38deg); background: #e8402c; color: #fff3d6; font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; padding: 3px 34px; box-shadow: 0 0 0 1.5px #0b0806; font-style: normal; pointer-events: none; }
+    /* THE TUTORIAL STAMP (12-13, Nathan: "doesn't look like a stamp, more like a label … haphazardly smashed over the corner"):
+       red rubber-stamp ink — a double-ruled box, crooked, hanging off the corner, the ink chipped where it didn't take */
+    #b-qual, #pz-qual, #in-qual { position: relative; overflow: visible; }
+    :is(#b-qual, #pz-qual, #in-qual) .tut-stamp { position: absolute; top: -6px; right: -7px; z-index: 2; transform: rotate(15deg); font: 400 15px/1 Bangers, sans-serif; font-style: normal;
+      letter-spacing: .12em; color: #ff3b24; padding: 3px 7px 2px 9px; border: 3px solid currentColor; border-radius: 5px; outline: 1.5px solid currentColor; outline-offset: 2px;
+      background: rgba(255,59,36,.08); text-shadow: none; -webkit-text-stroke: 0; box-shadow: none; pointer-events: none; mix-blend-mode: normal; filter: drop-shadow(1px 1px 0 rgba(11,8,6,.85));
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.05'/%3E%3C/filter%3E%3Crect width='120' height='40' filter='url(%23n)'/%3E%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.05'/%3E%3C/filter%3E%3Crect width='120' height='40' filter='url(%23n)'/%3E%3C/svg%3E");
+      -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+    #b-qual .tut-stamp { top: -6px; right: -6px; font-size: 11px; padding: 2px 5px 1px 6px; border-width: 2px; outline-width: 1px; outline-offset: 1.5px; }
     .ver { position: absolute; right: calc(10px + env(safe-area-inset-right)); bottom: calc(8px + env(safe-area-inset-bottom)); font: 700 12px/1 system-ui, sans-serif; letter-spacing: .08em; opacity: .75; pointer-events: auto; z-index: 5; }
     .wallet { position: absolute; top: calc(14px + env(safe-area-inset-top)); right: 16px; font-size: 18px; font-weight: 800; color: #ffd34d; }
     .heading { position: absolute; top: calc(18px + env(safe-area-inset-top)); left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 900; }
@@ -336,7 +345,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-By5GoJ-h.js"></script>
+  <script type="module" crossorigin src="./assets/index-9nlco-3n.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>
