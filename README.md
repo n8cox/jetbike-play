@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `aca069d` (build 1797179423636), 2026-12-13: Merge ftue-practice: the pure physics game
+This repository holds only the built game. Release `f4c4f20` (build 1797181285068), 2026-12-13: Merge ftue-practice: no brakes, rivals pace, bikes collide
