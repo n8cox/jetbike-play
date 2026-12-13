@@ -159,9 +159,9 @@
    "bus": "sfx",
    "lufs": -19.6
   },
-  "tether": {
+  "beam_lock": {
    "files": [
-    "tether.mp3"
+    "beam_lock.mp3"
    ],
    "bus": "sfx",
    "lufs": -21.2
