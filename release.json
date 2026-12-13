@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.54.522",
-  "commit": "f1e9032",
-  "subject": "Merge ftue-practice: Squire tray",
-  "build": 1797190564053,
-  "releases": 54,
-  "builds": 522,
-  "iterations": 997,
+  "version": "v0.55.523",
+  "commit": "2362163",
+  "subject": "Merge ftue-practice: idle throttle",
+  "build": 1797190831027,
+  "releases": 55,
+  "builds": 523,
+  "iterations": 999,
   "manHours": 318,
   "sittings": 111,
   "tokens": {
-    "total": 5574461265,
-    "output": 14600648,
+    "total": 5576257987,
+    "output": 14605321,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-13T19:36:04.294Z",
+  "released": "2026-12-13T19:40:31.328Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
