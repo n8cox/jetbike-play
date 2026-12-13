@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `6669241` (build 1797051015621), 2026-12-12: Merge ftue-practice: rocket on GO, boost off the bar
+This repository holds only the built game. Release `aca069d` (build 1797179423636), 2026-12-13: Merge ftue-practice: the pure physics game

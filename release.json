@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.50.518",
-  "commit": "6669241",
-  "subject": "Merge ftue-practice: rocket on GO, boost off the bar",
-  "build": 1797051015621,
-  "releases": 50,
-  "builds": 518,
-  "iterations": 989,
+  "version": "v0.51.519",
+  "commit": "aca069d",
+  "subject": "Merge ftue-practice: the pure physics game",
+  "build": 1797179423636,
+  "releases": 51,
+  "builds": 519,
+  "iterations": 991,
   "manHours": 314,
-  "sittings": 110,
+  "sittings": 111,
   "tokens": {
-    "total": 5555086538,
-    "output": 14545608,
+    "total": 5562583724,
+    "output": 14563175,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-12T04:50:16.003Z",
+  "released": "2026-12-13T16:30:23.967Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
