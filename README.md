@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `72c4a9d` (build 1797198596573), 2026-12-13: Merge ftue-practice: live check on release, deeper refresh
+This repository holds only the built game. Release `0f8365e` (build 1797205857479), 2026-12-13: Merge ftue-practice: the installed app is the game: whole, self-applied updates
