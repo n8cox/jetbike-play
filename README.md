@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `f4c4f20` (build 1797181285068), 2026-12-13: Merge ftue-practice: no brakes, rivals pace, bikes collide
+This repository holds only the built game. Release `94eeb80` (build 1797188311395), 2026-12-13: Merge ftue-practice: font ships with the page

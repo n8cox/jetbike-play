@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.52.520",
-  "commit": "f4c4f20",
-  "subject": "Merge ftue-practice: no brakes, rivals pace, bikes collide",
-  "build": 1797181285068,
-  "releases": 52,
-  "builds": 520,
-  "iterations": 993,
-  "manHours": 315,
+  "version": "v0.53.521",
+  "commit": "94eeb80",
+  "subject": "Merge ftue-practice: font ships with the page",
+  "build": 1797188311395,
+  "releases": 53,
+  "builds": 521,
+  "iterations": 995,
+  "manHours": 317,
   "sittings": 111,
   "tokens": {
-    "total": 5568048349,
-    "output": 14576980,
+    "total": 5570896414,
+    "output": 14585551,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-13T17:01:25.398Z",
+  "released": "2026-12-13T18:58:31.778Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
