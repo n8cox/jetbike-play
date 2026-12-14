@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `5243b96` (build 1797276713002), 2026-12-14: Merge ftue-practice: The 1 is back in the count, tilt no longer drifts, BOOST on the left
+This repository holds only the built game. Release `9e8ba67` (build 1797281377042), 2026-12-14: Merge ftue-practice: Rivals ride much more aggressively
