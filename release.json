@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.66.535",
-  "commit": "ea80ce9",
-  "subject": "Merge ftue-practice: The Copperhead is built by Buster Cherry",
-  "build": 1797234916325,
-  "releases": 66,
-  "builds": 535,
-  "iterations": 1024,
+  "version": "v0.67.536",
+  "commit": "33eca18",
+  "subject": "Merge ftue-practice: Calmer phone tilt steering, and wall bumps cost a third of the grip",
+  "build": 1797236079648,
+  "releases": 67,
+  "builds": 536,
+  "iterations": 1026,
   "manHours": 324,
   "sittings": 113,
   "tokens": {
-    "total": 5630767819,
-    "output": 14908778,
+    "total": 5632718951,
+    "output": 14921488,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T07:55:24.723Z",
+  "released": "2026-12-14T08:14:48.042Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

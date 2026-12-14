@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `ea80ce9` (build 1797234916325), 2026-12-14: Merge ftue-practice: The Copperhead is built by Buster Cherry
+This repository holds only the built game. Release `33eca18` (build 1797236079648), 2026-12-14: Merge ftue-practice: Calmer phone tilt steering, and wall bumps cost a third of the grip
