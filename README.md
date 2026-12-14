@@ -25,11 +25,18 @@ Pair the controller in **Settings → Bluetooth**, then open the game.
 | **PlayStation 3 (DualShock 3)** | **No, not on iPad** | Apple has never supported it on iOS/iPadOS. It works on the Steam Deck (or a Mac/PC through Steam) |
 
 ### Steam Deck
-- **Quickest:** Desktop Mode → open the link in the browser (Firefox or Chrome) → press **F11** for full screen. The Deck's
-  own sticks, triggers and buttons work as the controller.
-- **From Game Mode:** in Desktop Mode, install Chrome from Discover → Steam → *Add a Non-Steam Game* → Chrome → in its
-  Properties set the launch options to `--kiosk https://n8cox.github.io/jetbike-play/`. Back in Game Mode it launches straight
-  into the game. Pads paired to the Deck (PS3, PS4, Switch Pro) work through Steam Input.
+Opened straight from Desktop Mode, the Deck sends the browser a mouse and keyboard, not a controller. Set it up once:
+
+1. **Desktop Mode:** install **Google Chrome** from Discover.
+2. Open **Konsole** and run this, so Chrome is allowed to see controllers:
+   `flatpak --user override --filesystem=/run/udev:ro com.google.Chrome`
+3. Right-click Chrome in the app menu → **Add to Steam**.
+4. In Steam, right-click that shortcut → **Properties** → at the end of the launch options add
+   `--kiosk "https://n8cox.github.io/jetbike-play/"` (keep what is already there).
+5. Same shortcut → **Controller layout** → **Templates** → **Gamepad with Mouse Trackpad** → apply.
+6. Close Chrome if it's open, start the game **from Steam** (Game Mode is best) and press **A**.
+
+Using Edge instead? The same steps work with `com.microsoft.Edge`. Pads paired to the Deck (PS3, PS4, Switch Pro) come through Steam Input.
 
 ### Controls
 
@@ -53,4 +60,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `c8ca342` (build 1797286281754), 2026-12-14: Merge ftue-practice: Update checks every 5 minutes, not every 15 seconds
+This repository holds only the built game. Release `0ad487f` (build 1797288530580), 2026-12-14: Merge ftue-practice: Steam Deck controller setup, in the game and the guide
