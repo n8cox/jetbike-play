@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `9e8ba67` (build 1797281377042), 2026-12-14: Merge ftue-practice: Rivals ride much more aggressively
+This repository holds only the built game. Release `0e386ed` (build 1797282229246), 2026-12-14: Merge ftue-practice: Every rider has their own mix of behaviors

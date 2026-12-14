@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.79.549",
-  "commit": "9e8ba67",
-  "subject": "Merge ftue-practice: Rivals ride much more aggressively",
-  "build": 1797281377042,
-  "releases": 79,
-  "builds": 549,
-  "iterations": 1051,
-  "manHours": 331,
+  "version": "v0.80.550",
+  "commit": "0e386ed",
+  "subject": "Merge ftue-practice: Every rider has their own mix of behaviors",
+  "build": 1797282229246,
+  "releases": 80,
+  "builds": 550,
+  "iterations": 1053,
+  "manHours": 332,
   "sittings": 115,
   "tokens": {
-    "total": 5680683915,
-    "output": 15179890,
+    "total": 5682802788,
+    "output": 15200529,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T20:49:47.111Z",
+  "released": "2026-12-14T21:03:58.600Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
