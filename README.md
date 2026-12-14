@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `f64ee47` (build 1797284133981), 2026-12-14: Merge ftue-practice: Boost: Burnout-style camera punch and per-pixel motion blur
+This repository holds only the built game. Release `9022218` (build 1797285401408), 2026-12-14: Merge ftue-practice: Out of focus the game rests: silent, paused, nothing drawn

@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.83.553",
-  "commit": "f64ee47",
-  "subject": "Merge ftue-practice: Boost: Burnout-style camera punch and per-pixel motion blur",
-  "build": 1797284133981,
-  "releases": 83,
-  "builds": 553,
-  "iterations": 1059,
+  "version": "v0.84.554",
+  "commit": "9022218",
+  "subject": "Merge ftue-practice: Out of focus the game rests: silent, paused, nothing drawn",
+  "build": 1797285401408,
+  "releases": 84,
+  "builds": 554,
+  "iterations": 1061,
   "manHours": 332,
   "sittings": 115,
   "tokens": {
-    "total": 5693257563,
-    "output": 15256373,
+    "total": 5701307226,
+    "output": 15293886,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T21:35:43.870Z",
+  "released": "2026-12-14T21:56:51.640Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
