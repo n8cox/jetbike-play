@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.77.547",
-  "commit": "e797953",
-  "subject": "Merge ftue-practice: The screen no longer rotates while you ride",
-  "build": 1797268505020,
-  "releases": 77,
-  "builds": 547,
-  "iterations": 1047,
-  "manHours": 329,
-  "sittings": 114,
+  "version": "v0.78.548",
+  "commit": "5243b96",
+  "subject": "Merge ftue-practice: The 1 is back in the count, tilt no longer drifts, BOOST on the left",
+  "build": 1797276713002,
+  "releases": 78,
+  "builds": 548,
+  "iterations": 1049,
+  "manHours": 330,
+  "sittings": 115,
   "tokens": {
-    "total": 5674754532,
-    "output": 15142093,
+    "total": 5678312349,
+    "output": 15163239,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T17:15:14.454Z",
+  "released": "2026-12-14T19:32:03.341Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

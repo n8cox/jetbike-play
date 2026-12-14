@@ -101,8 +101,7 @@
     /* THE COUCH BUTTON (12-11, Nathan: separate buttons again, one thumb excepted): beside the boost, pink, lit in its window */
     #couchbtn { position: absolute; bottom: calc(52px + var(--sa-bottom, env(safe-area-inset-bottom))); right: calc(156px + var(--sa-right, env(safe-area-inset-right))); width: 92px; height: 92px; border-radius: 50%; border: 5px solid var(--ink); background: radial-gradient(#ff8fc0, #c8467a); color: #fff; display: flex; align-items: center; justify-content: center; font: 400 19px Bangers, sans-serif; letter-spacing: .05em; text-shadow: 2px 2px 0 var(--ink); box-shadow: 4px 4px 0 var(--ink); touch-action: none; -webkit-user-select: none; user-select: none; z-index: 5; }
     #couchbtn.held { transform: scale(.92); } #couchbtn.lit { box-shadow: 4px 4px 0 var(--ink), 0 0 0 4px #ffd34d; } #couchbtn.hot { box-shadow: 4px 4px 0 var(--ink), 0 0 0 5px #fff, 0 0 22px #ff8fc0; }
-    html[data-orient=landscape]:not(.padhud):not([data-hands=one]) #couchbtn { right: auto; left: calc(156px + var(--sa-left, env(safe-area-inset-left))); }
-    html[data-orient=portrait] #boost.open-l ~ #couchbtn { right: auto; left: calc(156px + var(--sa-left, env(safe-area-inset-left))); }
+    html:not(.padhud):not([data-hands=one]) #couchbtn { right: auto; left: calc(156px + var(--sa-left, env(safe-area-inset-left))); }
     html.padhud #couchbtn, html[data-hands=one] #couchbtn { display: none; }
     /* COUCH NOW (the dummies' run, 12-14): it flashes until the lance is down; a pad, which has no button on screen, gets it while it is called for */
     #couchbtn.call { opacity: 1; animation: couchcall .55s infinite; } @keyframes couchcall { 0%, 100% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 4px #ffd34d; filter: none; scale: 1; } 50% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 13px #ffd34d, 0 0 40px 12px #ff8fc0; filter: brightness(1.55); scale: 1.1; } }
@@ -392,7 +391,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-BIRxPf2A.js"></script>
+  <script type="module" crossorigin src="./assets/index-DJJV1jrB.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>

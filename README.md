@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `e797953` (build 1797268505020), 2026-12-14: Merge ftue-practice: The screen no longer rotates while you ride
+This repository holds only the built game. Release `5243b96` (build 1797276713002), 2026-12-14: Merge ftue-practice: The 1 is back in the count, tilt no longer drifts, BOOST on the left
