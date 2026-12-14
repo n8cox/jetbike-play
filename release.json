@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.85.555",
-  "commit": "95cd982",
-  "subject": "Merge ftue-practice: The title screen takes new builds when left alone",
-  "build": 1797285714032,
-  "releases": 85,
-  "builds": 555,
-  "iterations": 1063,
-  "manHours": 332,
+  "version": "v0.86.556",
+  "commit": "c8ca342",
+  "subject": "Merge ftue-practice: Update checks every 5 minutes, not every 15 seconds",
+  "build": 1797286281754,
+  "releases": 86,
+  "builds": 556,
+  "iterations": 1065,
+  "manHours": 333,
   "sittings": 115,
   "tokens": {
-    "total": 5702893207,
-    "output": 15299266,
+    "total": 5705979573,
+    "output": 15309755,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T22:02:04.491Z",
+  "released": "2026-12-14T22:11:32.684Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
