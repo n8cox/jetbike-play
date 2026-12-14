@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `a8caac9` (build 1797267942012), 2026-12-14: Merge ftue-practice: Training: Vance matches your pace and meets you near the middle
+This repository holds only the built game. Release `e797953` (build 1797268505020), 2026-12-14: Merge ftue-practice: The screen no longer rotates while you ride

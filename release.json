@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.76.546",
-  "commit": "a8caac9",
-  "subject": "Merge ftue-practice: Training: Vance matches your pace and meets you near the middle",
-  "build": 1797267942012,
-  "releases": 76,
-  "builds": 546,
-  "iterations": 1045,
+  "version": "v0.77.547",
+  "commit": "e797953",
+  "subject": "Merge ftue-practice: The screen no longer rotates while you ride",
+  "build": 1797268505020,
+  "releases": 77,
+  "builds": 547,
+  "iterations": 1047,
   "manHours": 329,
   "sittings": 114,
   "tokens": {
-    "total": 5668136536,
-    "output": 15121164,
+    "total": 5674754532,
+    "output": 15142093,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T17:05:50.984Z",
+  "released": "2026-12-14T17:15:14.454Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
