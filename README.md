@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `33eca18` (build 1797236079648), 2026-12-14: Merge ftue-practice: Calmer phone tilt steering, and wall bumps cost a third of the grip
+This repository holds only the built game. Release `b9a77ee` (build 1797236883114), 2026-12-14: Merge ftue-practice: Tilt steers by intent, the camera looks down the list, the title no longer covers a rematch

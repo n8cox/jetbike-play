@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.67.536",
-  "commit": "33eca18",
-  "subject": "Merge ftue-practice: Calmer phone tilt steering, and wall bumps cost a third of the grip",
-  "build": 1797236079648,
-  "releases": 67,
-  "builds": 536,
-  "iterations": 1026,
+  "version": "v0.68.537",
+  "commit": "b9a77ee",
+  "subject": "Merge ftue-practice: Tilt steers by intent, the camera looks down the list, the title no longer covers a rematch",
+  "build": 1797236883114,
+  "releases": 68,
+  "builds": 537,
+  "iterations": 1028,
   "manHours": 324,
   "sittings": 113,
   "tokens": {
-    "total": 5632718951,
-    "output": 14921488,
+    "total": 5636909648,
+    "output": 14943218,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T08:14:48.042Z",
+  "released": "2026-12-14T08:28:11.752Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
