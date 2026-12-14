@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.59.527",
-  "commit": "0f8365e",
-  "subject": "Merge ftue-practice: the installed app is the game: whole, self-applied updates",
-  "build": 1797205857479,
-  "releases": 59,
-  "builds": 527,
-  "iterations": 1008,
-  "manHours": 320,
+  "version": "v0.60.529",
+  "commit": "9dd316b",
+  "subject": "Merge ftue-practice: Chris's bike, the Copperhead",
+  "build": 1797206548842,
+  "releases": 60,
+  "builds": 529,
+  "iterations": 1012,
+  "manHours": 321,
   "sittings": 112,
   "tokens": {
-    "total": 5604963919,
-    "output": 14778601,
+    "total": 5608739672,
+    "output": 14787566,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-13T23:51:04.023Z",
+  "released": "2026-12-14T00:02:41.912Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
