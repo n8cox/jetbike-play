@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.80.550",
-  "commit": "0e386ed",
-  "subject": "Merge ftue-practice: Every rider has their own mix of behaviors",
-  "build": 1797282229246,
-  "releases": 80,
-  "builds": 550,
-  "iterations": 1053,
+  "version": "v0.81.551",
+  "commit": "e499f25",
+  "subject": "Merge ftue-practice: Smooth exit from the turnaround into the middle of the lane",
+  "build": 1797282789880,
+  "releases": 81,
+  "builds": 551,
+  "iterations": 1055,
   "manHours": 332,
   "sittings": 115,
   "tokens": {
-    "total": 5682802788,
-    "output": 15200529,
+    "total": 5684891841,
+    "output": 15209515,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T21:03:58.600Z",
+  "released": "2026-12-14T21:13:19.298Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
