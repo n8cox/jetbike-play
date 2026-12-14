@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.64.533",
-  "commit": "7e2f31b",
-  "subject": "Merge ftue-practice: hang on: grip stamina bars, boost drains the hold, crashes strain and break it",
-  "build": 1797215499473,
-  "releases": 64,
-  "builds": 533,
-  "iterations": 1020,
+  "version": "v0.65.534",
+  "commit": "cbb6dd0",
+  "subject": "Merge ftue-practice: The tower no longer throws a boosting rider into the tilt; a small bump no longer throws a tired rider",
+  "build": 1797234011646,
+  "releases": 65,
+  "builds": 534,
+  "iterations": 1022,
   "manHours": 323,
-  "sittings": 112,
+  "sittings": 113,
   "tokens": {
-    "total": 5627145695,
-    "output": 14892296,
+    "total": 5629219786,
+    "output": 14904563,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T02:31:47.476Z",
+  "released": "2026-12-14T07:40:19.875Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

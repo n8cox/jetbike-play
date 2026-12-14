@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `7e2f31b` (build 1797215499473), 2026-12-14: Merge ftue-practice: hang on: grip stamina bars, boost drains the hold, crashes strain and break it
+This repository holds only the built game. Release `cbb6dd0` (build 1797234011646), 2026-12-14: Merge ftue-practice: The tower no longer throws a boosting rider into the tilt; a small bump no longer throws a tired rider
