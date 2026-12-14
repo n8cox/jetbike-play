@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `aba86b8` (build 1797259849689), 2026-12-14: Merge ftue-practice: Jousting for Dummies: the rings lead the lance from your side over the wall onto the target
+This repository holds only the built game. Release `82e6f69` (build 1797264962240), 2026-12-14: Merge ftue-practice: Page head: search title, description and no-JS text

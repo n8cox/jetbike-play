@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.74.543",
-  "commit": "aba86b8",
-  "subject": "Merge ftue-practice: Jousting for Dummies: the rings lead the lance from your side over the wall onto the target",
-  "build": 1797259849689,
-  "releases": 74,
-  "builds": 543,
-  "iterations": 1040,
-  "manHours": 327,
+  "version": "v0.75.545",
+  "commit": "82e6f69",
+  "subject": "Merge ftue-practice: Page head: search title, description and no-JS text",
+  "build": 1797264962240,
+  "releases": 75,
+  "builds": 545,
+  "iterations": 1043,
+  "manHours": 328,
   "sittings": 114,
   "tokens": {
-    "total": 5664297059,
-    "output": 15105924,
+    "total": 5665931583,
+    "output": 15109392,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T14:50:58.420Z",
+  "released": "2026-12-14T16:16:11.769Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

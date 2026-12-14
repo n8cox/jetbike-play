@@ -5,9 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#120d0a" />
-  <title>JetBike Jousting</title>
+  <title>JetBike Jousting: Physics Motorcycle Browser Game</title>
   <!-- the link preview: the key art (12-10, Nathan: "the new hero image for the game ... everywhere we need it"); og.jpg is cut from art/keyart/jbj-keyart.png -->
-  <meta name="description" content="Jousting on jet bikes — lance, launch, unhorse." />
+  <meta name="description" content="JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and unhorse your rival on jet-powered bikes. Play on phone, tablet or desktop." />
+  <meta name="author" content="Nathan Cox" />
+  <link rel="canonical" href="https://n8cox.github.io/jetbike-play/" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"VideoGame","name":"JetBike Jousting","url":"https://n8cox.github.io/jetbike-play/","image":"https://n8cox.github.io/jetbike-play/og.jpg","genre":["Physics game","Motorcycle game","Jousting"],"gamePlatform":["Web browser","iPad","Steam Deck"],"applicationCategory":"Game","operatingSystem":"Any (web browser)","creator":{"@type":"Person","@id":"https://n8cox.github.io/#nathan","name":"Nathan Cox","url":"https://n8cox.github.io/"},"description":"JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and unhorse your rival on jet-powered bikes. Play on phone, tablet or desktop."}
+  </script>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="JetBike Jousting" />
   <meta property="og:description" content="Jousting on jet bikes — lance, launch, unhorse." />
@@ -387,11 +392,16 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-Dz-gfFAf.js"></script>
+  <script type="module" crossorigin src="./assets/index-CJrERSXP.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="ui"></div>
+  <noscript>
+    <h1>JetBike Jousting</h1>
+    <p>A physics-based browser game about jousting on jet bikes. Couch the lance, hit the boost and unhorse your rival. It plays in the browser on a phone, tablet, Steam Deck or desktop, with touch or a controller, and needs JavaScript on.</p>
+    <p>Designed by <a href="https://n8cox.github.io/">Nathan Cox</a>. <a href="https://github.com/n8cox/jetbike-play#readme">Controls and tester guide</a>.</p>
+  </noscript>
   <div id="boot"><div class="bt"><b>JETBIKE<br>JOUSTING</b><div class="bm"><i></i></div><small>LOADING THE LISTS…</small></div></div>
   <div class="lbox top"></div><div class="lbox bot"></div>
   <div id="rptag" class="ink">REPLAY<small></small></div><div id="rpflash"></div>
