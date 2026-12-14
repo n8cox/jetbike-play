@@ -60,6 +60,15 @@
     .bar i.lost { animation: lost .6s ease-out forwards; }
     @keyframes lost { 0% { background: #fff; } 30% { background: var(--bad); } 100% { background: #2a2622; } }
     .barlabel { position: absolute; left: 16px; font-size: 16px; letter-spacing: .1em; transform: translateY(-3px); }
+    /* HANG ON (grip.ts): yours the width of the screen above your armour, his under his. The buttons and the speedo ride up over it */
+    .hang { position: absolute; left: 14px; height: 15px; background: #2a2622; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; pointer-events: none; }
+    .hang i { position: absolute; inset: 0; transform-origin: 0 50%; background: linear-gradient(#ffe48a, #ffc21f); } .hang.mid i { background: linear-gradient(#ffb36b, #ff7a1a); } .hang.low i { background: linear-gradient(#ff8a7a, #ff3b2a); }
+    .hang b { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; color: #fff; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; }
+    .hang.low { animation: hanglow .35s steps(2) infinite; } @keyframes hanglow { 50% { border-color: #fff; } }
+    #hangR { top: calc(52px + env(safe-area-inset-top)); right: calc(84px + env(safe-area-inset-right)); height: 13px; }
+    #hangP { bottom: calc(35px + env(safe-area-inset-bottom)); right: 14px; }
+    body:has(#hangP) #barP ~ .barlabel { translate: 0 -20px; }
+    body:has(#hangP) :is(#boost, #couchbtn, #actlbl, #speedo) { translate: 0 -30px; }
     .openin { text-align: center; font: 400 18px Bangers, sans-serif; letter-spacing: .06em; color: #fff3d6; }
     .openin b { display: block; font-weight: 400; font-size: 34px; letter-spacing: .25em; text-indent: .25em; color: #ffd34d; animation: openin .5s cubic-bezier(.2,1.6,.4,1) both; }
     .openin em { display: block; font-style: normal; font-size: 40px; line-height: 1; color: #ffd34d; animation: openin .5s .18s cubic-bezier(.2,1.6,.4,1) both; } .openin span { display: block; margin-top: 4px; }
@@ -374,7 +383,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-C19sT1FA.js"></script>
+  <script type="module" crossorigin src="./assets/index-jYxtdU5z.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>
