@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `4b06ee4` (build 1797243190778), 2026-12-14: Merge ftue-practice: Training: every control, one at a time, no rush
+This repository holds only the built game. Release `4d27f38` (build 1797244035493), 2026-12-14: Merge ftue-practice: Jousting for Dummies: ring drones, and a dummy with real impact physics

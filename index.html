@@ -76,6 +76,7 @@
     .prize { flex: none; align-self: center; width: min(300px, 78%); height: 92px; margin: 4px auto 6px; border: 3px solid #0b0806; border-radius: 8px; background: #120d0a center / cover url(assets/ui/prize_garage.jpg); }
     .nextsay { font: 400 19px/1.15 Bangers, sans-serif; letter-spacing: .05em; text-align: center; color: #fff3d6; margin: 2px 0 4px; }
     #score { position: absolute; top: 70px; left: 50%; transform: translateX(-50%); width: max-content; max-width: 94%; text-align: center; font-size: 20px; font-weight: 400; padding: 5px 16px; border-radius: 10px; background: rgba(11,8,6,.92); }
+    @media (max-height: 500px) { html[data-dummies] #score { top: calc(12px + env(safe-area-inset-top)) !important; } }   /* the dummies' run has no armour bars up there, and its longer counter met the verdict (12-14) */
     #score:empty { display: none; }
     #barR { right: calc(84px + env(safe-area-inset-right)) !important; }
     /* VERDICT (critic: huge lines overlapping the horizon, the second crowding the first): placed high in the sky,
@@ -383,7 +384,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-CNDll0iK.js"></script>
+  <script type="module" crossorigin src="./assets/index-DR4vlNK7.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>
