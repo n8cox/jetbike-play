@@ -205,6 +205,25 @@
     .bikead .btn small, .loanend small { display: block; font-size: 16px; letter-spacing: .08em; } .bikead .row .btn { flex: 1; width: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; }
     .ad-price, .loanline { font: 400 17px Bangers, sans-serif; letter-spacing: .06em; text-align: center; color: #fff3d6; } .loanline { color: #8fd0ff; }
     html[data-wide] .ad-name { font-size: 64px; } html[data-wide] .ad-say { font-size: 17px; } html[data-low] .ad-name { font-size: 40px; } html[data-low] .ad-name small { display: inline-block; margin: 0 0 0 10px; font-size: 14px; } html[data-low] .bikead .btn { padding: 8px; } html[data-low] .bikead .btn.go { font-size: 26px; } html[data-low] .ad-say { font-size: 14px; }
+    /* THE NEW BIKE'S AD (12-13, economy.ts bikeTile): a strip where the frame is tall, a poster at the side where it is wide */
+    .btn.adcard { padding: 0; overflow: visible; background: none; border-color: #0b0806; pointer-events: auto; font-family: Bangers, sans-serif; }
+    .btn.adcard::before { content: none; } .adcard .ad-in { display: block; transform: none; position: relative; width: 100%; height: 100%; overflow: hidden; background: linear-gradient(160deg, #ffd34d, #ff8a1a); }
+    .adcard i { position: absolute; left: 34%; top: 60%; width: 900px; height: 900px; margin: -450px; background: repeating-conic-gradient(rgba(255,243,214,.34) 0 8deg, transparent 8deg 16deg); animation: q-ray 60s linear infinite; }
+    .adcard img { position: absolute; left: 4px; bottom: 2px; height: calc(100% - 4px); width: auto; max-width: none; transform: skewX(8deg); -webkit-mask-image: linear-gradient(90deg, #000 72%, transparent 98%); mask-image: linear-gradient(90deg, #000 72%, transparent 98%); }
+    .adcard .ad-new, .adcard em { position: absolute; font-style: normal; letter-spacing: .06em; line-height: 1; white-space: nowrap; }
+    .adcard .ad-new { right: 0; top: 0; padding: 4px 10px 3px; background: #e0301e; color: #fff; font-size: 15px; -webkit-text-stroke: 0; text-shadow: none; animation: ad-blink 1.6s steps(1) infinite; } @keyframes ad-blink { 50% { background: #0b0806; } }
+    .adcard .ad-t { position: absolute; right: 12px; text-align: right; line-height: .95; } .adcard .ad-t b { display: block; font-weight: 400; font-size: 34px; color: #fff; -webkit-text-stroke: 5px #0b0806; paint-order: stroke fill; text-shadow: 3px 3px 0 #0b0806; letter-spacing: .02em; }
+    .adcard .ad-t small { display: block; font-size: 14px; letter-spacing: .1em; color: #0b0806; text-shadow: none; -webkit-text-stroke: 0; margin-top: 3px; }
+    .adcard em { right: 10px; bottom: 7px; padding: 5px 10px 3px; background: #39b964; border: 2px solid #0b0806; color: #fff; font-size: 17px; text-shadow: 1px 1px 0 #0b0806; }
+    .adcard.on-title { height: 124px; width: min(420px, calc(84 * var(--vw, 1vw))); box-sizing: border-box; } .adcard.on-title .ad-t { top: 27px; }
+    .home-screen .ride-dock { z-index: 4; } .adcard.on-garage { position: absolute; z-index: 3; left: 14px; right: 14px; width: auto; max-width: 420px; margin: 0 auto; height: 92px; top: calc(143px + env(safe-area-inset-top)); box-sizing: border-box; } .adcard.on-garage .ad-t { top: 22px; right: 10px; } .adcard.on-garage .ad-t b { font-size: 27px; } .adcard.on-garage .ad-t small { display: none; } .adcard.on-garage em { bottom: 5px; font-size: 15px; }
+    /* a poster: the bike over its name */
+    html[data-wide] .adcard { position: absolute; width: 310px; height: 236px; max-width: none; margin: 0; } html[data-wide] .adcard.on-title { right: calc(4 * var(--vw, 1vw)); bottom: 0; } html[data-wide] .adcard.on-garage { left: 22px; right: auto; top: calc(16 * var(--vh, 1vh)); }
+    html[data-wide] .adcard img { left: 0; bottom: 64px; height: calc(100% - 66px); -webkit-mask-image: none; mask-image: none; } html[data-wide] .adcard i { left: 50%; top: 40%; }
+    html[data-wide] .adcard .ad-t, html[data-wide] .adcard.on-garage .ad-t { top: auto; right: auto; left: 12px; bottom: 9px; text-align: left; } html[data-wide] .adcard .ad-t b { font-size: 38px; } html[data-wide] .adcard .ad-t small { display: block; }
+    html[data-wide] .adcard em { font-size: 16px; right: 8px; bottom: 9px; } html[data-wide] .adcard .ad-in::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 66px; background: #ffd34d; border-top: 4px solid #0b0806; z-index: 0; } html[data-wide] .adcard :is(.ad-t, em, .ad-new) { z-index: 1; }
+    html[data-wide][data-low] .adcard { width: 176px; height: 158px; } html[data-low] .adcard.on-title { right: calc(12px + env(safe-area-inset-right)); } html[data-low] .adcard.on-garage { left: calc(14px + env(safe-area-inset-left)); top: 66px; }
+    html[data-wide][data-low] .adcard .ad-in::after { height: 60px; } html[data-wide][data-low] .adcard img { bottom: 58px; height: calc(100% - 59px); } html[data-wide][data-low] .adcard .ad-t { left: 8px; bottom: 33px; } html[data-wide][data-low] .adcard .ad-t b { font-size: 25px; } html[data-wide][data-low] .adcard .ad-t small { display: none; } html[data-wide][data-low] .adcard em { left: 7px; right: 7px; bottom: 5px; text-align: center; font-size: 15px; }
     /* END-SCREEN TALLY: the bout's result as a scoreboard panel (critic: "no score summary, no best-of-3 result") */
     .tally { display: grid; grid-template-columns: 1fr auto auto auto 1fr; align-items: center; gap: 10px; width: 100%; max-width: 420px;
       padding: 10px 14px; background: rgba(12,9,6,.82); border: 4px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); transform: skewX(-8deg);
@@ -355,7 +374,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-DaE78swl.js"></script>
+  <script type="module" crossorigin src="./assets/index-Do0PfkwT.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>

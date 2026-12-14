@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.61.530",
-  "commit": "bb47569",
-  "subject": "Merge ftue-practice: new bike feature screen and four-joust test ride",
-  "build": 1797210607188,
-  "releases": 61,
-  "builds": 530,
-  "iterations": 1014,
-  "manHours": 322,
+  "version": "v0.62.531",
+  "commit": "8a9bbe9",
+  "subject": "Merge ftue-practice: Copperhead ad on the home menus and along the barrier walls",
+  "build": 1797213824315,
+  "releases": 62,
+  "builds": 531,
+  "iterations": 1016,
+  "manHours": 323,
   "sittings": 112,
   "tokens": {
-    "total": 5612921149,
-    "output": 14814069,
+    "total": 5617699451,
+    "output": 14842608,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T01:10:16.799Z",
+  "released": "2026-12-14T02:03:56.780Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

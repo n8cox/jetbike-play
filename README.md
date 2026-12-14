@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `bb47569` (build 1797210607188), 2026-12-14: Merge ftue-practice: new bike feature screen and four-joust test ride
+This repository holds only the built game. Release `8a9bbe9` (build 1797213824315), 2026-12-14: Merge ftue-practice: Copperhead ad on the home menus and along the barrier walls
