@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.73.542",
-  "commit": "8633ed0",
-  "subject": "Merge ftue-practice: Jousting for Dummies: rings on the left drawn from the lance, the dummy further back, an early COUCH flash",
-  "build": 1797259156357,
-  "releases": 73,
-  "builds": 542,
-  "iterations": 1038,
+  "version": "v0.74.543",
+  "commit": "aba86b8",
+  "subject": "Merge ftue-practice: Jousting for Dummies: the rings lead the lance from your side over the wall onto the target",
+  "build": 1797259849689,
+  "releases": 74,
+  "builds": 543,
+  "iterations": 1040,
   "manHours": 327,
   "sittings": 114,
   "tokens": {
-    "total": 5662539090,
-    "output": 15098857,
+    "total": 5664297059,
+    "output": 15105924,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T14:39:25.265Z",
+  "released": "2026-12-14T14:50:58.420Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
