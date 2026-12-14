@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.68.537",
-  "commit": "b9a77ee",
-  "subject": "Merge ftue-practice: Tilt steers by intent, the camera looks down the list, the title no longer covers a rematch",
-  "build": 1797236883114,
-  "releases": 68,
-  "builds": 537,
-  "iterations": 1028,
-  "manHours": 324,
+  "version": "v0.69.538",
+  "commit": "8811d88",
+  "subject": "Merge ftue-practice: Qualifier: no dummies, a real joust",
+  "build": 1797238509383,
+  "releases": 69,
+  "builds": 538,
+  "iterations": 1030,
+  "manHours": 325,
   "sittings": 113,
   "tokens": {
-    "total": 5636909648,
-    "output": 14943218,
+    "total": 5641940624,
+    "output": 14964415,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T08:28:11.752Z",
+  "released": "2026-12-14T08:55:17.685Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
