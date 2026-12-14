@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `7f2a62d` (build 1797238970624), 2026-12-14: Merge ftue-practice: Training: spar with Vance, off the ladder
+This repository holds only the built game. Release `4b06ee4` (build 1797243190778), 2026-12-14: Merge ftue-practice: Training: every control, one at a time, no rush

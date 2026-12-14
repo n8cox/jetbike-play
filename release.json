@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.70.539",
-  "commit": "7f2a62d",
-  "subject": "Merge ftue-practice: Training: spar with Vance, off the ladder",
-  "build": 1797238970624,
-  "releases": 70,
-  "builds": 539,
-  "iterations": 1032,
-  "manHours": 325,
+  "version": "v0.71.540",
+  "commit": "4b06ee4",
+  "subject": "Merge ftue-practice: Training: every control, one at a time, no rush",
+  "build": 1797243190778,
+  "releases": 71,
+  "builds": 540,
+  "iterations": 1034,
+  "manHours": 326,
   "sittings": 113,
   "tokens": {
-    "total": 5644588308,
-    "output": 14977868,
+    "total": 5651504144,
+    "output": 15022033,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T09:02:58.798Z",
+  "released": "2026-12-14T10:13:19.384Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
