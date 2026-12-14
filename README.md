@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `cbb6dd0` (build 1797234011646), 2026-12-14: Merge ftue-practice: The tower no longer throws a boosting rider into the tilt; a small bump no longer throws a tired rider
+This repository holds only the built game. Release `ea80ce9` (build 1797234916325), 2026-12-14: Merge ftue-practice: The Copperhead is built by Buster Cherry

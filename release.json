@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.65.534",
-  "commit": "cbb6dd0",
-  "subject": "Merge ftue-practice: The tower no longer throws a boosting rider into the tilt; a small bump no longer throws a tired rider",
-  "build": 1797234011646,
-  "releases": 65,
-  "builds": 534,
-  "iterations": 1022,
-  "manHours": 323,
+  "version": "v0.66.535",
+  "commit": "ea80ce9",
+  "subject": "Merge ftue-practice: The Copperhead is built by Buster Cherry",
+  "build": 1797234916325,
+  "releases": 66,
+  "builds": 535,
+  "iterations": 1024,
+  "manHours": 324,
   "sittings": 113,
   "tokens": {
-    "total": 5629219786,
-    "output": 14904563,
+    "total": 5630767819,
+    "output": 14908778,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T07:40:19.875Z",
+  "released": "2026-12-14T07:55:24.723Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
