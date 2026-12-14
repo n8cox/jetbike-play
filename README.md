@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `9022218` (build 1797285401408), 2026-12-14: Merge ftue-practice: Out of focus the game rests: silent, paused, nothing drawn
+This repository holds only the built game. Release `95cd982` (build 1797285714032), 2026-12-14: Merge ftue-practice: The title screen takes new builds when left alone
