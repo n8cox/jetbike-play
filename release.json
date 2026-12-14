@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.62.531",
-  "commit": "8a9bbe9",
-  "subject": "Merge ftue-practice: Copperhead ad on the home menus and along the barrier walls",
-  "build": 1797213824315,
-  "releases": 62,
-  "builds": 531,
-  "iterations": 1016,
+  "version": "v0.63.532",
+  "commit": "c92b998",
+  "subject": "Merge ftue-practice: a couched lance stays couched out of the turnaround",
+  "build": 1797214109618,
+  "releases": 63,
+  "builds": 532,
+  "iterations": 1018,
   "manHours": 323,
   "sittings": 112,
   "tokens": {
-    "total": 5617699451,
-    "output": 14842608,
+    "total": 5620375053,
+    "output": 14848858,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T02:03:56.780Z",
+  "released": "2026-12-14T02:08:38.799Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
