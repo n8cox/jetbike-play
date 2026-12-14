@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `1fb4628` (build 1797283598156), 2026-12-14: Merge ftue-practice: iPad drew dark then black: safe soft shadows, medium start, picture watch with recovery
+This repository holds only the built game. Release `f64ee47` (build 1797284133981), 2026-12-14: Merge ftue-practice: Boost: Burnout-style camera punch and per-pixel motion blur
