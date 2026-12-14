@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.81.551",
-  "commit": "e499f25",
-  "subject": "Merge ftue-practice: Smooth exit from the turnaround into the middle of the lane",
-  "build": 1797282789880,
-  "releases": 81,
-  "builds": 551,
-  "iterations": 1055,
+  "version": "v0.82.552",
+  "commit": "1fb4628",
+  "subject": "Merge ftue-practice: iPad drew dark then black: safe soft shadows, medium start, picture watch with recovery",
+  "build": 1797283598156,
+  "releases": 82,
+  "builds": 552,
+  "iterations": 1057,
   "manHours": 332,
   "sittings": 115,
   "tokens": {
-    "total": 5684891841,
-    "output": 15209515,
+    "total": 5690252451,
+    "output": 15236235,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T21:13:19.298Z",
+  "released": "2026-12-14T21:26:48.170Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
