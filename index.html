@@ -99,6 +99,9 @@
     html[data-orient=landscape]:not(.padhud):not([data-hands=one]) #couchbtn { right: auto; left: calc(156px + env(safe-area-inset-left)); }
     html[data-orient=portrait] #boost.open-l ~ #couchbtn { right: auto; left: calc(156px + env(safe-area-inset-left)); }
     html.padhud #couchbtn, html[data-hands=one] #couchbtn { display: none; }
+    /* COUCH NOW (the dummies' run, 12-14): it flashes until the lance is down; a pad, which has no button on screen, gets it while it is called for */
+    #couchbtn.call { opacity: 1; animation: couchcall .55s infinite; } @keyframes couchcall { 0%, 100% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 4px #ffd34d; filter: none; scale: 1; } 50% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 13px #ffd34d, 0 0 40px 12px #ff8fc0; filter: brightness(1.55); scale: 1.1; } }
+    html.padhud #couchbtn.call { display: flex; } html.padhud #couchbtn.call::after { content: attr(data-key); position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); white-space: nowrap; background: #0b0806; color: #ffd34d; border-radius: 8px; padding: 2px 8px; font-size: 16px; }
     #boost.held { transform: scale(.92); background: radial-gradient(#fff3c4, #ffb15a); }
     /* FUEL RING (critic: "a separate unlabelled bar"): the burn left is a ring around the BOOST button itself */
     #boost { --fuel: 100; }
@@ -384,7 +387,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-DR4vlNK7.js"></script>
+  <script type="module" crossorigin src="./assets/index-DP3QOYuq.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>

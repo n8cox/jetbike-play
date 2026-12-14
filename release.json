@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.72.541",
-  "commit": "4d27f38",
-  "subject": "Merge ftue-practice: Jousting for Dummies: ring drones, and a dummy with real impact physics",
-  "build": 1797244035493,
-  "releases": 72,
-  "builds": 541,
-  "iterations": 1036,
-  "manHours": 326,
-  "sittings": 113,
+  "version": "v0.73.542",
+  "commit": "8633ed0",
+  "subject": "Merge ftue-practice: Jousting for Dummies: rings on the left drawn from the lance, the dummy further back, an early COUCH flash",
+  "build": 1797259156357,
+  "releases": 73,
+  "builds": 542,
+  "iterations": 1038,
+  "manHours": 327,
+  "sittings": 114,
   "tokens": {
-    "total": 5659156204,
-    "output": 15073390,
+    "total": 5662539090,
+    "output": 15098857,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T10:27:23.174Z",
+  "released": "2026-12-14T14:39:25.265Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

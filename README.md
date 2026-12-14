@@ -53,4 +53,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `4d27f38` (build 1797244035493), 2026-12-14: Merge ftue-practice: Jousting for Dummies: ring drones, and a dummy with real impact physics
+This repository holds only the built game. Release `8633ed0` (build 1797259156357), 2026-12-14: Merge ftue-practice: Jousting for Dummies: rings on the left drawn from the lance, the dummy further back, an early COUCH flash
