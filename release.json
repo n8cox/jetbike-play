@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.87.557",
-  "commit": "0ad487f",
-  "subject": "Merge ftue-practice: Steam Deck controller setup, in the game and the guide",
-  "build": 1797288530580,
-  "releases": 87,
-  "builds": 557,
-  "iterations": 1067,
-  "manHours": 333,
-  "sittings": 115,
+  "version": "v0.88.558",
+  "commit": "544322b",
+  "subject": "Merge ftue-practice: The Cauldron: a volcano in Journey to jump",
+  "build": 1797322871433,
+  "releases": 88,
+  "builds": 558,
+  "iterations": 1069,
+  "manHours": 334,
+  "sittings": 116,
   "tokens": {
-    "total": 5712866504,
-    "output": 15327628,
+    "total": 5732620711,
+    "output": 15415638,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-14T22:49:01.012Z",
+  "released": "2026-12-15T08:21:24.025Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
