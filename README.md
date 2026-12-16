@@ -60,4 +60,4 @@ your controller's own button names on screen.
 - **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
 
 ---
-This repository holds only the built game. Release `544322b` (build 1797322871433), 2026-12-15: Merge ftue-practice: The Cauldron: a volcano in Journey to jump
+This repository holds only the built game. Release `6517294` (build 1797382644478), 2026-12-16: Merge ftue-practice: The rival's headlight: see him coming on a small screen

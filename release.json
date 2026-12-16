@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.88.558",
-  "commit": "544322b",
-  "subject": "Merge ftue-practice: The Cauldron: a volcano in Journey to jump",
-  "build": 1797322871433,
-  "releases": 88,
-  "builds": 558,
-  "iterations": 1069,
-  "manHours": 334,
-  "sittings": 116,
+  "version": "v0.89.560",
+  "commit": "6517294",
+  "subject": "Merge ftue-practice: The rival's headlight: see him coming on a small screen",
+  "build": 1797382644478,
+  "releases": 89,
+  "builds": 560,
+  "iterations": 1074,
+  "manHours": 335,
+  "sittings": 118,
   "tokens": {
-    "total": 5732620711,
-    "output": 15415638,
+    "total": 5743000200,
+    "output": 15458652,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-15T08:21:24.025Z",
+  "released": "2026-12-16T00:57:34.891Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
