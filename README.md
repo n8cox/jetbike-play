@@ -57,7 +57,9 @@ your controller's own button names on screen.
 ### Feedback
 - The first launch asks whether to share **anonymous play data**: the device type, controller, what you played, scores,
   frame rate and errors. It never sends names, emails or location. Either answer is fine.
-- **💬 FEEDBACK** (bottom right, in the garage and menus) sends a written note, along with what you were doing.
+- To send a note, open **SETTINGS → FEEDBACK → SEND FEEDBACK**, or tap the **wall phone** in the garage. It goes along
+  with what you were doing. Notes only send while **Share anonymous play data** is ticked, in
+  that same window.
 
 ---
 This repository holds only the built game. Release `6517294` (build 1797382644478), 2026-12-16: Merge ftue-practice: The rival's headlight: see him coming on a small screen
