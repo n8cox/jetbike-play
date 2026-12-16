@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `6517294` (build 1797382644478), 2026-12-16: Merge ftue-practice: The rival's headlight: see him coming on a small screen
+This repository holds only the built game. Release `cd05ef2` (build 1797460060634), 2026-12-16: Merge ftue-practice: one version on every platform

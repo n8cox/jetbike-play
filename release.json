@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.89.560",
-  "commit": "6517294",
-  "subject": "Merge ftue-practice: The rival's headlight: see him coming on a small screen",
-  "build": 1797382644478,
-  "releases": 89,
-  "builds": 560,
-  "iterations": 1074,
-  "manHours": 335,
-  "sittings": 118,
+  "version": "v0.90.561",
+  "commit": "cd05ef2",
+  "subject": "Merge ftue-practice: one version on every platform",
+  "build": 1797460060634,
+  "releases": 90,
+  "builds": 561,
+  "iterations": 1089,
+  "manHours": 339,
+  "sittings": 122,
   "tokens": {
-    "total": 5743000200,
-    "output": 15458652,
+    "total": 5777084336,
+    "output": 15615288,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-16T00:57:34.891Z",
+  "released": "2026-12-16T22:27:52.822Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
