@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.1.45",
-  "commit": "3e04285",
+  "version": "v0.93.564",
+  "commit": "3e042853",
   "subject": "SQUIRE stops flashing and preselecting once every Squire training is done (#9)",
-  "build": 1797611711056,
-  "releases": 1,
-  "builds": 45,
-  "iterations": 104,
-  "manHours": 29,
-  "sittings": 15,
+  "build": 1797611843222,
+  "releases": 93,
+  "builds": 564,
+  "iterations": 1095,
+  "manHours": 344,
+  "sittings": 125,
   "tokens": {
     "total": 5777084336,
     "output": 15615288,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-18T16:35:18.594Z",
+  "released": "2026-12-18T16:37:28.180Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
