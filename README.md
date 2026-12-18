@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `80001ea` (build 1797599503611), 2026-12-18: Controls R&D: camera tilt simulation, ?inputlog for every input, and a controls suite on every device (#6)
+This repository holds only the built game. Release `3e04285` (build 1797611711056), 2026-12-18: SQUIRE stops flashing and preselecting once every Squire training is done (#9)
