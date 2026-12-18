@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `3e042853` (build 1797611843222), 2026-12-18: SQUIRE stops flashing and preselecting once every Squire training is done (#9)
+This repository holds only the built game. Release `6eab270` (build 1797613985183), 2026-12-18: SETTINGS > INTERFACE MAP: every screen and input as a hypergraph (#10)

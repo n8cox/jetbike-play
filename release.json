@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.93.564",
-  "commit": "3e042853",
-  "subject": "SQUIRE stops flashing and preselecting once every Squire training is done (#9)",
-  "build": 1797611843222,
-  "releases": 93,
-  "builds": 564,
-  "iterations": 1095,
+  "version": "v0.94.565",
+  "commit": "6eab270",
+  "subject": "SETTINGS > INTERFACE MAP: every screen and input as a hypergraph (#10)",
+  "build": 1797613985183,
+  "releases": 94,
+  "builds": 565,
+  "iterations": 1096,
   "manHours": 344,
   "sittings": 125,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-18T16:37:28.180Z",
+  "released": "2026-12-18T17:13:13.872Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
