@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.90.561",
-  "commit": "cd05ef2",
-  "subject": "Merge ftue-practice: one version on every platform",
-  "build": 1797460060634,
-  "releases": 90,
-  "builds": 561,
-  "iterations": 1089,
-  "manHours": 339,
-  "sittings": 122,
+  "version": "v0.91.563",
+  "commit": "80001ea",
+  "subject": "Controls R&D: camera tilt simulation, ?inputlog for every input, and a controls suite on every device (#6)",
+  "build": 1797599503611,
+  "releases": 91,
+  "builds": 563,
+  "iterations": 1092,
+  "manHours": 340,
+  "sittings": 125,
   "tokens": {
     "total": 5777084336,
     "output": 15615288,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-16T22:27:52.822Z",
+  "released": "2026-12-18T13:11:51.238Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

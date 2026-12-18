@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `cd05ef2` (build 1797460060634), 2026-12-16: Merge ftue-practice: one version on every platform
+This repository holds only the built game. Release `80001ea` (build 1797599503611), 2026-12-18: Controls R&D: camera tilt simulation, ?inputlog for every input, and a controls suite on every device (#6)

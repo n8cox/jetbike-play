@@ -43,6 +43,26 @@
     html:not(.fl) #boot .bt { visibility: hidden; }
   </style>
   <script>
+    // THE QA RUN'S OWN SAVE (qarun.ts, 12-17): while a QA run is on (SETTINGS → QA AUTOPLAY, or ?qaplay=skilled|clumsy|idle
+    // &path=led|joust&bouts=5), every localStorage key the game touches is read and written under "jbjqa:", so the run starts
+    // as a true new game and the player's own save is never read, written or reset. It runs before any game code.
+    (function () { try {
+      var q = new URLSearchParams(location.search), ss = sessionStorage, K = "jbj.qaplay";
+      if (q.has("qaplay")) { var pr = q.get("qaplay"); ss.setItem(K, JSON.stringify({ profile: /^(skilled|clumsy|idle)$/.test(pr) ? pr : "skilled", path: q.get("path") === "joust" ? "joust" : "led", bouts: Math.max(1, Math.min(12, +(q.get("bouts") || 5) || 5)), fresh: 1, t0: Date.now() }));
+        ss.removeItem(K + ".rep"); ["qaplay", "path", "bouts"].forEach(function (k) { q.delete(k); }); var qs = q.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); }
+      var raw = ss.getItem(K); if (!raw) return;
+      var cfg = JSON.parse(raw), real = window.localStorage, P = "jbjqa:";
+      var mine = function () { var a = []; for (var i = 0; i < real.length; i++) { var k = real.key(i); if (k && k.indexOf(P) === 0) a.push(k); } return a; };
+      if (cfg.fresh) { mine().forEach(function (k) { real.removeItem(k); }); cfg.fresh = 0; ss.setItem(K, JSON.stringify(cfg)); }
+      var st = { getItem: function (k) { return real.getItem(P + k); }, setItem: function (k, v) { real.setItem(P + k, String(v)); }, removeItem: function (k) { real.removeItem(P + k); },
+        clear: function () { mine().forEach(function (k) { real.removeItem(k); }); }, key: function (n) { var k = mine()[n]; return k ? k.slice(P.length) : null; } };
+      Object.defineProperty(st, "length", { get: function () { return mine().length; } });
+      Object.defineProperty(window, "localStorage", { configurable: true, get: function () { return st; } });
+      if (window.localStorage !== st || localStorage !== st) { ss.removeItem(K); location.reload(); return; }   // never a run on the player's own save
+      window.__qaplay = cfg;
+    } catch (e) { /* storage blocked: no QA run */ } })();
+  </script>
+  <script>
     (function () { var d = document.documentElement, on = function () { d.classList.add("fl"); };
       setTimeout(on, 4000);
       if (document.fonts && document.fonts.load) document.fonts.load('400 40px "Bangers"', "JETBIKE").then(on, on); else on(); })();
@@ -391,7 +411,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/index-CRfsYH5s.js"></script>
+  <script type="module" crossorigin src="./assets/index-V46FyFB6.js"></script>
 </head>
 <body>
   <canvas id="game"></canvas>
