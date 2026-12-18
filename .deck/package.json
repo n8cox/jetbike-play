@@ -1,0 +1,20 @@
+{
+  "name": "jetbike-jousting",
+  "productName": "JetBike Jousting",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JetBike Jousting, as a desktop app (Steam Deck first)",
+  "author": "Nathan Cox",
+  "main": "main.cjs",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "45.7.0", "electron-builder": "26.18.0" },
+  "build": {
+    "appId": "io.github.n8cox.jetbikejousting",
+    "directories": { "output": "out", "buildResources": "build" },
+    "files": ["main.cjs", "update.cjs", "preload.cjs", "package.json"],
+    "extraResources": [{ "from": "../web/dist", "to": "game", "filter": ["**/*", "!review/**", "!**/.DS_Store", "!**/*.import"] }],
+    "electronLanguages": ["en-US"],
+    "linux": { "target": [{ "target": "AppImage", "arch": ["x64"] }], "category": "Game", "icon": "build/icon.png", "artifactName": "JetBikeJousting-${arch}.AppImage" },
+    "publish": null
+  }
+}

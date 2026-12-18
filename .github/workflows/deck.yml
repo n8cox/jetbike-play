@@ -1,0 +1,46 @@
+# THE STEAM DECK DOWNLOAD, BUILT BY GITHUB ON EVERY RELEASE (12-18, Nathan: "build the steam deck version and keep it up to
+# date automatically with all updates"). Source: desktop/deck.yml in jetbike-jousting; tools/release_play.mjs copies it here,
+# with the app's shell (main.cjs, update.cjs, preload.cjs…) in .deck/, on every release, so it never drifts from the source.
+# It packs the very files the site serves, so the download is always the live build, whichever machine shipped it.
+# Cost: this repository is public, so its Actions minutes are free; it uploads no artifacts (the app is a release asset only).
+name: Steam Deck app
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: deck, cancel-in-progress: false }
+jobs:
+  deck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is this build's app already up?
+        id: v
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          v=$(node -p 'require("./version.json").v')
+          echo "tag=deck-$v" >> "$GITHUB_OUTPUT"
+          echo "at=$(node -p 'new Date(require("./release.json").released).toISOString().slice(0,16).replace("T"," ")') UTC" >> "$GITHUB_OUTPUT"
+          if gh release view "deck-$v" -R "$GITHUB_REPOSITORY" --json tagName >/dev/null 2>&1; then echo "up=1" >> "$GITHUB_OUTPUT"; echo "deck-$v is already up"; fi
+      - uses: actions/setup-node@v4
+        if: steps.v.outputs.up != '1'
+        with: { node-version: 22 }
+      - name: Build the AppImage from the live files
+        if: steps.v.outputs.up != '1'
+        run: |
+          mkdir -p /tmp/b/web/dist && cp -r .deck /tmp/b/desktop
+          tar --exclude=./.git --exclude=./.github --exclude=./.deck --exclude=./verified --exclude=./README.md --exclude=./release.json \
+              --exclude=./qa.json --exclude=./.gitignore --exclude=./.nojekyll -cf - . | tar -xf - -C /tmp/b/web/dist
+          cd /tmp/b/desktop && npm ci --no-fund --no-audit && npx electron-builder --linux AppImage --x64 --publish never
+          ls -la out/*.AppImage
+      - name: Publish it as the latest Steam Deck download
+        if: steps.v.outputs.up != '1'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          f=/tmp/b/desktop/out/JetBikeJousting-x86_64.AppImage
+          gh release create "${{ steps.v.outputs.tag }}" "$f" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Steam Deck app, build ${{ steps.v.outputs.at }}" --notes-file /tmp/b/desktop/RELEASE.md
+          got=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName,assets --jq '.tagName + " " + (.assets[0].size|tostring)')
+          [ "$got" = "${{ steps.v.outputs.tag }} $(stat -c %s "$f")" ] || { echo "the latest download is NOT this build: $got"; exit 1; }
+          echo "the Steam Deck download is ${{ steps.v.outputs.tag }}, the same build as the site"
