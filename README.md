@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `6eab270` (build 1797613985183), 2026-12-18: SETTINGS > INTERFACE MAP: every screen and input as a hypergraph (#10)
+This repository holds only the built game. Release `ece260b` (build 1797702728971), 2026-12-19: Rival's headlight stays its true size at every distance (#11)

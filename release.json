@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.94.565",
-  "commit": "6eab270",
-  "subject": "SETTINGS > INTERFACE MAP: every screen and input as a hypergraph (#10)",
-  "build": 1797613985183,
-  "releases": 94,
-  "builds": 565,
-  "iterations": 1096,
-  "manHours": 344,
-  "sittings": 125,
+  "version": "v0.95.566",
+  "commit": "ece260b",
+  "subject": "Rival's headlight stays its true size at every distance (#11)",
+  "build": 1797702728971,
+  "releases": 95,
+  "builds": 566,
+  "iterations": 1097,
+  "manHours": 345,
+  "sittings": 126,
   "tokens": {
     "total": 5777084336,
     "output": 15615288,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-18T17:13:13.872Z",
+  "released": "2026-12-19T17:52:14.346Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
