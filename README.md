@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `ece260b` (build 1797702728971), 2026-12-19: Rival's headlight stays its true size at every distance (#11)
+This repository holds only the built game. Release `9c91e76` (build 1797786371497), 2026-12-20: Merge small-fixes: sound comes back after a refusal, SETTINGS labels readable, Vite 6.4.6

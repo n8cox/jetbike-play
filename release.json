@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.95.566",
-  "commit": "ece260b",
-  "subject": "Rival's headlight stays its true size at every distance (#11)",
-  "build": 1797702728971,
-  "releases": 95,
-  "builds": 566,
-  "iterations": 1097,
-  "manHours": 345,
-  "sittings": 126,
+  "version": "v0.96.569",
+  "commit": "9c91e76",
+  "subject": "Merge small-fixes: sound comes back after a refusal, SETTINGS labels readable, Vite 6.4.6",
+  "build": 1797786371497,
+  "releases": 96,
+  "builds": 569,
+  "iterations": 1103,
+  "manHours": 347,
+  "sittings": 128,
   "tokens": {
-    "total": 5777084336,
-    "output": 15615288,
+    "total": 5791475876,
+    "output": 15671956,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-19T17:52:14.346Z",
+  "released": "2026-12-20T17:06:22.696Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
