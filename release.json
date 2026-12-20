@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.97.572",
-  "commit": "b23a503",
-  "subject": "Merge gear-paint: T2 chest plate built and painted in our own code (no Hunyuan, no FLUX paint); helm and chest plate fit in a fixed order, so MIRA and RONIN no longer wear shards",
-  "build": 1797799998483,
-  "releases": 97,
-  "builds": 572,
-  "iterations": 1110,
-  "manHours": 351,
+  "version": "v0.98.574",
+  "commit": "2619afe",
+  "subject": "Merge gear-t3: T3 gold chest plate built and painted in our own code: tapered, round shoulder caps, polished gold",
+  "build": 1797808898468,
+  "releases": 98,
+  "builds": 574,
+  "iterations": 1116,
+  "manHours": 354,
   "sittings": 128,
   "tokens": {
-    "total": 5806817639,
-    "output": 15747528,
+    "total": 5816190555,
+    "output": 15790945,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-20T20:53:31.451Z",
+  "released": "2026-12-20T23:21:49.080Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
