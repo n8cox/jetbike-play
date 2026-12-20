@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `9c91e76` (build 1797786371497), 2026-12-20: Merge small-fixes: sound comes back after a refusal, SETTINGS labels readable, Vite 6.4.6
+This repository holds only the built game. Release `b23a503` (build 1797799998483), 2026-12-20: Merge gear-paint: T2 chest plate built and painted in our own code (no Hunyuan, no FLUX paint); helm and chest plate fit in a fixed order, so MIRA and RONIN no longer wear shards

@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.96.569",
-  "commit": "9c91e76",
-  "subject": "Merge small-fixes: sound comes back after a refusal, SETTINGS labels readable, Vite 6.4.6",
-  "build": 1797786371497,
-  "releases": 96,
-  "builds": 569,
-  "iterations": 1103,
-  "manHours": 347,
+  "version": "v0.97.572",
+  "commit": "b23a503",
+  "subject": "Merge gear-paint: T2 chest plate built and painted in our own code (no Hunyuan, no FLUX paint); helm and chest plate fit in a fixed order, so MIRA and RONIN no longer wear shards",
+  "build": 1797799998483,
+  "releases": 97,
+  "builds": 572,
+  "iterations": 1110,
+  "manHours": 351,
   "sittings": 128,
   "tokens": {
-    "total": 5791475876,
-    "output": 15671956,
+    "total": 5806817639,
+    "output": 15747528,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-20T17:06:22.696Z",
+  "released": "2026-12-20T20:53:31.451Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
