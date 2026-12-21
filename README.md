@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `c2ba69f` (build 1797814653010), 2026-12-21: Merge workshop: The workshop: artists make the game's models (workshop.html)
+This repository holds only the built game. Release `ae6228c` (build 1797857401275), 2026-12-21: Merge autoresearch-physics: Polish: lance feel, pure physics, sudden death rides on, three passes, Journey to the Cauldron, boost camera, victory S restored

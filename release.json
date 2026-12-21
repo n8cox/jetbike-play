@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.99.575",
-  "commit": "c2ba69f",
-  "subject": "Merge workshop: The workshop: artists make the game's models (workshop.html)",
-  "build": 1797814653010,
-  "releases": 99,
-  "builds": 575,
-  "iterations": 1119,
-  "manHours": 355,
-  "sittings": 128,
+  "version": "v0.100.622",
+  "commit": "ae6228c",
+  "subject": "Merge autoresearch-physics: Polish: lance feel, pure physics, sudden death rides on, three passes, Journey to the Cauldron, boost camera, victory S restored",
+  "build": 1797857401275,
+  "releases": 100,
+  "builds": 622,
+  "iterations": 1207,
+  "manHours": 363,
+  "sittings": 130,
   "tokens": {
-    "total": 5825790805,
-    "output": 15839573,
+    "total": 6008758130,
+    "output": 16353915,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-21T00:57:45.117Z",
+  "released": "2026-12-21T12:50:14.007Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
