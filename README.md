@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `4156df1` (build 1797868502206), 2026-12-21: Merge autoresearch-physics: Instant replay shows the blow: one shot behind the falling rider, slow until he is down
+This repository holds only the built game. Release `4165122` (build 1797888241140), 2026-12-21: Merge approach-slow: slow motion as the riders meet: opens on the approach, follows through the pass, longer on a strike
