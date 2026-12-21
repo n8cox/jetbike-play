@@ -1,0 +1,259 @@
+{
+ "repo": "n8cox/jetbike-jousting",
+ "pieces": [
+  {
+   "id": "kess",
+   "name": "KESS, the rider",
+   "kind": "Rider",
+   "level": "Advanced",
+   "model": "assets/rigged/vanguard.glb",
+   "concepts": [
+    "workshop/concepts/v2_kess_h4.webp",
+    "workshop/concepts/rider_kess_back_51.webp"
+   ],
+   "brief": "One of the four riders. Black armour, a yellow scarf, a green visor and two antennae. Sits astride the bike, hands on the bars.",
+   "tris": 20000,
+   "rig": true,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "mira",
+   "name": "MIRA, the rider",
+   "kind": "Rider",
+   "level": "Advanced",
+   "model": "assets/rigged/surge.glb",
+   "concepts": [
+    "workshop/concepts/v2_mira_k13.webp",
+    "workshop/concepts/rider_mira_back_51.webp"
+   ],
+   "brief": "One of the four riders, the Surge house. Magenta and black, a masked face with a bright visor.",
+   "tris": 20000,
+   "rig": true,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "ronin",
+   "name": "RONIN, the rider",
+   "kind": "Rider",
+   "level": "Advanced",
+   "model": "assets/rigged/bastion.glb",
+   "concepts": [
+    "workshop/concepts/v2_ronin_k6.webp",
+    "workshop/concepts/rider_ronin_back_51.webp"
+   ],
+   "brief": "One of the four riders, the Bastion house. The heavy one: broad, armoured, olive and gold.",
+   "tris": 20000,
+   "rig": true,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "vance",
+   "name": "VANCE, the rider",
+   "kind": "Rider",
+   "level": "Advanced",
+   "model": "assets/rigged/wisp.glb",
+   "concepts": [
+    "workshop/concepts/v2_vance_k6.webp",
+    "workshop/concepts/rider_vance_back_51.webp"
+   ],
+   "brief": "One of the four riders, the Wisp house. Light and fast: white, silver and cyan.",
+   "tris": 20000,
+   "rig": true,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "knight",
+   "name": "The stone knight",
+   "kind": "Statue",
+   "level": "Intermediate",
+   "model": "assets/arena/circus/knight.glb",
+   "concepts": [
+    "workshop/concepts/knight_k_11.webp",
+    "workshop/concepts/knight_SHEET_concept_vs_build.webp"
+   ],
+   "brief": "A huge statue of a knight with a lance and shield that stands over the arena. It doesn't move, so it needs no rig.",
+   "tris": 30000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "helm_t2",
+   "name": "Steel helm",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/helm_t2.glb",
+   "concepts": [
+    "workshop/concepts/gear_helm_t2_open.webp",
+    "workshop/concepts/gear_game_helm_t2.webp"
+   ],
+   "brief": "The tier 2 helmet, worn over each rider's head. Its face stays open so the rider's face shows.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "helm_t3",
+   "name": "Gold helm",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/helm_t3.glb",
+   "concepts": [
+    "workshop/concepts/gear_helm_t3_17.webp",
+    "workshop/concepts/gear_game_helm_t3.webp"
+   ],
+   "brief": "The tier 3 helmet: engraved gold, a crest, ear guards. Its face stays open.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "engine_t2",
+   "name": "Steel engine",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/engine_t2.glb",
+   "concepts": [
+    "workshop/concepts/gear_engine_t2_17.webp",
+    "workshop/concepts/gear_game_engine_t2_chase.webp"
+   ],
+   "brief": "The tier 2 engine on the bike's rear deck. The chase camera looks straight at its bells.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "engine_t3",
+   "name": "Gold engine",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/engine_t3.glb",
+   "concepts": [
+    "workshop/concepts/gear_engine_t3_17.webp",
+    "workshop/concepts/gear_game_engine_t3_chase.webp"
+   ],
+   "brief": "The tier 3 engine: gold and ornate, same place on the bike.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "thruster_t2",
+   "name": "Steel thrusters",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/thruster_t2.glb",
+   "concepts": [
+    "workshop/concepts/gear_thruster_t2_17.webp",
+    "workshop/concepts/gear_game_thruster_plating.webp"
+   ],
+   "brief": "A twin pod over the bike's two nozzles; its mouths face the chase camera.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "thruster_t3",
+   "name": "Gold thrusters",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/thruster_t3.glb",
+   "concepts": [
+    "workshop/concepts/gear_thruster_t3_5.webp",
+    "workshop/concepts/gear_game_thruster_plating.webp"
+   ],
+   "brief": "The tier 3 twin pod, gold.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "plating_t2",
+   "name": "Steel plating",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/plating_t2.glb",
+   "concepts": [
+    "workshop/concepts/gear_plating_t2_5.webp",
+    "workshop/concepts/gear_game_thruster_plating.webp"
+   ],
+   "brief": "A riveted cowl over the bike's headlamp.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "plating_t3",
+   "name": "Gold plating",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/plating_t3.glb",
+   "concepts": [
+    "workshop/concepts/gear_plating_t3_17.webp",
+    "workshop/concepts/gear_game_thruster_plating.webp"
+   ],
+   "brief": "The gold crest shield on each flank of the bike (one model, mirrored).",
+   "tris": 3000,
+   "rig": false,
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "lance_hilt",
+   "name": "Lance hilt",
+   "kind": "Weapon",
+   "level": "Starter",
+   "model": "assets/lances/lance.glb",
+   "concepts": [
+    "workshop/concepts/v2_lance_hilt.webp"
+   ],
+   "brief": "The grip and the big guard of the lance. The shaft is already ours: only the hilt is wanted.",
+   "tris": 3000,
+   "rig": false,
+   "part": "the hilt only",
+   "wanted": true,
+   "madeBy": "a licensed generator (to be replaced)"
+  },
+  {
+   "id": "cuirass_t2",
+   "name": "Steel chest plate",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/cuirass_t2.glb",
+   "concepts": [
+    "workshop/concepts/gear_cuirass_t2_5.webp"
+   ],
+   "brief": "Built in code on 12-20. Already ours, but a hand-made one would beat it.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": false,
+   "madeBy": "code"
+  },
+  {
+   "id": "cuirass_t3",
+   "name": "Gold chest plate",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/cuirass_t3.glb",
+   "concepts": [
+    "workshop/concepts/gear_cuirass_t3_5.webp"
+   ],
+   "brief": "Built in code on 12-20. Already ours, but a hand-made one would beat it.",
+   "tris": 3000,
+   "rig": false,
+   "wanted": false,
+   "madeBy": "code"
+  }
+ ]
+}

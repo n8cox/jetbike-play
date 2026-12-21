@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `2619afe` (build 1797808898468), 2026-12-20: Merge gear-t3: T3 gold chest plate built and painted in our own code: tapered, round shoulder caps, polished gold
+This repository holds only the built game. Release `c2ba69f` (build 1797814653010), 2026-12-21: Merge workshop: The workshop: artists make the game's models (workshop.html)
