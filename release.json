@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.101.623",
-  "commit": "e3b2216",
-  "subject": "Merge autoresearch-physics: Instant replay runs smoothly: recorded and played once per drawn frame",
-  "build": 1797862936650,
-  "releases": 101,
-  "builds": 623,
-  "iterations": 1209,
-  "manHours": 365,
+  "version": "v0.102.624",
+  "commit": "4156df1",
+  "subject": "Merge autoresearch-physics: Instant replay shows the blow: one shot behind the falling rider, slow until he is down",
+  "build": 1797868502206,
+  "releases": 102,
+  "builds": 624,
+  "iterations": 1211,
+  "manHours": 366,
   "sittings": 130,
   "tokens": {
-    "total": 6012000731,
-    "output": 16370937,
+    "total": 6015953653,
+    "output": 16387609,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-21T14:22:29.285Z",
+  "released": "2026-12-21T15:55:13.770Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
