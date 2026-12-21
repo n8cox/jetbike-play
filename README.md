@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `ae6228c` (build 1797857401275), 2026-12-21: Merge autoresearch-physics: Polish: lance feel, pure physics, sudden death rides on, three passes, Journey to the Cauldron, boost camera, victory S restored
+This repository holds only the built game. Release `e3b2216` (build 1797862936650), 2026-12-21: Merge autoresearch-physics: Instant replay runs smoothly: recorded and played once per drawn frame

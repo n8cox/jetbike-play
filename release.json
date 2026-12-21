@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.100.622",
-  "commit": "ae6228c",
-  "subject": "Merge autoresearch-physics: Polish: lance feel, pure physics, sudden death rides on, three passes, Journey to the Cauldron, boost camera, victory S restored",
-  "build": 1797857401275,
-  "releases": 100,
-  "builds": 622,
-  "iterations": 1207,
-  "manHours": 363,
+  "version": "v0.101.623",
+  "commit": "e3b2216",
+  "subject": "Merge autoresearch-physics: Instant replay runs smoothly: recorded and played once per drawn frame",
+  "build": 1797862936650,
+  "releases": 101,
+  "builds": 623,
+  "iterations": 1209,
+  "manHours": 365,
   "sittings": 130,
   "tokens": {
-    "total": 6008758130,
-    "output": 16353915,
+    "total": 6012000731,
+    "output": 16370937,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-21T12:50:14.007Z",
+  "released": "2026-12-21T14:22:29.285Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
