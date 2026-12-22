@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `399b2fa` (build 1797963729523), 2026-12-22: Merge charged-launch: Charged launch, one engine and grip in every mode, no straps, easy first matches; couch by right stick click or a tap on your rider
+This repository holds only the built game. Release `f910d0b` (build 1797967281798), 2026-12-22: Merge squire-order: Squire: Training on top, the dummies under it
