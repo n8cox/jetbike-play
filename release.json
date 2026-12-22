@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.107.636",
-  "commit": "7c4f75e",
-  "subject": "Merge one-steering: one grip system in every mode: hold boost too long and you slip off; steering shared; camera keeps the rider in hard turns",
-  "build": 1797956409697,
-  "releases": 107,
-  "builds": 636,
-  "iterations": 1230,
-  "manHours": 372,
+  "version": "v0.108.638",
+  "commit": "399b2fa",
+  "subject": "Merge charged-launch: Charged launch, one engine and grip in every mode, no straps, easy first matches; couch by right stick click or a tap on your rider",
+  "build": 1797963729523,
+  "releases": 108,
+  "builds": 638,
+  "iterations": 1233,
+  "manHours": 374,
   "sittings": 132,
   "tokens": {
-    "total": 6084276385,
-    "output": 16835419,
+    "total": 6102996974,
+    "output": 16959650,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T16:20:21.758Z",
+  "released": "2026-12-22T18:22:21.077Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

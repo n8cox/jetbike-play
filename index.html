@@ -7,15 +7,15 @@
   <meta name="theme-color" content="#120d0a" />
   <title>JetBike Jousting: Physics Motorcycle Browser Game</title>
   <!-- the link preview: the key art (12-10, Nathan: "the new hero image for the game ... everywhere we need it"); og.jpg is cut from art/keyart/jbj-keyart.png -->
-  <meta name="description" content="JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and unhorse your rival on jet-powered bikes. Play on phone, tablet or desktop." />
+  <meta name="description" content="JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and dismount your rival on jet-powered bikes. Play on phone, tablet or desktop." />
   <meta name="author" content="Nathan Cox" />
   <link rel="canonical" href="https://n8cox.github.io/jetbike-play/" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"VideoGame","name":"JetBike Jousting","url":"https://n8cox.github.io/jetbike-play/","image":"https://n8cox.github.io/jetbike-play/og.jpg","genre":["Physics game","Motorcycle game","Jousting"],"gamePlatform":["Web browser","iPad","Steam Deck"],"applicationCategory":"Game","operatingSystem":"Any (web browser)","creator":{"@type":"Person","@id":"https://n8cox.github.io/#nathan","name":"Nathan Cox","url":"https://n8cox.github.io/"},"description":"JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and unhorse your rival on jet-powered bikes. Play on phone, tablet or desktop."}
+  {"@context":"https://schema.org","@type":"VideoGame","name":"JetBike Jousting","url":"https://n8cox.github.io/jetbike-play/","image":"https://n8cox.github.io/jetbike-play/og.jpg","genre":["Physics game","Motorcycle game","Jousting"],"gamePlatform":["Web browser","iPad","Steam Deck"],"applicationCategory":"Game","operatingSystem":"Any (web browser)","creator":{"@type":"Person","@id":"https://n8cox.github.io/#nathan","name":"Nathan Cox","url":"https://n8cox.github.io/"},"description":"JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and dismount your rival on jet-powered bikes. Play on phone, tablet or desktop."}
   </script>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="JetBike Jousting" />
-  <meta property="og:description" content="Jousting on jet bikes — lance, launch, unhorse." />
+  <meta property="og:description" content="Jousting on jet bikes — lance, launch, dismount." />
   <meta property="og:url" content="https://n8cox.github.io/jetbike-play/" />
   <meta property="og:image" content="https://n8cox.github.io/jetbike-play/og.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -95,7 +95,7 @@
     .grip.slip { animation: griplow .16s steps(2) infinite; background: #ff3b2a; } .grip.slip b { font-size: 15px; }
     #gripP.open { bottom: calc(14px + var(--sa-bottom, env(safe-area-inset-bottom))); }
     body:has(#gripP) #barP ~ .barlabel { translate: 0 -20px; }
-    body:has(#gripP) :is(#boost, #couchbtn, #actlbl, #speedo) { translate: 0 -30px; }
+    body:has(#gripP) :is(#boost, #actlbl, #speedo) { translate: 0 -30px; }
     .openin { text-align: center; font: 400 18px Bangers, sans-serif; letter-spacing: .06em; color: #fff3d6; }
     .openin b { display: block; font-weight: 400; font-size: 34px; letter-spacing: .25em; text-indent: .25em; color: #ffd34d; animation: openin .5s cubic-bezier(.2,1.6,.4,1) both; }
     .openin em { display: block; font-style: normal; font-size: 40px; line-height: 1; color: #ffd34d; animation: openin .5s .18s cubic-bezier(.2,1.6,.4,1) both; } .openin span { display: block; margin-top: 4px; }
@@ -120,14 +120,6 @@
     #boost { position: absolute; right: calc(32px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(44px + var(--sa-bottom, env(safe-area-inset-bottom))); width: 108px; height: 108px; border-radius: 50%;
       border: 5px solid var(--ink); background: radial-gradient(#ffb15a, var(--orange)); color: #fff;
       font-weight: 900; font-size: 20px; display: grid; place-items: center; padding-top: 18px; box-sizing: border-box; box-shadow: 4px 4px 0 var(--ink); }
-    /* THE COUCH BUTTON (12-11, Nathan: separate buttons again, one thumb excepted): beside the boost, pink, lit in its window */
-    #couchbtn { position: absolute; bottom: calc(52px + var(--sa-bottom, env(safe-area-inset-bottom))); right: calc(156px + var(--sa-right, env(safe-area-inset-right))); width: 92px; height: 92px; border-radius: 50%; border: 5px solid var(--ink); background: radial-gradient(#ff8fc0, #c8467a); color: #fff; display: flex; align-items: center; justify-content: center; font: 400 19px Bangers, sans-serif; letter-spacing: .05em; text-shadow: 2px 2px 0 var(--ink); box-shadow: 4px 4px 0 var(--ink); touch-action: none; -webkit-user-select: none; user-select: none; z-index: 5; }
-    #couchbtn.held { transform: scale(.92); } #couchbtn.lit { box-shadow: 4px 4px 0 var(--ink), 0 0 0 4px #ffd34d; } #couchbtn.hot { box-shadow: 4px 4px 0 var(--ink), 0 0 0 5px #fff, 0 0 22px #ff8fc0; }
-    html:not(.padhud):not([data-hands=one]) #couchbtn { right: auto; left: calc(156px + var(--sa-left, env(safe-area-inset-left))); }
-    html.padhud #couchbtn, html[data-hands=one] #couchbtn { display: none; }
-    /* COUCH NOW (the dummies' run, 12-14): it flashes until the lance is down; a pad, which has no button on screen, gets it while it is called for */
-    #couchbtn.call { opacity: 1; animation: couchcall .55s infinite; } @keyframes couchcall { 0%, 100% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 4px #ffd34d; filter: none; scale: 1; } 50% { box-shadow: 4px 4px 0 var(--ink), 0 0 0 13px #ffd34d, 0 0 40px 12px #ff8fc0; filter: brightness(1.55); scale: 1.1; } }
-    html.padhud #couchbtn.call { display: flex; } html.padhud #couchbtn.call::after { content: attr(data-key); position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); white-space: nowrap; background: #0b0806; color: #ffd34d; border-radius: 8px; padding: 2px 8px; font-size: 16px; }
     #boost.held { transform: scale(.92); background: radial-gradient(#fff3c4, #ffb15a); }
     /* THE GRIP RING: what a burn costs, round the BOOST button itself: the grip bar's number, where the thumb is (12-22; it was the fuel left) */
     #boost { --grip: 100; }
@@ -197,6 +189,8 @@
        the stacked :root is only to out-rank the many per-layout placements (hands.ts, tutorial.ts) with one block */
     :root:root:root:root:root:root:root:root :is(#tut-held, #tut-say, #verdict, #grade, .ln-g) { left: calc(16 * var(--vw, 1vw)) !important; right: auto !important; top: 14% !important; bottom: auto !important; width: max-content !important; max-width: calc(40 * var(--vw, 1vw)) !important; transform: none !important; text-align: left !important; }
     :root:root:root:root:root:root:root:root #verdict { max-width: calc(56 * var(--vw, 1vw)) !important; } :root:root:root:root:root:root:root:root #grade { top: 30% !important; }
+    :root[data-low]:root:root:root:root:root:root:root #verdict { top: 27% !important; }   /* short screens: clear under the score */
+    html[data-low] :is(#i8msg, #jmsg) { top: calc(64px + var(--sa-top, env(safe-area-inset-top))) !important; }   /* ...and the open modes' line clear above the count */
     #reticle { position: fixed; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 3px var(--ink), inset 0 0 0 3px var(--ink); opacity: 0; pointer-events: none; transition: opacity .12s; }
     .hint { position: absolute; top: calc(108px + var(--sa-top, env(safe-area-inset-top))); left: 0; right: 0; text-align: center; font: 400 18px Bangers, sans-serif; letter-spacing: .08em; color: #ffd34d; pointer-events: none; }
     /* screens */
@@ -412,7 +406,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-YFJ2TMRF.js"></script>
+  <script type="module" crossorigin src="./assets/main-DGfKWi2m.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CkZ5Hvjp.js">
 </head>
 <body>
@@ -420,7 +414,7 @@
   <div id="ui"></div>
   <noscript>
     <h1>JetBike Jousting</h1>
-    <p>A physics-based browser game about jousting on jet bikes. Couch the lance, hit the boost and unhorse your rival. It plays in the browser on a phone, tablet, Steam Deck or desktop, with touch or a controller, and needs JavaScript on.</p>
+    <p>A physics-based browser game about jousting on jet bikes. Couch the lance, hit the boost and dismount your rival. It plays in the browser on a phone, tablet, Steam Deck or desktop, with touch or a controller, and needs JavaScript on.</p>
     <p>Designed by <a href="https://n8cox.github.io/">Nathan Cox</a>. <a href="https://github.com/n8cox/jetbike-play#readme">Controls and tester guide</a>.</p>
   </noscript>
   <div id="boot"><div class="bt"><b>JETBIKE<br>JOUSTING</b><div class="bm"><i></i></div><small>LOADING THE LISTS…</small></div></div>

@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `7c4f75e` (build 1797956409697), 2026-12-22: Merge one-steering: one grip system in every mode: hold boost too long and you slip off; steering shared; camera keeps the rider in hard turns
+This repository holds only the built game. Release `399b2fa` (build 1797963729523), 2026-12-22: Merge charged-launch: Charged launch, one engine and grip in every mode, no straps, easy first matches; couch by right stick click or a tap on your rider
