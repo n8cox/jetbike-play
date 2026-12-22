@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `4165122` (build 1797888241140), 2026-12-21: Merge approach-slow: slow motion as the riders meet: opens on the approach, follows through the pass, longer on a strike
+This repository holds only the built game. Release `1f28a25` (build 1797945184731), 2026-12-22: Merge time-flow: Slow motion lives above the physics, end-of-bout timers wait for the pause, online blows score as they do solo, the victory S is its own module

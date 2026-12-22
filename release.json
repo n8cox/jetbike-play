@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.103.627",
-  "commit": "4165122",
-  "subject": "Merge approach-slow: slow motion as the riders meet: opens on the approach, follows through the pass, longer on a strike",
-  "build": 1797888241140,
-  "releases": 103,
-  "builds": 627,
-  "iterations": 1216,
-  "manHours": 368,
-  "sittings": 131,
+  "version": "v0.104.631",
+  "commit": "1f28a25",
+  "subject": "Merge time-flow: Slow motion lives above the physics, end-of-bout timers wait for the pause, online blows score as they do solo, the victory S is its own module",
+  "build": 1797945184731,
+  "releases": 104,
+  "builds": 631,
+  "iterations": 1222,
+  "manHours": 369,
+  "sittings": 132,
   "tokens": {
-    "total": 6036944635,
-    "output": 16506327,
+    "total": 6052275056,
+    "output": 16606017,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-21T21:24:12.647Z",
+  "released": "2026-12-22T13:13:15.220Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
