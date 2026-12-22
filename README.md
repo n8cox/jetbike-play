@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `c68a89b` (build 1797978018283), 2026-12-22: Merge controls-menu: Controls: drawn controllers with tap to reassign labels, tilt or thumb stick steering, the grip gauge round a new BOOST button, and training's launch counts down by itself
+This repository holds only the built game. Release `b61edbc` (build 1797981219160), 2026-12-22: Merge garage-dpad: Garage: the d-pad reaches every station and the camera turns to what it picks
