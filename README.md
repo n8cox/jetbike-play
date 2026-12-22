@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `1f28a25` (build 1797945184731), 2026-12-22: Merge time-flow: Slow motion lives above the physics, end-of-bout timers wait for the pause, online blows score as they do solo, the victory S is its own module
+This repository holds only the built game. Release `f95aff3` (build 1797946499138), 2026-12-22: Merge time-flow: Online scoring and dodging follow solo's rules: a lit boost pays +1, braces and dodges are your real lean
