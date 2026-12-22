@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `5a224eb` (build 1797969540704), 2026-12-22: Merge fall-replay: Every dismount replays in the joust, yours in the open modes; the Qualifier says so; shorter slow motion with a quick lance
+This repository holds only the built game. Release `46bbce7` (build 1797971003829), 2026-12-22: Merge open-entry: Enter the Open from a new game, no wins needed; a finished tournament no longer shows up in place of a new one

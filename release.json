@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.111.641",
-  "commit": "5a224eb",
-  "subject": "Merge fall-replay: Every dismount replays in the joust, yours in the open modes; the Qualifier says so; shorter slow motion with a quick lance",
-  "build": 1797969540704,
-  "releases": 111,
-  "builds": 641,
-  "iterations": 1239,
+  "version": "v0.112.642",
+  "commit": "46bbce7",
+  "subject": "Merge open-entry: Enter the Open from a new game, no wins needed; a finished tournament no longer shows up in place of a new one",
+  "build": 1797971003829,
+  "releases": 112,
+  "builds": 642,
+  "iterations": 1241,
   "manHours": 376,
   "sittings": 132,
   "tokens": {
-    "total": 6115174136,
-    "output": 17027220,
+    "total": 6120332195,
+    "output": 17059613,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T19:59:11.278Z",
+  "released": "2026-12-22T20:23:35.583Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
