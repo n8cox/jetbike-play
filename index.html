@@ -361,7 +361,7 @@
     body[data-fin] #ui.held ~ .lbox { transform: none; }
     /* THE INSTANT REPLAY (bout.ts REPLAY): the bars close, the HUD goes, a REPLAY bug in the corner, a white wipe on each cut */
     body[data-replay] .lbox { transform: none; }
-    body[data-replay] #ui > * { opacity: 0 !important; pointer-events: none !important; }
+    body[data-replay] #ui > *, body[data-replay] [class^="ln-"] { opacity: 0 !important; pointer-events: none !important; }
     #rptag { position: fixed; left: 16px; top: calc(calc(6 * var(--vh, 1vh)) + 10px + var(--sa-top, env(safe-area-inset-top))); font: 400 28px Bangers, sans-serif; letter-spacing: .08em;
       color: #ffd34d; pointer-events: none; z-index: 2; opacity: 0; transform: translateX(-12px) rotate(-3deg); transition: opacity .25s, transform .35s cubic-bezier(.2,.9,.3,1); }
     #rptag::before { content: ""; display: inline-block; width: .42em; height: .42em; border-radius: 50%; background: #ff4b3a; margin-right: .3em; vertical-align: .12em; animation: rpdot 1s steps(2) infinite; }
@@ -392,7 +392,7 @@
     #qual .q-medal b, #qual .q-row b { font-weight: 400; }
     #qual .q-say { font-size: 19px; line-height: 1.2; animation: q-in .3s .75s both; }
     #qual .q-row { display: flex; justify-content: space-between; align-items: center; background: rgba(11,8,6,.82); border: 3px solid #0b0806; border-radius: 10px; padding: 8px 14px; animation: q-in .3s 1s both; } #qual .q-row b { font-size: 26px; color: #ffd34d; }
-    #qual .btn.go { font-size: 34px; margin-top: 6px; animation: q-in .3s 1.3s both; }
+    #qual .btn.go { font-size: 34px; margin-top: 6px; animation: q-in .3s 1.3s both; } #qual .btn small { display: block; font-size: 17px; line-height: 1.2; letter-spacing: .05em; }
     html[data-low] #qual .q-c { width: min(560px, 100%); gap: 5px; } html[data-low] #qual .q-stamp { font-size: 56px; } html[data-low] #qual .q-medal i { width: 28px; height: 28px; }
     @keyframes q-in { from { opacity: 0; transform: translateY(12px); } }
     /* THE LOADING SCREEN (QA-012, 12-07, a friend on an iPhone: "Needs loading screen to wait the ~20s?"): from the
@@ -406,7 +406,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-CPOkJoCD.js"></script>
+  <script type="module" crossorigin src="./assets/main-hmF21iqh.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CkZ5Hvjp.js">
 </head>
 <body>

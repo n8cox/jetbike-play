@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `4821eee` (build 1797967803758), 2026-12-22: Merge stick-center: Worn controller sticks find their own center; a slide off the rider never couches on a hitch
+This repository holds only the built game. Release `5a224eb` (build 1797969540704), 2026-12-22: Merge fall-replay: Every dismount replays in the joust, yours in the open modes; the Qualifier says so; shorter slow motion with a quick lance
