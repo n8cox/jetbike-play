@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `11d8c2e` (build 1797948057262), 2026-12-22: Merge rule-book: One rule book for every mode: Infinite 8 and Journey hit, score, brace, dodge and hold on as the joust does; Journey's gangs ride up to the volcano's foot
+This repository holds only the built game. Release `7c4f75e` (build 1797956409697), 2026-12-22: Merge one-steering: one grip system in every mode: hold boost too long and you slip off; steering shared; camera keeps the rider in hard turns

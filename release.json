@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.106.634",
-  "commit": "11d8c2e",
-  "subject": "Merge rule-book: One rule book for every mode: Infinite 8 and Journey hit, score, brace, dodge and hold on as the joust does; Journey's gangs ride up to the volcano's foot",
-  "build": 1797948057262,
-  "releases": 106,
-  "builds": 634,
-  "iterations": 1227,
-  "manHours": 370,
+  "version": "v0.107.636",
+  "commit": "7c4f75e",
+  "subject": "Merge one-steering: one grip system in every mode: hold boost too long and you slip off; steering shared; camera keeps the rider in hard turns",
+  "build": 1797956409697,
+  "releases": 107,
+  "builds": 636,
+  "iterations": 1230,
+  "manHours": 372,
   "sittings": 132,
   "tokens": {
-    "total": 6068914711,
-    "output": 16714055,
+    "total": 6084276385,
+    "output": 16835419,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T14:01:08.967Z",
+  "released": "2026-12-22T16:20:21.758Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
