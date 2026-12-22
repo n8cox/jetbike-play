@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.117.647",
-  "commit": "b61edbc",
-  "subject": "Merge garage-dpad: Garage: the d-pad reaches every station and the camera turns to what it picks",
-  "build": 1797981219160,
-  "releases": 117,
-  "builds": 647,
-  "iterations": 1252,
-  "manHours": 379,
+  "version": "v0.118.649",
+  "commit": "776eb8a",
+  "subject": "Merge thumb-brake: One thumb control with a brake, brakes on every controller and key, sensitivity sliders tuned per controller, Steam Deck recognized",
+  "build": 1797983378923,
+  "releases": 118,
+  "builds": 649,
+  "iterations": 1255,
+  "manHours": 380,
   "sittings": 132,
   "tokens": {
-    "total": 6139612603,
-    "output": 17211150,
+    "total": 6154701722,
+    "output": 17298771,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T23:13:49.380Z",
+  "released": "2026-12-22T23:49:49.673Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
