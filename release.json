@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.118.649",
-  "commit": "776eb8a",
-  "subject": "Merge thumb-brake: One thumb control with a brake, brakes on every controller and key, sensitivity sliders tuned per controller, Steam Deck recognized",
-  "build": 1797983378923,
-  "releases": 118,
-  "builds": 649,
-  "iterations": 1255,
+  "version": "v0.119.650",
+  "commit": "babe7ef",
+  "subject": "Merge thumb-brake: THE PITTS: the Ride Out tile goes right to the store",
+  "build": 1797983958294,
+  "releases": 119,
+  "builds": 650,
+  "iterations": 1257,
   "manHours": 380,
   "sittings": 132,
   "tokens": {
-    "total": 6154701722,
-    "output": 17298771,
+    "total": 6157646387,
+    "output": 17313966,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T23:49:49.673Z",
+  "released": "2026-12-22T23:59:28.409Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

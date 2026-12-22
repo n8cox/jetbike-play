@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `776eb8a` (build 1797983378923), 2026-12-22: Merge thumb-brake: One thumb control with a brake, brakes on every controller and key, sensitivity sliders tuned per controller, Steam Deck recognized
+This repository holds only the built game. Release `babe7ef` (build 1797983958294), 2026-12-22: Merge thumb-brake: THE PITTS: the Ride Out tile goes right to the store
