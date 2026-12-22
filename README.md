@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `6f5763d` (build 1797971675852), 2026-12-22: Merge one-joust: JOUST always enters your next tournament joust; Warm-up is its own three rounds in the Squire menu
+This repository holds only the built game. Release `9eb16a7` (build 1797971854846), 2026-12-22: Merge warm-orange: Warm-up buttons are orange
