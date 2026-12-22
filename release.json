@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.114.644",
-  "commit": "9eb16a7",
-  "subject": "Merge warm-orange: Warm-up buttons are orange",
-  "build": 1797971854846,
-  "releases": 114,
-  "builds": 644,
-  "iterations": 1245,
+  "version": "v0.115.645",
+  "commit": "9312db0",
+  "subject": "Merge trained-squire: Finishing Training, Dummies or Warm-up now offers JOUST and SQUIRE",
+  "build": 1797972556251,
+  "releases": 115,
+  "builds": 645,
+  "iterations": 1247,
   "manHours": 377,
   "sittings": 132,
   "tokens": {
-    "total": 6123761765,
-    "output": 17086544,
+    "total": 6125500999,
+    "output": 17093794,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T20:37:46.106Z",
+  "released": "2026-12-22T20:49:27.060Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

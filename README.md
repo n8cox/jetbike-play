@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `9eb16a7` (build 1797971854846), 2026-12-22: Merge warm-orange: Warm-up buttons are orange
+This repository holds only the built game. Release `9312db0` (build 1797972556251), 2026-12-22: Merge trained-squire: Finishing Training, Dummies or Warm-up now offers JOUST and SQUIRE
