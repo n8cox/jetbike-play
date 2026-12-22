@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `f95aff3` (build 1797946499138), 2026-12-22: Merge time-flow: Online scoring and dodging follow solo's rules: a lit boost pays +1, braces and dodges are your real lean
+This repository holds only the built game. Release `11d8c2e` (build 1797948057262), 2026-12-22: Merge rule-book: One rule book for every mode: Infinite 8 and Journey hit, score, brace, dodge and hold on as the joust does; Journey's gangs ride up to the volcano's foot

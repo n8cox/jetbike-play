@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.105.633",
-  "commit": "f95aff3",
-  "subject": "Merge time-flow: Online scoring and dodging follow solo's rules: a lit boost pays +1, braces and dodges are your real lean",
-  "build": 1797946499138,
-  "releases": 105,
-  "builds": 633,
-  "iterations": 1225,
+  "version": "v0.106.634",
+  "commit": "11d8c2e",
+  "subject": "Merge rule-book: One rule book for every mode: Infinite 8 and Journey hit, score, brace, dodge and hold on as the joust does; Journey's gangs ride up to the volcano's foot",
+  "build": 1797948057262,
+  "releases": 106,
+  "builds": 634,
+  "iterations": 1227,
   "manHours": 370,
   "sittings": 132,
   "tokens": {
-    "total": 6060049618,
-    "output": 16649700,
+    "total": 6068914711,
+    "output": 16714055,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T13:35:09.775Z",
+  "released": "2026-12-22T14:01:08.967Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
