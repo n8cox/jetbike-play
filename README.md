@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `f910d0b` (build 1797967281798), 2026-12-22: Merge squire-order: Squire: Training on top, the dummies under it
+This repository holds only the built game. Release `4821eee` (build 1797967803758), 2026-12-22: Merge stick-center: Worn controller sticks find their own center; a slide off the rider never couches on a hitch
