@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `46bbce7` (build 1797971003829), 2026-12-22: Merge open-entry: Enter the Open from a new game, no wins needed; a finished tournament no longer shows up in place of a new one
+This repository holds only the built game. Release `6f5763d` (build 1797971675852), 2026-12-22: Merge one-joust: JOUST always enters your next tournament joust; Warm-up is its own three rounds in the Squire menu
