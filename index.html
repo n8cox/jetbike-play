@@ -85,17 +85,13 @@
     .bar i.lost { animation: lost .6s ease-out forwards; }
     @keyframes lost { 0% { background: #fff; } 30% { background: var(--bad); } 100% { background: #2a2622; } }
     .barlabel { position: absolute; left: 16px; font-size: 16px; letter-spacing: .1em; transform: translateY(-3px); }
-    /* GRIP (grip.ts, griphud.ts): yours the width of the screen above your armour, his under his. The buttons and the speedo ride up over it */
+    /* GRIP (grip.ts, griphud.ts): his a bar under his armour, yours the gauge round the BOOST button */
     .grip { position: absolute; left: 14px; height: 15px; background: #2a2622; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; pointer-events: none; }
     .grip i { position: absolute; inset: 0; transform-origin: 0 50%; background: linear-gradient(#ffe48a, #ffc21f); } .grip.mid i { background: linear-gradient(#ffb36b, #ff7a1a); } .grip.low i { background: linear-gradient(#ff8a7a, #ff3b2a); }
     .grip b { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; color: #fff; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; }
     .grip.low { animation: griplow .35s steps(2) infinite; } @keyframes griplow { 50% { border-color: #fff; } }
     #gripR { top: calc(52px + var(--sa-top, env(safe-area-inset-top))); right: calc(84px + var(--sa-right, env(safe-area-inset-right))); height: 13px; }
-    #gripP { bottom: calc(35px + var(--sa-bottom, env(safe-area-inset-bottom))); right: 14px; }
     .grip.slip { animation: griplow .16s steps(2) infinite; background: #ff3b2a; } .grip.slip b { font-size: 15px; }
-    #gripP.open { bottom: calc(14px + var(--sa-bottom, env(safe-area-inset-bottom))); }
-    body:has(#gripP) #barP ~ .barlabel { translate: 0 -20px; }
-    body:has(#gripP) :is(#boost, #actlbl, #speedo) { translate: 0 -30px; }
     .prize { flex: none; align-self: center; width: min(300px, 78%); height: 92px; margin: 4px auto 6px; border: 3px solid #0b0806; border-radius: 8px; background: #120d0a center / cover url(assets/ui/prize_garage.jpg); }
     .btn.b-squire { background-color: #0a6bff; }   /* the Squire's blue */
     #ui #b-warm { background-color: #f06a12; }   /* the warm-up is orange (squire.ts) */
@@ -115,37 +111,26 @@
     #verdict span:empty { display: none; }
     #verdict.pop b, #verdict.pop span { animation: pop 1.5s ease-out forwards; }   /* the verdict stays up through the slowed blow (about 1.1 s), then goes */
     @keyframes pop { 0% { transform: scale(1.18); opacity: 1; } 15% { transform: scale(1); } 75% { opacity: 1; } 100% { opacity: 0; } }
-    #boost { position: absolute; right: calc(32px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(44px + var(--sa-bottom, env(safe-area-inset-bottom))); width: 108px; height: 108px; border-radius: 50%;
-      border: 5px solid var(--ink); background: radial-gradient(#ffb15a, var(--orange)); color: #fff;
-      font-weight: 900; font-size: 20px; display: grid; place-items: center; padding-top: 18px; box-sizing: border-box; box-shadow: 4px 4px 0 var(--ink); }
-    #boost.held { transform: scale(.92); background: radial-gradient(#fff3c4, #ffb15a); }
-    /* THE GRIP RING: what a burn costs, round the BOOST button itself: the grip bar's number, where the thumb is (12-22; it was the fuel left) */
-    #boost { --grip: 100; }
-    /* the ring: a conic fill masked to an annulus OUTSIDE the button (the face stays orange) */
-    #boost::after { content: ""; position: absolute; inset: -16px; border-radius: 50%; pointer-events: none;
-      background: conic-gradient(#ffd34d calc(var(--grip) * 1%), rgba(20,16,12,.85) 0);
-      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 13px), #000 calc(100% - 12px));
-              mask: radial-gradient(farthest-side, transparent calc(100% - 13px), #000 calc(100% - 12px));
-      filter: drop-shadow(0 0 0 var(--ink)) drop-shadow(2px 2px 0 var(--ink)); }
-    #boost::before { content: "🔥"; position: absolute; top: 12px; font-size: 22px; -webkit-text-stroke: 0; }
-    #boost.low::after { background: conic-gradient(#ff4d3a calc(var(--grip) * 1%), rgba(20,16,12,.85) 0); }
+    /* the BOOST button's own look is actbtn.ts; where it stands is here and hands.ts */
+    #boost { right: calc(32px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(44px + var(--sa-bottom, env(safe-area-inset-bottom))); }
+    .gring { position: absolute; inset: -26px; pointer-events: none; } .gring svg { width: 100%; height: 100%; overflow: visible; }
+    .gring .gf { stroke: #ffc21f; } .gring .gs { stroke: #fff0b8; opacity: .8; } .gring.mid .gf { stroke: #ff8a1f; } .gring.mid .gs { stroke: #ffd2a0; } .gring.low .gf { stroke: #ff3b2a; } .gring.low .gs { stroke: #ffb0a4; }
+    .gring b { position: absolute; left: 50%; top: 13px; transform: translate(-50%, -50%); font: 400 21px/1 Bangers, sans-serif; letter-spacing: .07em; color: #fff3d6; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; white-space: nowrap; }
+    .gring.low b { font-size: 25px; animation: gl-t .3s steps(2) infinite; } .gring.low svg { animation: gl-r .3s steps(2) infinite; } @keyframes gl-t { 0% { color: #ff3b2a; } 50% { color: #fff; } } @keyframes gl-r { 50% { filter: brightness(1.9); } }
+    .gring.slip b { font-size: 25px; color: #ff3b2a; animation-duration: .15s; } .gring.slip { animation: gl-s .1s steps(2) infinite; } @keyframes gl-s { 50% { translate: 2px -1px; } }
     /* THE ONE BUTTON's word (actbtn.ts, 12-09): over the button and its grip ring; the timing strip stops short of it */
-    #actlbl { right: calc(32px + var(--sa-right, env(safe-area-inset-right))); width: 108px; bottom: calc(176px + var(--sa-bottom, env(safe-area-inset-bottom))); }
+    #actlbl { right: calc(32px + var(--sa-right, env(safe-area-inset-right))); width: 108px; bottom: calc(190px + var(--sa-bottom, env(safe-area-inset-bottom))); }
     /* pure.ts (12-13): no timing bar, no strike marker, no prompts, no grade calls, no training overlays */
     html[data-pure] :is(#timing, #marker, .ln-hint, #grade, #aimring, #tut, #tut-hand, #tut-held, #tut-say) { display: none !important; }
     body:has(#actlbl) #timing { right: calc(160px + var(--sa-right, env(safe-area-inset-right))); }
     /* A CONTROLLER DRIVES (gamepad.ts padhud): no touch button; the hint stays, centred in the space the button left,
        and names the pad's button */
-    html.padhud #boost { display: none; }
     html.padhud body:has(#actlbl) #timing { right: 24px; }
     html.padhud #actlbl { right: calc(14px + var(--sa-right, env(safe-area-inset-right))); width: 144px; bottom: calc(66px + var(--sa-bottom, env(safe-area-inset-bottom))); font-size: 36px; }   /* the square the button left */
     html.padhud #actlbl::before { content: attr(data-btn); display: block; width: max-content; margin: 0 auto 4px; font-size: 18px; letter-spacing: .05em;
       color: #ffd34d; background: #0b0806; padding: 2px 10px; border-radius: 9px; -webkit-text-stroke: 0; text-shadow: none; }
     html.padhud #actlbl:not([data-btn])::before { content: none; }
     html.padhud #actlbl::after { content: none; }
-    /* QA-008 (12-07): in the open modes the shoulder lens keeps the rider right of centre on a tall screen, where the corner
-       BOOST sat on his bike; with no LANCE button there, it moves to the free bottom-left corner (portrait only) */
-    html[data-orient=portrait] #boost.open-l { right: auto; left: calc(32px + var(--sa-left, env(safe-area-inset-left))); }
     /* the timing joust: the strip, the grade call, the dodge button */
     #timing { position: absolute; left: 24px; right: 24px; bottom: calc(176px + var(--sa-bottom, env(safe-area-inset-bottom))); height: 22px; background: rgba(10,7,5,.78); border: 3px solid #0b0806; border-radius: 4px; transition: opacity .2s; pointer-events: none; }
     #timing u { position: absolute; top: 0; bottom: 0; text-decoration: none; }
@@ -316,10 +301,6 @@
     html[data-wide] #pz .pz-card { width: min(760px, 100%); display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; padding: 16px 22px 20px; align-items: start; }
     html[data-wide] #pz h2 { grid-column: 1 / -1; } html[data-wide] #pz #pz-screen { grid-column: 2; grid-row: 2 / span 5; }
     html[data-wide] #pz .pz-card > :not(h2):not(#pz-screen) { grid-column: 1; }
-    html[data-wide] .ct { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 520px); grid-auto-rows: min-content; justify-content: center; align-content: start; gap: 12px 28px; }
-    html[data-wide] .ct > * { max-width: none; grid-column: 1; } html[data-wide] .ct > .ct-tabs { grid-column: 1 / -1; }
-    html[data-wide] .ct > .ct-list { grid-column: 2; grid-row: 2; } html[data-wide] .ct > .ct-acts { grid-column: 2; grid-row: 3; } html[data-wide] .ct > .ct-note { grid-column: 2; grid-row: 4; }
-    html[data-wide] .ct-row { font-size: 23px; padding: 10px 0; } html[data-wide] .ct-row small { font-size: 13px; } html[data-wide] .ct-row .btn { font-size: 18px; }
     html[data-wide] .gr-sheet { left: auto; top: 0; width: min(440px, 46%); max-height: none; border-top: 0; border-left: 3px solid var(--ink); box-shadow: -4px 0 0 rgba(0,0,0,.4); padding-top: calc(14px + var(--sa-top, env(safe-area-inset-top))); padding-right: calc(14px + var(--sa-right, env(safe-area-inset-right))); }
     html[data-wide] .gr-chips { grid-template-columns: repeat(4, 1fr); gap: 6px; } html[data-wide] .gr-chip { font-size: 13px; padding: 7px 0 6px; }
     html[data-wide] .gr-top, html[data-wide] .gr-hint { right: min(440px, 46%); } html[data-wide] .gr > .wallet { right: calc(min(440px, 46%) + 16px); }
@@ -338,10 +319,10 @@
     #padlegend b { font-weight: 400; display: inline-grid; place-items: center; min-width: 22px; height: 22px; margin: 0 3px 0 8px; border-radius: 12px; background: #ffd34d; color: #0b0806; text-shadow: none; }
     #lance.padfocus, #boost.padfocus { position: absolute; }
     /* 12-03 Nathan: both action buttons semi-transparent, so the track reads through them; solid while pressed or locked */
-    #lance, #boost { opacity: .6; transition: opacity .12s; }
+    #lance { opacity: .6; transition: opacity .12s; }
   /* 12-03 Nathan: "make all of the map hud elements semi-transparent as well" (Infinite 8 + Out of Town minimaps) */
   #i8map, #jtrace { opacity: .6; }
-    #lance:active, #lance.on, #boost:active, #boost.held { opacity: .95; }
+    #lance:active, #lance.on { opacity: .95; }
     html.qa #b-demo-wrap, html.qa #b-auto-wrap { display: none !important; }
     .padglyph { display: none; position: absolute; left: 50%; top: -34px; transform: translateX(-50%); white-space: nowrap; z-index: 3; -webkit-text-stroke: 0;
       font: 400 17px Bangers, sans-serif; letter-spacing: .05em; color: #ffd34d; background: #0b0806; padding: 2px 9px; border-radius: 9px; pointer-events: none; }
@@ -404,7 +385,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-sWInz7nh.js"></script>
+  <script type="module" crossorigin src="./assets/main-Btx1MvDu.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CkZ5Hvjp.js">
 </head>
 <body>

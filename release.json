@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.115.645",
-  "commit": "9312db0",
-  "subject": "Merge trained-squire: Finishing Training, Dummies or Warm-up now offers JOUST and SQUIRE",
-  "build": 1797972556251,
-  "releases": 115,
-  "builds": 645,
-  "iterations": 1247,
-  "manHours": 377,
+  "version": "v0.116.646",
+  "commit": "c68a89b",
+  "subject": "Merge controls-menu: Controls: drawn controllers with tap to reassign labels, tilt or thumb stick steering, the grip gauge round a new BOOST button, and training's launch counts down by itself",
+  "build": 1797978018283,
+  "releases": 116,
+  "builds": 646,
+  "iterations": 1250,
+  "manHours": 378,
   "sittings": 132,
   "tokens": {
-    "total": 6125500999,
-    "output": 17093794,
+    "total": 6135639869,
+    "output": 17186429,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T20:49:27.060Z",
+  "released": "2026-12-22T22:20:29.008Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

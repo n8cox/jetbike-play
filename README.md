@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `9312db0` (build 1797972556251), 2026-12-22: Merge trained-squire: Finishing Training, Dummies or Warm-up now offers JOUST and SQUIRE
+This repository holds only the built game. Release `c68a89b` (build 1797978018283), 2026-12-22: Merge controls-menu: Controls: drawn controllers with tap to reassign labels, tilt or thumb stick steering, the grip gauge round a new BOOST button, and training's launch counts down by itself
