@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `b0a404b` (build 1797988306363), 2026-12-23: Merge thumb-brake: Every item changes your grip
+This repository holds only the built game. Release `3dbc286` (build 1797989171914), 2026-12-23: Merge thumb-brake: Bikes and lances fly free when a rider is dismounted, and pile-ups
