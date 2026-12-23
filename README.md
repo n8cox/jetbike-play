@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `8412bf8` (build 1797991770466), 2026-12-23: Merge thumb-brake: Lances clash in every mode; Jousting @ Dummies
+This repository holds only the built game. Release `e527f33` (build 1797995421756), 2026-12-23: Merge thumb-brake: The arm computer: a painted tourney map and a bracket tower you climb

@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.125.657",
-  "commit": "8412bf8",
-  "subject": "Merge thumb-brake: Lances clash in every mode; Jousting @ Dummies",
-  "build": 1797991770466,
-  "releases": 125,
-  "builds": 657,
-  "iterations": 1270,
-  "manHours": 382,
+  "version": "v0.126.658",
+  "commit": "e527f33",
+  "subject": "Merge thumb-brake: The arm computer: a painted tourney map and a bracket tower you climb",
+  "build": 1797995421756,
+  "releases": 126,
+  "builds": 658,
+  "iterations": 1273,
+  "manHours": 383,
   "sittings": 132,
   "tokens": {
-    "total": 6199253461,
-    "output": 17589725,
+    "total": 6220706304,
+    "output": 17755134,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-23T02:09:41.809Z",
+  "released": "2026-12-23T03:10:32.849Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
