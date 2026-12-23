@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `8531f12` (build 1797985717701), 2026-12-23: Merge thumb-brake: the COUCH label holds still; the Steam Deck app adds itself to Steam in one press
+This repository holds only the built game. Release `73d9dd9` (build 1797987666655), 2026-12-23: Merge thumb-brake: Other games' marks out of the art, smooth tilt
