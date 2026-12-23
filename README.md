@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `94f6d3f` (build 1797984833935), 2026-12-23: Merge thumb-brake: THE PITTS: a real storefront, a page for every piece, new product art
+This repository holds only the built game. Release `8531f12` (build 1797985717701), 2026-12-23: Merge thumb-brake: the COUCH label holds still; the Steam Deck app adds itself to Steam in one press

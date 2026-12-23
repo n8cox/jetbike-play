@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.120.651",
-  "commit": "94f6d3f",
-  "subject": "Merge thumb-brake: THE PITTS: a real storefront, a page for every piece, new product art",
-  "build": 1797984833935,
-  "releases": 120,
-  "builds": 651,
-  "iterations": 1259,
-  "manHours": 380,
+  "version": "v0.121.653",
+  "commit": "8531f12",
+  "subject": "Merge thumb-brake: the COUCH label holds still; the Steam Deck app adds itself to Steam in one press",
+  "build": 1797985717701,
+  "releases": 121,
+  "builds": 653,
+  "iterations": 1262,
+  "manHours": 381,
   "sittings": 132,
   "tokens": {
-    "total": 6163388742,
-    "output": 17367645,
+    "total": 6168325065,
+    "output": 17419729,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-23T00:14:05.563Z",
+  "released": "2026-12-23T00:28:48.874Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

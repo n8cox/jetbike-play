@@ -11,7 +11,7 @@
   "build": {
     "appId": "io.github.n8cox.jetbikejousting",
     "directories": { "output": "out", "buildResources": "build" },
-    "files": ["main.cjs", "update.cjs", "preload.cjs", "package.json"],
+    "files": ["main.cjs", "update.cjs", "steam.cjs", "setup.html", "preload.cjs", "package.json", "steam-art/**"],
     "extraResources": [{ "from": "../web/dist", "to": "game", "filter": ["**/*", "!review/**", "!**/.DS_Store", "!**/*.import"] }],
     "electronLanguages": ["en-US"],
     "linux": { "target": [{ "target": "AppImage", "arch": ["x64"] }], "category": "Game", "icon": "build/icon.png", "artifactName": "JetBikeJousting-${arch}.AppImage" },

@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><title>JetBike Jousting</title>
+<style>
+@font-face { font-family: Bangers; src: url(fonts/bangers-latin.woff2); }
+* { box-sizing: border-box; margin: 0; } html, body { height: 100%; }
+body { background: #120d0a url(steam/hero.jpg) center bottom / cover; color: #fff6df; font: 500 20px/1.4 system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; text-align: center; user-select: none; overflow: hidden; }
+#logo { width: min(70vw, 860px); } .card { width: min(88vw, 640px); background: #fff3d6; color: #16100c; border: 5px solid #0b0806; box-shadow: 9px 9px 0 #0b0806; padding: 24px 30px 28px; }
+h1 { font: 400 42px/1 Bangers; letter-spacing: .03em; } p { margin-top: 8px; } .fine { font-size: 15px; opacity: .75; margin-top: 16px; }
+button { font: 400 38px/1 Bangers; letter-spacing: .04em; color: #fff; background: #2fa85a; border: 5px solid #0b0806; box-shadow: 6px 6px 0 #0b0806; padding: 17px 30px 14px; transform: skewX(-6deg); cursor: pointer; margin-top: 20px; width: 100%; -webkit-text-stroke: 5px #0b0806; paint-order: stroke fill; }
+button:hover, button:focus-visible { background: #3fc56d; outline: 5px solid #ffd34d; } button.quiet { font-size: 23px; background: #5a5f74; box-shadow: 4px 4px 0 #0b0806; margin-top: 12px; padding: 11px 20px 8px; } [hidden] { display: none !important; }
+#bar { height: 16px; border: 4px solid #0b0806; margin-top: 20px; overflow: hidden; background: #dcc9a0; } #bar i { display: block; height: 100%; width: 35%; background: #ff7a1a; animation: go 1.1s infinite alternate ease-in-out; } @keyframes go { to { margin-left: 65%; } }
+</style>
+<img id="logo" src="steam/logo.png" alt="JetBike Jousting">
+<div class="card"><h1 id="h">ONE PRESS AND YOU RIDE</h1><p id="t">Puts the game in your Steam library with its controls set.</p>
+<div id="bar" hidden><i></i></div><button id="go">ADD TO STEAM</button><button id="play" class="quiet">JUST PLAY IT HERE</button><p class="fine" id="f">Steam closes for a moment while this runs.</p></div>
+<script>
+const $ = (i) => document.getElementById(i), S = window.jbjSetup, show = (h, t, f = "") => { $("h").textContent = h; $("t").textContent = t; $("f").textContent = f; $("f").hidden = !f; };
+let next = "add";
+S.said((t) => show("HOLD TIGHT", t + "…"));
+$("go").onclick = async () => {
+  if (next !== "add") return S.leave(next);
+  $("go").hidden = $("play").hidden = true; $("bar").hidden = false; show("HOLD TIGHT", "Getting ready…");
+  const r = await S.add(); $("bar").hidden = true; $("go").hidden = false;
+  if (!r.ok) { show("NOT YET", r.why + ".", "Nothing in Steam was changed."); if (r.touched) $("f").hidden = true; $("go").textContent = "TRY AGAIN"; $("play").hidden = false; return; }
+  next = r.gameMode ? "game" : "steam"; $("go").textContent = r.gameMode ? "GO TO GAME MODE" : "OPEN STEAM";
+  show("YOU'RE IN", "It's in your library, under Non-Steam.", r.layout ? "You can delete the file you downloaded." : "If a button doesn't answer: press STEAM, Controller Settings, and pick Gamepad.");
+};
+$("play").onclick = () => S.leave("play"); $("go").focus();
+</script>
