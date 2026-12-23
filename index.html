@@ -260,13 +260,6 @@
     .wallet { position: absolute; top: calc(14px + var(--sa-top, env(safe-area-inset-top))); right: 16px; font-size: 18px; font-weight: 800; color: #ffd34d; }
     .heading { position: absolute; top: calc(18px + var(--sa-top, env(safe-area-inset-top))); left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 900; }
     .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; max-width: 420px; }
-    .cell { border: 3px solid #555; background: #1c1a18; padding: 6px; text-align: center; font-size: 11px; min-height: 0; cursor: pointer; }
-    .cell img { width: 48px; height: 48px; display: block; margin: 0 auto 2px; }
-    .cell.owned { border-color: var(--c); } .cell.eq { background: color-mix(in srgb, var(--c) 35%, #1c1a18); border-color: var(--c); }
-    .cell.poor { opacity: .45; }
-    .cell em { display: block; font-style: normal; color: #ffd34d; margin: 2px 0; line-height: 1.15; }
-    .cell.wide { grid-column: 1 / -1; min-height: 0; display: grid; grid-template-columns: 48px 1fr; column-gap: 10px; text-align: left; align-items: center; }
-    .cell.wide img { grid-row: 1 / span 4; margin: 0; } .cell.wide br { display: none; } .cell.wide b { font-size: 13px; }
     .flavor { font-size: 13px; opacity: .85; font-style: italic; text-align: center; min-height: 2.4em; max-width: 380px; }
     /* the result title sits BELOW the wallet's line, never beside it */
     .title.result ~ .screen { background: linear-gradient(to top, rgba(10,7,5,.95) 0%, rgba(10,7,5,.72) 55%, rgba(10,7,5,0) 82%); }   /* the card is read, not guessed at over a lit statue */
@@ -305,9 +298,6 @@
     html[data-wide] .gr-chips { grid-template-columns: repeat(4, 1fr); gap: 6px; } html[data-wide] .gr-chip { font-size: 13px; padding: 7px 0 6px; }
     html[data-wide] .gr-top, html[data-wide] .gr-hint { right: min(440px, 46%); } html[data-wide] .gr > .wallet { right: calc(min(440px, 46%) + 16px); }
     html[data-wide] .gr-name small, html[data-wide] .gr-note { font-size: 13.5px; } html[data-wide] .gr-stats { font-size: 14px; }
-    html[data-wide] .screen.store > .grid { grid-template-columns: repeat(6, 1fr); max-width: 1080px; gap: 10px; }
-    html[data-wide] .screen.store .cell { font-size: 13px; padding: 8px; } html[data-wide] .screen.store .cell img { width: 60px; height: 60px; } html[data-wide] .screen.store .cell.wide { grid-column: span 3; }
-    html[data-wide] .screen.store > .row { max-width: 560px; margin-bottom: 6px; } html[data-wide] .screen.store > .row .btn { flex: none; width: 84px; } html[data-wide] .screen.store > .row .ink { font-size: 24px; }
     html[data-wide] .screen.side { left: auto; width: min(480px, 46%); justify-content: center; background: linear-gradient(to left, rgba(10,7,5,.92) 60%, rgba(10,7,5,0)); padding-left: 40px; }
     html[data-wide][data-low] .screen.side { justify-content: flex-start; overflow-y: auto; gap: 7px; padding-top: calc(48px + var(--sa-top, env(safe-area-inset-top))); }
     html[data-wide] .bk.hub { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: min-content; gap: 14px 20px; padding-left: max(24px, calc(50% - 580px)); padding-right: max(24px, calc(50% - 580px)); align-items: stretch; }
@@ -385,7 +375,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-R5tYb5vP.js"></script>
+  <script type="module" crossorigin src="./assets/main-B2BuRZGE.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CkZ5Hvjp.js">
 </head>
 <body>

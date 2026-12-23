@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `babe7ef` (build 1797983958294), 2026-12-22: Merge thumb-brake: THE PITTS: the Ride Out tile goes right to the store
+This repository holds only the built game. Release `94f6d3f` (build 1797984833935), 2026-12-23: Merge thumb-brake: THE PITTS: a real storefront, a page for every piece, new product art

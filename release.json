@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.119.650",
-  "commit": "babe7ef",
-  "subject": "Merge thumb-brake: THE PITTS: the Ride Out tile goes right to the store",
-  "build": 1797983958294,
-  "releases": 119,
-  "builds": 650,
-  "iterations": 1257,
+  "version": "v0.120.651",
+  "commit": "94f6d3f",
+  "subject": "Merge thumb-brake: THE PITTS: a real storefront, a page for every piece, new product art",
+  "build": 1797984833935,
+  "releases": 120,
+  "builds": 651,
+  "iterations": 1259,
   "manHours": 380,
   "sittings": 132,
   "tokens": {
-    "total": 6157646387,
-    "output": 17313966,
+    "total": 6163388742,
+    "output": 17367645,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-22T23:59:28.409Z",
+  "released": "2026-12-23T00:14:05.563Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
