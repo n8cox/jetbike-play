@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `73d9dd9` (build 1797987666655), 2026-12-23: Merge thumb-brake: Other games' marks out of the art, smooth tilt
+This repository holds only the built game. Release `b0a404b` (build 1797988306363), 2026-12-23: Merge thumb-brake: Every item changes your grip
