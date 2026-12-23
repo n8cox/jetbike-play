@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.126.658",
-  "commit": "e527f33",
-  "subject": "Merge thumb-brake: The arm computer: a painted tourney map and a bracket tower you climb",
-  "build": 1797995421756,
-  "releases": 126,
-  "builds": 658,
-  "iterations": 1273,
-  "manHours": 383,
+  "version": "v0.127.659",
+  "commit": "9956088",
+  "subject": "Merge thumb-brake: The map shows the game's own pitch and Infinite 8",
+  "build": 1797996567383,
+  "releases": 127,
+  "builds": 659,
+  "iterations": 1275,
+  "manHours": 384,
   "sittings": 132,
   "tokens": {
-    "total": 6220706304,
-    "output": 17755134,
+    "total": 6225315868,
+    "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-23T03:10:32.849Z",
+  "released": "2026-12-23T03:29:38.663Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

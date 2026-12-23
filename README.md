@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `e527f33` (build 1797995421756), 2026-12-23: Merge thumb-brake: The arm computer: a painted tourney map and a bracket tower you climb
+This repository holds only the built game. Release `9956088` (build 1797996567383), 2026-12-23: Merge thumb-brake: The map shows the game's own pitch and Infinite 8
