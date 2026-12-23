@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.124.656",
-  "commit": "3dbc286",
-  "subject": "Merge thumb-brake: Bikes and lances fly free when a rider is dismounted, and pile-ups",
-  "build": 1797989171914,
-  "releases": 124,
-  "builds": 656,
-  "iterations": 1268,
-  "manHours": 381,
+  "version": "v0.125.657",
+  "commit": "8412bf8",
+  "subject": "Merge thumb-brake: Lances clash in every mode; Jousting @ Dummies",
+  "build": 1797991770466,
+  "releases": 125,
+  "builds": 657,
+  "iterations": 1270,
+  "manHours": 382,
   "sittings": 132,
   "tokens": {
-    "total": 6194950755,
-    "output": 17562740,
+    "total": 6199253461,
+    "output": 17589725,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-23T01:26:22.235Z",
+  "released": "2026-12-23T02:09:41.809Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
