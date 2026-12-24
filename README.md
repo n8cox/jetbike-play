@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `f898808` (build 1798122564690), 2026-12-24: Fourth release: level gear, change one thing, the AI connection (off), Arena Pal (#39)
+This repository holds only the built game. Release `65bee1a` (build 1798124866963), 2026-12-24: Fifth release: your own garage, the free Garage Claim, the book and the ring (both off) (#45)

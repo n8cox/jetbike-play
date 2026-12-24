@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.131.735",
-  "commit": "f898808",
-  "subject": "Fourth release: level gear, change one thing, the AI connection (off), Arena Pal (#39)",
-  "build": 1798122564690,
-  "releases": 131,
-  "builds": 735,
-  "iterations": 1393,
-  "manHours": 401,
+  "version": "v0.132.749",
+  "commit": "65bee1a",
+  "subject": "Fifth release: your own garage, the free Garage Claim, the book and the ring (both off) (#45)",
+  "build": 1798124866963,
+  "releases": 132,
+  "builds": 749,
+  "iterations": 1415,
+  "manHours": 402,
   "sittings": 137,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-24T14:29:30.302Z",
+  "released": "2026-12-24T15:07:53.538Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
