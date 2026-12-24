@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `cfdd21f` (build 1798104607883), 2026-12-24: Third release: how did it feel, and share a joust (#34)
+This repository holds only the built game. Release `f898808` (build 1798122564690), 2026-12-24: Fourth release: level gear, change one thing, the AI connection (off), Arena Pal (#39)
