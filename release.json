@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.128.703",
-  "commit": "cddb4fa",
-  "subject": "Everything finished, in one release (#26)",
-  "build": 1798097896149,
-  "releases": 128,
-  "builds": 703,
-  "iterations": 1352,
-  "manHours": 398,
+  "version": "v0.129.717",
+  "commit": "6530ac2",
+  "subject": "Second release: printers, gear shelves, better bots (#32)",
+  "build": 1798101544613,
+  "releases": 129,
+  "builds": 717,
+  "iterations": 1368,
+  "manHours": 399,
   "sittings": 136,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-24T07:38:22.307Z",
+  "released": "2026-12-24T08:39:12.569Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

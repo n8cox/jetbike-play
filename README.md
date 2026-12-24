@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `cddb4fa` (build 1798097896149), 2026-12-24: Everything finished, in one release (#26)
+This repository holds only the built game. Release `6530ac2` (build 1798101544613), 2026-12-24: Second release: printers, gear shelves, better bots (#32)
