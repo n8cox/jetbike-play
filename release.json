@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.127.659",
-  "commit": "9956088",
-  "subject": "Merge thumb-brake: The map shows the game's own pitch and Infinite 8",
-  "build": 1797996567383,
-  "releases": 127,
-  "builds": 659,
-  "iterations": 1275,
-  "manHours": 384,
-  "sittings": 132,
+  "version": "v0.128.703",
+  "commit": "cddb4fa",
+  "subject": "Everything finished, in one release (#26)",
+  "build": 1798097896149,
+  "releases": 128,
+  "builds": 703,
+  "iterations": 1352,
+  "manHours": 398,
+  "sittings": 136,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-23T03:29:38.663Z",
+  "released": "2026-12-24T07:38:22.307Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

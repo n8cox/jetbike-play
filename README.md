@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `9956088` (build 1797996567383), 2026-12-23: Merge thumb-brake: The map shows the game's own pitch and Infinite 8
+This repository holds only the built game. Release `cddb4fa` (build 1798097896149), 2026-12-24: Everything finished, in one release (#26)
