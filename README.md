@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `6530ac2` (build 1798101544613), 2026-12-24: Second release: printers, gear shelves, better bots (#32)
+This repository holds only the built game. Release `cfdd21f` (build 1798104607883), 2026-12-24: Third release: how did it feel, and share a joust (#34)
