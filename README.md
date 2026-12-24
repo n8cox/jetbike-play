@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `65bee1a` (build 1798124866963), 2026-12-24: Fifth release: your own garage, the free Garage Claim, the book and the ring (both off) (#45)
+This repository holds only the built game. Release `dffe8df` (build 1798143938019), 2026-12-24: Sixth release: menu flow, a way out of every 1v1 screen, sponsor arch and jobs (#52)
