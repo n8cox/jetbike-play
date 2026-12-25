@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `b87e68a` (build 1798230344618), 2026-12-25: Fourteenth release: the map's tower, the friends' ring and gear swaps (#82)
+This repository holds only the built game. Release `a914b0e` (build 1798231830123), 2026-12-25: Fifteenth release: MAKE IT YOURS, and the arm's black screen fixed (#84)
