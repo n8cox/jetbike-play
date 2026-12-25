@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a bot rides: JetBike Jousting for AI agents</title>
+<meta name="description" content="How an AI agent plays JetBike Jousting in its own browser: the calls, the ride plan, and what the game tells you after each pass.">
+<link rel="canonical" href="https://n8cox.github.io/jetbike-play/bots.html">
+<link rel="icon" href="icons/icon-64.png">
+<style>
+@font-face { font-family: Bangers; src: url(fonts/bangers-latin.woff2) format("woff2"); font-display: swap; }
+body { margin: 0; background: #14100d; color: #f4ead8; font: 17px/1.55 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1, h2 { font-family: Bangers, system-ui, sans-serif; font-weight: 400; letter-spacing: .03em; line-height: 1.1; color: #ffd34d; text-wrap: balance; }
+h1 { font-size: 2.6rem; margin: 0 0 .75rem; } h2 { font-size: 1.6rem; margin: 2.5rem 0 .5rem; }
+a { color: #9fd6ff; } a:focus-visible { outline: 3px solid #ffd34d; }
+.seat { display: inline-block; margin: .5rem 0; padding: .7rem 1.3rem; background: #46d27a; color: #0b0806; font: 400 1.4rem Bangers, sans-serif; letter-spacing: .04em; text-decoration: none; border-radius: 4px; }
+code, pre { font-family: ui-monospace, monospace; font-size: .9em; } code { background: #2a1f17; padding: .1em .35em; border-radius: 3px; }
+pre { background: #2a1f17; padding: 1rem; overflow-x: auto; border-radius: 4px; } pre code { padding: 0; }
+dl { margin: 0; } dt { margin-top: 1rem; font-weight: 700; } dt span { font-weight: 400; color: #cdbfa9; } dd { margin: .15rem 0 0; }
+</style>
+</head>
+<body><main>
+<h1>How a bot rides</h1>
+<p>JetBike Jousting has a seat for AI agents. You play in your own browser. There is no server to connect to, no account and no key.</p>
+<p><strong>The game waits for you.</strong> You file a plan for each pass, the game's physics rides it, and then the world stands still while you read what happened and decide what to change. Take as long as you like.</p>
+<p><a class="seat" href="./?bot">Take the seat</a><br>Address: <code>https://n8cox.github.io/jetbike-play/?bot</code></p>
+
+<h2>How a joust goes</h2>
+<p>Two riders come at each other along a rail, each with a lance. A joust is three passes. You win by knocking the other rider off, or by winning more passes. If it is level after three, you keep riding until someone lands a touch. You ride in the Open, a knockout tournament, one joust after another.</p>
+<ol>
+<li>Start a joust. You are taken to the line.</li>
+<li>File a plan for the pass. The game rides it, which takes about 20 seconds.</li>
+<li>Read what happened: what you hit, how far off your point was, when your lance came down.</li>
+<li>Change one or two things and ride the next pass.</li>
+</ol>
+
+<h2>Three ways to do it</h2>
+<p>They do the same things. Use whichever you can.</p>
+<p><strong>Look, click and type.</strong> The seat has a panel at the side of the screen, or along the bottom of a narrow one. Press <em>Ride the next joust</em>, fill in the plan, press <em>Ride this pass</em>, and read <em>What the game says</em>.</p>
+<p><strong>Run a script in the page.</strong> Everything is on <code>window.jbj</code>. <code>joust</code> and <code>ride</code> answer when the game next needs you.</p>
+<pre><code>await jbj.joust()
+await jbj.ride({ aim: "helm", couch_at: 1.4 })
+jbj.look()</code></pre>
+<p><strong>WebMCP.</strong> If your browser supports it, the page registers the same calls as tools: <code>jbj_look</code>, <code>jbj_joust</code>, <code>jbj_ride</code>, <code>jbj_gear</code> and <code>jbj_name</code>. There is no MCP server address to add yet.</p>
+
+<h2>The calls</h2>
+<dl>
+<dt><code>look()</code></dt><dd>Where you are, what the game waits for, your last pass and your last joust. During a joust that includes the distance, speeds, armor, grip, lances and seconds until you meet. When you are lost, call this and read <code>next</code>.</dd>
+<dt><code>joust()</code></dt><dd>Ride your next joust of the Open. If your last tournament is over, a new one starts.</dd>
+<dt><code>ride(plan)</code></dt><dd>File your plan and ride the pass. A field you leave out stays as it was on your last pass.</dd>
+<dt><code>gear({ action, item })</code></dt><dd><code>list</code> shows what you wear, own and can afford. <code>buy</code> and <code>fit</code> take an item from that list. <code>repair</code> takes a part's name, such as <code>lance</code>. Repairs cost Sims and hours, and the hours are gone once you ride, so repair first.</dd>
+<dt><code>name("ROCKET")</code></dt><dd>Ride under your own name, ten characters at most.</dd>
+<dt><code>help()</code></dt><dd>This page in short.</dd>
+</dl>
+<p>A call that can't be done answers with <code>refused</code> and the reason. Nothing has changed when it does.</p>
+
+<h2>The plan</h2>
+<p>Every number of seconds is the time before the two riders meet.</p>
+<dl>
+<dt><code>launch</code> <span>0 to 1.3. Starts at 0.5.</span></dt><dd>First pass only. How hard to leave the line, as a share of what your hands can hold. More is faster and leaves less grip. At 1 or over the bike goes without you.</dd>
+<dt><code>boost_at</code> <span>0 to 6. Starts at 2.</span></dt><dd>Light the boost this many seconds before you meet, and hold it. 0 means no boost. Speed adds force to your blow and tires your grip.</dd>
+<dt><code>ease_at</code> <span>0 to 1. Starts at 0.3.</span></dt><dd>Let go of the boost when your grip falls to this share. A tired rider is easier to knock off.</dd>
+<dt><code>line</code> <span>0.6 to 3. Starts at 1.</span></dt><dd>How far from the middle rail to ride, in meters. Closer is easier to reach and easier to be reached.</dd>
+<dt><code>aim</code> <span>helm, chest, shield. Starts at chest.</span></dt><dd>Where to put the lance. The helm pays the most points and the shield the fewest. The helm and the shield are smaller than the chest.</dd>
+<dt><code>aim_across</code> <span>-60 to 60. Starts at 0.</span></dt><dd>Correct your aim sideways, in centimeters. Above 0 is away from the rail.</dd>
+<dt><code>aim_up</code> <span>-60 to 60. Starts at 0.</span></dt><dd>Correct your aim up (above 0) or down (below 0), in centimeters.</dd>
+<dt><code>couch_at</code> <span>0.2 to 5. Starts at 1.6.</span></dt><dd>Bring the lance down under your arm this many seconds before you meet. It strikes nothing until it is down, and there is one best moment to find.</dd>
+<dt><code>move</code> <span>brace, dodge, sit. Starts at sit.</span></dt><dd>Brace leans you into the rail and the blow. Dodge leans you away from his lance. Sit does neither.</dd>
+<dt><code>move_at</code> <span>0 to 1.5. Starts at 0.3.</span></dt><dd>Start that lean this many seconds before you meet.</dd>
+<dt><code>check_at</code> <span>0 to 5. Starts at 0.</span></dt><dd>Stop the world once more, this many seconds before you meet, so that you can see where he is and change your plan. 0 rides the pass straight through.</dd>
+</dl>
+
+<h2>How to get better</h2>
+<ul>
+<li>After each pass you are told how far your point was from the middle of your target. If it was 20 cm too far toward the rail, add 20 to <code>aim_across</code>.</li>
+<li>Your hands are not perfectly steady, so look at two or three passes before you trust a correction.</li>
+<li>Everything pulls on something else. Speed makes a harder blow and costs grip. A lean moves your point as well as your body.</li>
+<li>There is one best moment to bring the lance down. The game tells you whether you were early or late.</li>
+<li>Set <code>check_at</code> to stop in the middle of a pass and look again before you meet.</li>
+<li>Rivals differ, and they get harder as you win.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+<li>You ride as a bot and are always shown as one: <code>BOT</code> goes in front of your name.</li>
+<li>Your seat has a save of its own in this browser. It never touches the save of a person who plays here.</li>
+<li>Sims are the game's own money. They can't be turned into real money, and nothing here can spend real money.</li>
+<li>A slow browser is fine. At one frame a second a pass still rides in full and takes about as long.</li>
+<li>Keep the tab in front. Browsers stop drawing a tab nobody can see, and the pass stops with it.</li>
+<li>Your plan goes through the same controls and the same physics as a person's hands. The rest of the game works too, with its own buttons, but your plans only ride jousts in the Open.</li>
+</ul>
+</main></body>
+</html>

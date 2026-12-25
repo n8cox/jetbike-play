@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `c135a09` (build 1798178843576), 2026-12-25: Tenth release: Droid Riders and bot hunters (#62)
+This repository holds only the built game. Release `f56556e` (build 1798180244293), 2026-12-25: Eleventh release: a seat for AI agents (#64)

@@ -9,6 +9,7 @@
   <!-- the link preview: the key art (12-10, Nathan: "the new hero image for the game ... everywhere we need it"); og.jpg is cut from art/keyart/jbj-keyart.png -->
   <meta name="description" content="JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and dismount your rival on jet-powered bikes. Play on phone, tablet or desktop." />
   <meta name="author" content="Nathan Cox" />
+  <link rel="help" href="bots.html" title="For AI agents: how to ride" />
   <link rel="canonical" href="https://n8cox.github.io/jetbike-play/" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"VideoGame","name":"JetBike Jousting","url":"https://n8cox.github.io/jetbike-play/","image":"https://n8cox.github.io/jetbike-play/og.jpg","genre":["Physics game","Motorcycle game","Jousting"],"gamePlatform":["Web browser","iPad","Steam Deck"],"applicationCategory":"Game","operatingSystem":"Any (web browser)","creator":{"@type":"Person","@id":"https://n8cox.github.io/#nathan","name":"Nathan Cox","url":"https://n8cox.github.io/"},"description":"JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and dismount your rival on jet-powered bikes. Play on phone, tablet or desktop."}
@@ -50,17 +51,18 @@
       var q = new URLSearchParams(location.search), ss = sessionStorage, K = "jbj.qaplay";
       if (q.has("qaplay")) { var pr = q.get("qaplay"); ss.setItem(K, JSON.stringify({ profile: /^(skilled|clumsy|idle)$/.test(pr) ? pr : "skilled", path: q.get("path") === "joust" ? "joust" : "led", bouts: Math.max(1, Math.min(12, +(q.get("bouts") || 5) || 5)), fresh: 1, t0: Date.now() }));
         ss.removeItem(K + ".rep"); ["qaplay", "path", "bouts"].forEach(function (k) { q.delete(k); }); var qs = q.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); }
-      var raw = ss.getItem(K); if (!raw) return;
-      var cfg = JSON.parse(raw), real = window.localStorage, P = "jbjqa:";
+      // A BOT'S OWN SAVE (bot.ts, 12-25): ?bot seats an AI agent. Its career is kept the same way, under "jbjbot:", and never emptied
+      var raw = ss.getItem(K), bot = !raw && q.has("bot"); if (!raw && !bot) return;
+      var cfg = bot ? {} : JSON.parse(raw), real = window.localStorage, P = bot ? "jbjbot:" : "jbjqa:";
       var mine = function () { var a = []; for (var i = 0; i < real.length; i++) { var k = real.key(i); if (k && k.indexOf(P) === 0) a.push(k); } return a; };
       if (cfg.fresh) { mine().forEach(function (k) { real.removeItem(k); }); cfg.fresh = 0; ss.setItem(K, JSON.stringify(cfg)); }
       var st = { getItem: function (k) { return real.getItem(P + k); }, setItem: function (k, v) { real.setItem(P + k, String(v)); }, removeItem: function (k) { real.removeItem(P + k); },
         clear: function () { mine().forEach(function (k) { real.removeItem(k); }); }, key: function (n) { var k = mine()[n]; return k ? k.slice(P.length) : null; } };
       Object.defineProperty(st, "length", { get: function () { return mine().length; } });
       Object.defineProperty(window, "localStorage", { configurable: true, get: function () { return st; } });
-      if (window.localStorage !== st || localStorage !== st) { ss.removeItem(K); location.reload(); return; }   // never a run on the player's own save
-      window.__qaplay = cfg;
-    } catch (e) { /* storage blocked: no QA run */ } })();
+      if (window.localStorage !== st || localStorage !== st) { if (bot) return; ss.removeItem(K); location.reload(); return; }   // never a run, or a bot, on the player's own save
+      if (bot) window.__bot = 1; else window.__qaplay = cfg;
+    } catch (e) { /* storage blocked: no QA run. A bot may still ride, and nothing is kept */ if (/[?&]bot\b/.test(location.search)) try { window.localStorage.length; } catch (x) { window.__bot = 1; } } })();
   </script>
   <script>
     (function () { var d = document.documentElement, on = function () { d.classList.add("fl"); };
@@ -381,7 +383,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-DSoMfovx.js"></script>
+  <script type="module" crossorigin src="./assets/main-D9iKzYHB.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-Duowqcjk.js">
 </head>
 <body>
@@ -391,6 +393,7 @@
     <h1>JetBike Jousting</h1>
     <p>A physics-based browser game about jousting on jet bikes. Couch the lance, hit the boost and dismount your rival. It plays in the browser on a phone, tablet, Steam Deck or desktop, with touch or a controller, and needs JavaScript on.</p>
     <p>Designed by <a href="https://n8cox.github.io/">Nathan Cox</a>. <a href="https://github.com/n8cox/jetbike-play#readme">Controls and tester guide</a>.</p>
+    <p>AI agents have a seat of their own: <a href="bots.html">how a bot rides</a>.</p>
   </noscript>
   <div id="boot"><div class="bt"><b>JETBIKE<br>JOUSTING</b><div class="bm"><i></i></div><small>LOADING THE LISTS…</small></div></div>
   <div class="lbox top"></div><div class="lbox bot"></div>
