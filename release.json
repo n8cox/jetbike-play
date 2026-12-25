@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.136.795",
-  "commit": "f0aecae",
-  "subject": "Ninth release: tips, sticks first, rival tuning (#61)",
-  "build": 1798177838325,
-  "releases": 136,
-  "builds": 795,
-  "iterations": 1484,
+  "version": "v0.137.800",
+  "commit": "c135a09",
+  "subject": "Tenth release: Droid Riders and bot hunters (#62)",
+  "build": 1798178843576,
+  "releases": 137,
+  "builds": 800,
+  "iterations": 1491,
   "manHours": 411,
   "sittings": 139,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-25T05:50:44.539Z",
+  "released": "2026-12-25T06:07:29.214Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

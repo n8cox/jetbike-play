@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `f0aecae` (build 1798177838325), 2026-12-25: Ninth release: tips, sticks first, rival tuning (#61)
+This repository holds only the built game. Release `c135a09` (build 1798178843576), 2026-12-25: Tenth release: Droid Riders and bot hunters (#62)
