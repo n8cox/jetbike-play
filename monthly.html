@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Monthly support: JetBike Jousting</title>
+<style>body{margin:0;background:#17110c;color:#f3e6d0;font:18px/1.55 "Trebuchet MS",system-ui,sans-serif}main{max-width:40rem;margin:0 auto;padding:32px 20px 64px}h1,h2{color:#ffd34d;line-height:1.15}h1{font-size:32px}h2{font-size:22px;margin:32px 0 8px}p{margin:0 0 12px}a{color:#ffd34d}button{font:inherit;font-weight:700;min-height:48px;padding:10px 20px;border:0;border-radius:6px;background:#ffd34d;color:#17110c;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #f3e6d0;outline-offset:3px}@media print{body{background:#fff;color:#000}h1,h2,a{color:#000}.screen{display:none}}</style></head>
+<body><main>
+<h1 id="title">Monthly support: how it works</h1>
+<p id="thanks" hidden>Thank you. You're now a monthly supporter of JetBike Jousting. This page is your confirmation, so please save a copy.</p>
+<p class="screen"><button id="save" type="button">Save a copy</button></p>
+<div id="terms">
+<h2>What you pay</h2>
+<p><span id="amount">$3, $5 or $10 a month, whichever you picked</span>. The first payment is taken when you sign up. After that it renews by itself every month, on about the same day, until you cancel.</p>
+<h2>How to cancel</h2>
+<p>Cancel any time on <a href="https://billing.stripe.com/p/login/3cI5kC1Sk5axbjd1tCaMU00" rel="noopener">Stripe's page for supporters</a>. Enter the email you paid with, and Stripe sends you a link to sign in and cancel. You can also email <a href="mailto:jetbikejousting@gmail.com">jetbikejousting@gmail.com</a>. Your support stops at the end of the month you've paid for, and you won't be charged again.</p>
+<h2>What it buys</h2>
+<p>Nothing in the game. It's a thank-you to the person who makes it, and it isn't a charitable donation, so it isn't tax-deductible. The game stays free either way.</p>
+<h2>Refunds</h2>
+<p>Email <a href="mailto:jetbikejousting@gmail.com">jetbikejousting@gmail.com</a> within 30 days of any monthly payment and we'll refund that payment in full.</p>
+<h2>Who can sign up</h2>
+<p>You need to be 18 or older. If the price or these terms ever change, we'll email you first, and you can cancel before the change.</p>
+<h2>On your card statement</h2>
+<p>Each payment shows as JETBIKE JOUSTING.</p>
+</div>
+<p class="screen"><a href="./">Play the game</a> · <a href="support.html">Support, refunds and privacy</a></p>
+</main>
+<script>
+// Stripe sends a new supporter here with ?joined=3, 5 or 10. Emailed receipts are off, so this page is the confirmation they keep.
+const joined = new URLSearchParams(location.search).get('joined')
+if (['3', '5', '10'].includes(joined)) {
+  document.getElementById('title').textContent = "You're a supporter"
+  document.getElementById('thanks').hidden = false
+  document.getElementById('amount').textContent = `$${joined} a month, started ${new Date().toLocaleDateString('en-US', { dateStyle: 'long' })}`
+}
+document.getElementById('save').addEventListener('click', () => {
+  const links = 'Cancel here: https://billing.stripe.com/p/login/3cI5kC1Sk5axbjd1tCaMU00'
+  const text = ['JetBike Jousting: monthly support', '', document.getElementById('terms').innerText.trim(), '', links, ''].join('\n')
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' }))
+  a.download = 'jetbike-jousting-monthly-support.txt'
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000)
+})
+</script>
+</body></html>

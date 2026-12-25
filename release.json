@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.138.801",
-  "commit": "f56556e",
-  "subject": "Eleventh release: a seat for AI agents (#64)",
-  "build": 1798180244293,
-  "releases": 138,
-  "builds": 801,
-  "iterations": 1494,
-  "manHours": 411,
+  "version": "v0.139.804",
+  "commit": "49e1d33",
+  "subject": "Twelfth release: Muse's playtest fixes, monthly support terms (#68)",
+  "build": 1798182364727,
+  "releases": 139,
+  "builds": 804,
+  "iterations": 1499,
+  "manHours": 412,
   "sittings": 139,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-25T06:30:50.540Z",
+  "released": "2026-12-25T07:06:10.623Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

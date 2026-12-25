@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `f56556e` (build 1798180244293), 2026-12-25: Eleventh release: a seat for AI agents (#64)
+This repository holds only the built game. Release `49e1d33` (build 1798182364727), 2026-12-25: Twelfth release: Muse's playtest fixes, monthly support terms (#68)
