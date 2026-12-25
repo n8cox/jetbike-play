@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `dffe8df` (build 1798143938019), 2026-12-24: Sixth release: menu flow, a way out of every 1v1 screen, sponsor arch and jobs (#52)
+This repository holds only the built game. Release `6b8f7f2` (build 1798166929868), 2026-12-25: Seventh release: the playtest fixes (#55)
