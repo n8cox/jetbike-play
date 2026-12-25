@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.135.784",
-  "commit": "1290d3e",
-  "subject": "Eighth release: tiered gear and a store with kits and goals (#58)",
-  "build": 1798170285427,
-  "releases": 135,
-  "builds": 784,
-  "iterations": 1468,
-  "manHours": 409,
+  "version": "v0.136.795",
+  "commit": "f0aecae",
+  "subject": "Ninth release: tips, sticks first, rival tuning (#61)",
+  "build": 1798177838325,
+  "releases": 136,
+  "builds": 795,
+  "iterations": 1484,
+  "manHours": 411,
   "sittings": 139,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-25T03:44:51.461Z",
+  "released": "2026-12-25T05:50:44.539Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
