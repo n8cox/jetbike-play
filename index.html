@@ -91,6 +91,11 @@
     .grip b { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; color: #fff; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; }
     .grip.low { animation: griplow .35s steps(2) infinite; } @keyframes griplow { 50% { border-color: #fff; } }
     #gripR { top: calc(52px + var(--sa-top, env(safe-area-inset-top))); right: calc(84px + var(--sa-right, env(safe-area-inset-right))); height: 13px; }
+    /* THE COUCH GRIP (couchgrip.ts): the lance arm's own gauge, pink as the couch cue */
+    .couch { position: absolute; height: 13px; background: #2a2622; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; pointer-events: none; box-sizing: border-box; }
+    .couch i { position: absolute; inset: 0; transform-origin: 0 50%; background: linear-gradient(#ffb8da, #ff5fa8); } .couch.low i { background: linear-gradient(#ff8a7a, #ff3b2a); } .couch.low { animation: griplow .35s steps(2) infinite; } .couch.firm { animation: couchfirm .5s; } @keyframes couchfirm { 30% { scale: 1.12 1.5; border-color: #fff; filter: brightness(1.7); } }
+    .couch b, .gring .couch b { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; color: #fff; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; animation: none; white-space: nowrap; }
+    #couchP { left: 0; right: 0; bottom: -10px; height: 18px; } .gring .couch b { font-size: 15px; } #couchR { left: 14px; top: calc(67px + var(--sa-top, env(safe-area-inset-top))); right: calc(84px + var(--sa-right, env(safe-area-inset-right))); }
     .grip.slip { animation: griplow .16s steps(2) infinite; background: #ff3b2a; } .grip.slip b { font-size: 15px; }
     .prize { flex: none; align-self: center; width: min(300px, 78%); height: 92px; margin: 4px auto 6px; border: 3px solid #0b0806; border-radius: 8px; background: #120d0a center / cover url(assets/ui/prize_garage.jpg); }
     .btn.b-squire { background-color: #0a6bff; }   /* the Squire's blue */
@@ -376,7 +381,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-B-k04RM4.js"></script>
+  <script type="module" crossorigin src="./assets/main-BTAVyioh.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-C30I_IQQ.js">
 </head>
 <body>

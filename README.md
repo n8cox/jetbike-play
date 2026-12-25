@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `6b8f7f2` (build 1798166929868), 2026-12-25: Seventh release: the playtest fixes (#55)
+This repository holds only the built game. Release `1290d3e` (build 1798170285427), 2026-12-25: Eighth release: tiered gear and a store with kits and goals (#58)
