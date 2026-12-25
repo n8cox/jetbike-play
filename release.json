@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.140.826",
-  "commit": "a3bc25a",
-  "subject": "Thirteenth release: the new art and the robot Santa (#70)",
-  "build": 1798209355021,
-  "releases": 140,
-  "builds": 826,
-  "iterations": 1525,
-  "manHours": 415,
-  "sittings": 140,
+  "version": "v0.141.835",
+  "commit": "b87e68a",
+  "subject": "Fourteenth release: the map's tower, the friends' ring and gear swaps (#82)",
+  "build": 1798230344618,
+  "releases": 141,
+  "builds": 835,
+  "iterations": 1540,
+  "manHours": 419,
+  "sittings": 141,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-25T14:36:01.454Z",
+  "released": "2026-12-25T20:25:51.644Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

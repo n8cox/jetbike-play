@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `a3bc25a` (build 1798209355021), 2026-12-25: Thirteenth release: the new art and the robot Santa (#70)
+This repository holds only the built game. Release `b87e68a` (build 1798230344618), 2026-12-25: Fourteenth release: the map's tower, the friends' ring and gear swaps (#82)
