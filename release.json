@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.139.804",
-  "commit": "49e1d33",
-  "subject": "Twelfth release: Muse's playtest fixes, monthly support terms (#68)",
-  "build": 1798182364727,
-  "releases": 139,
-  "builds": 804,
-  "iterations": 1499,
-  "manHours": 412,
-  "sittings": 139,
+  "version": "v0.140.826",
+  "commit": "a3bc25a",
+  "subject": "Thirteenth release: the new art and the robot Santa (#70)",
+  "build": 1798209355021,
+  "releases": 140,
+  "builds": 826,
+  "iterations": 1525,
+  "manHours": 415,
+  "sittings": 140,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-25T07:06:10.623Z",
+  "released": "2026-12-25T14:36:01.454Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

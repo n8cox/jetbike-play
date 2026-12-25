@@ -492,3 +492,80 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+======================================================================
+3D models by other artists, adapted for this game
+======================================================================
+Each is used under the Creative Commons Attribution 4.0 International licence
+(https://creativecommons.org/licenses/by/4.0/). We changed all of them: cut parts away, turned, resized, reduced
+and repainted them, posed the stone knights, and seated the riders. The artists have not endorsed this game.
+
+"Radial Symmetry Test" by Renafox: the first engine
+  https://sketchfab.com/3d-models/radial-symmetry-test-86e211e4f0a94a63aa731871ec537d97
+
+"Airplane engine" by Víctor Hernández: the grand engine
+  https://sketchfab.com/3d-models/airplane-engine-37f83f2bb4a9431a94201c64f12496ab
+
+"Futuristic Ion Thruster Prototype" by Grzybek: the first thruster
+  https://sketchfab.com/3d-models/futuristic-ion-thruster-prototype-b2c23bbb19de4efbb478f3d515584f68
+
+"Spacecraft Thruster 01" by Gvardiecky: the grand thruster
+  https://sketchfab.com/3d-models/spacecraft-thruster-01-6e2863ba957a4b9e8187ac6cc7e39383
+
+"Pegasus Shaffron" by Haley Nettleton: the nose plating
+  https://sketchfab.com/3d-models/pegasus-shaffron-b69b7e87558b489f955ad7fb235f1c23
+
+"Medieval Knight - rigged for UE4/5" by Andy Woodhead: the flank shields and the arena's stone knights
+  https://sketchfab.com/3d-models/medieval-knight-rigged-for-ue45-1c7a83c0832a4ab28d9f1a46d282fcf9
+
+"Helmet - Archery" by Multipainkiller Studio: the first helmet
+  https://sketchfab.com/3d-models/helmet-archery-5b082c77519345b2a37d3beaff65418a
+
+"Roman Legionnaire Helmet" by AlbertoGalindo3D: the grand helmet
+  https://sketchfab.com/3d-models/roman-legionnaire-helmet-608c6fdd20174b7b8c77ac585042664c
+
+"SciFi Character Model - FastLane" by Lukas Guhse: the rider VANCE
+  https://sketchfab.com/3d-models/scifi-character-model-fastlane-e04d4f8606854c858ec6771d044b5693
+
+"Sci-Fi Soldier" by Lazanja: the rider MIRA
+  https://sketchfab.com/3d-models/sci-fi-soldier-ffdbdf227ae344afa6bcf2788e3a0e13
+
+"Knight" by sanyaork: the rider RONIN
+  https://sketchfab.com/3d-models/knight-5a8eb53bbdee49b3906bf5decadb6c2b
+
+"Robot M.A.N.U.L." by Andrei Milin: the droid in your bay
+  https://sketchfab.com/3d-models/robot-manul-9e95bc80bfa643d8b890cfa4f83e8b3d
+
+"Sci-Fi Camera Drone" by 3dsofsan: the ring drones
+  https://sketchfab.com/3d-models/sci-fi-camera-drone-3dbf07385d1b471a96dce6de6cba97d6
+
+"Medieval Combat Dummy" by CaptainHC: the practice dummy
+  https://sketchfab.com/3d-models/medieval-combat-dummy-0b3ab64360374a0e9ee3a5923c437995
+
+"Heavy robot" by Scarecrow_original: SANTA's body
+  https://sketchfab.com/3d-models/heavy-robot-3f18e4e7b6c643c4b7763febf1361ee4
+
+"Cyborg Reindeer" by Luis Guerrero: SANTA's reindeer
+  https://sketchfab.com/3d-models/cyborg-reindeer-2acfd3d7a37b4e529941aade7e07da46
+
+"Santa Hat" by 3d-Pauer: SANTA's hat
+  https://sketchfab.com/3d-models/santa-hat-73e47e8d858f4d5992508da5987951b2
+
+
+======================================================================
+3D models from NASA, adapted for this game
+======================================================================
+NASA shares these models free and without copyright (https://github.com/nasa/NASA-3D-Resources). We changed all of
+them. NASA has not endorsed this game.
+
+"Advanced Crew Escape Suit": the rider KESS
+  https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Advanced%20Crew%20Escape%20Suit
+
+"Explorer Jupiter-C Rocket": KESS's jetbike
+  https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Explorer%20Jupiter-C%20Rocket
+
+"Redstone 3 (Freedom 7)" and "Saturn V": KESS's lance (the Saturn V's
+engines are also the small ones under KESS's jetbike)
+  https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Redstone%203%20(Freedom%207)
+  https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Saturn%20V

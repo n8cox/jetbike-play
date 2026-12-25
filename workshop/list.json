@@ -79,7 +79,7 @@
    "tris": 30000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "helm_t2",
@@ -95,7 +95,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "helm_t3",
@@ -111,7 +111,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "engine_t2",
@@ -127,7 +127,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "engine_t3",
@@ -143,7 +143,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "thruster_t2",
@@ -159,7 +159,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "thruster_t3",
@@ -175,7 +175,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "plating_t2",
@@ -191,7 +191,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "plating_t3",
@@ -207,7 +207,7 @@
    "tris": 3000,
    "rig": false,
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "an open model by another artist, adapted"
   },
   {
    "id": "lance_hilt",
@@ -223,7 +223,7 @@
    "rig": false,
    "part": "the hilt only",
    "wanted": true,
-   "madeBy": "a licensed generator (to be replaced)"
+   "madeBy": "code"
   },
   {
    "id": "cuirass_t2",
