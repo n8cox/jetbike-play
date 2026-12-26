@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.154.865",
-  "commit": "14571465",
-  "subject": "Twenty-seventh release: the JBJ Workshop for every maker (#107)",
-  "build": 1798311260903,
-  "releases": 154,
-  "builds": 865,
-  "iterations": 1602,
-  "manHours": 426,
+  "version": "v0.155.866",
+  "commit": "7b432d0",
+  "subject": "Twenty-eighth release: two crossed lances on JOUST (#112)",
+  "build": 1798314004522,
+  "releases": 155,
+  "builds": 866,
+  "iterations": 1605,
+  "manHours": 427,
   "sittings": 145,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T18:54:29.240Z",
+  "released": "2026-12-26T19:40:14.422Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

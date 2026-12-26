@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `14571465` (build 1798311260903), 2026-12-26: Twenty-seventh release: the JBJ Workshop for every maker (#107)
+This repository holds only the built game. Release `7b432d0` (build 1798314004522), 2026-12-26: Twenty-eighth release: two crossed lances on JOUST (#112)

@@ -198,6 +198,8 @@
       background-size: 7px 7px, 100% 100%; -webkit-text-stroke: 1.4px var(--ink); paint-order: stroke fill; text-shadow: 2px 2px 0 var(--ink); }
     .btn > * { display: inline-block; transform: skewX(8deg); }
     .btn::before { content: attr(data-icon); margin-right: 10px; font-size: .9em; -webkit-text-stroke: 0; }
+    /* a joust is two lances, never two swords (12-26, Nathan): every button marked ⚔ wears them */
+    .btn[data-icon="⚔"]::before { content: ""; display: inline-block; width: 1.9em; height: 1.42em; margin-block: -.3em; vertical-align: -.12em; background: url(assets/ui/lances.svg) center / contain no-repeat; }
     .btn:active, .btn.pressed { transform: skewX(-8deg) translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
     .btn.go { background-color: #39b964; font-size: 34px; padding: 18px; }
     .btn.gear { background-color: #3c6fd0; }
@@ -390,7 +392,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-BoV77hzF.js"></script>
+  <script type="module" crossorigin src="./assets/main-JHB6q6Qb.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/open-C6T_ZQRj.js">
 </head>
 <body>
