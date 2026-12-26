@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `b6716f9` (build 1798307940649), 2026-12-26: Twenty-third release: the candy cane breaks like candy (#103)
+This repository holds only the built game. Release `36d676e` (build 1798309706402), 2026-12-26: Twenty-fourth release: the Clean Up Cup on the front page (#105)
