@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `a69ae7a` (build 1798274966722), 2026-12-26: Nineteenth release: eyes for Santa Bot's reindeer (#94)
+This repository holds only the built game. Release `2a94105` (build 1798288792874), 2026-12-26: Twentieth release: the garage's button floats, no tray (#96)
