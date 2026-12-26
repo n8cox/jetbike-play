@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.151.859",
-  "commit": "36d676e",
-  "subject": "Twenty-fourth release: the Clean Up Cup on the front page (#105)",
-  "build": 1798309706402,
-  "releases": 151,
-  "builds": 859,
-  "iterations": 1591,
+  "version": "v0.152.860",
+  "commit": "b3b90cd",
+  "subject": "Twenty-fifth release: JOUST says when a tourney is in progress (#106)",
+  "build": 1798310295144,
+  "releases": 152,
+  "builds": 860,
+  "iterations": 1595,
   "manHours": 426,
   "sittings": 145,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T18:28:34.825Z",
+  "released": "2026-12-26T18:38:23.135Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

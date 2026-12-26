@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `36d676e` (build 1798309706402), 2026-12-26: Twenty-fourth release: the Clean Up Cup on the front page (#105)
+This repository holds only the built game. Release `b3b90cd` (build 1798310295144), 2026-12-26: Twenty-fifth release: JOUST says when a tourney is in progress (#106)
