@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `abdd391` (build 1798272386276), 2026-12-26: Eighteenth release: new ink on Santa Bot and his reindeer (#92)
+This repository holds only the built game. Release `a69ae7a` (build 1798274966722), 2026-12-26: Nineteenth release: eyes for Santa Bot's reindeer (#94)
