@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.149.857",
-  "commit": "2203f15",
-  "subject": "Twenty-second release: a link to the Candy Cane Lance offer (#100)",
-  "build": 1798296486867,
-  "releases": 149,
-  "builds": 857,
-  "iterations": 1585,
+  "version": "v0.150.858",
+  "commit": "b6716f9",
+  "subject": "Twenty-third release: the candy cane breaks like candy (#103)",
+  "build": 1798307940649,
+  "releases": 150,
+  "builds": 858,
+  "iterations": 1588,
   "manHours": 425,
-  "sittings": 144,
+  "sittings": 145,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T14:48:16.308Z",
+  "released": "2026-12-26T17:59:09.635Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
