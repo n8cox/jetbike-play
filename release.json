@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.142.849",
-  "commit": "a914b0e",
-  "subject": "Fifteenth release: MAKE IT YOURS, and the arm's black screen fixed (#84)",
-  "build": 1798231830123,
-  "releases": 142,
-  "builds": 849,
-  "iterations": 1559,
-  "manHours": 419,
-  "sittings": 141,
+  "version": "v0.143.850",
+  "commit": "d251b37",
+  "subject": "Sixteenth release: the arm computer in the garage (#88)",
+  "build": 1798252266681,
+  "releases": 143,
+  "builds": 850,
+  "iterations": 1565,
+  "manHours": 421,
+  "sittings": 142,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-25T20:50:37.654Z",
+  "released": "2026-12-26T02:31:14.760Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

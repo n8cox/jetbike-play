@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `a914b0e` (build 1798231830123), 2026-12-25: Fifteenth release: MAKE IT YOURS, and the arm's black screen fixed (#84)
+This repository holds only the built game. Release `d251b37` (build 1798252266681), 2026-12-26: Sixteenth release: the arm computer in the garage (#88)

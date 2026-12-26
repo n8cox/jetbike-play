@@ -239,6 +239,7 @@
     .adcard .ad-t small { display: block; font-size: 14px; letter-spacing: .1em; color: #0b0806; text-shadow: none; -webkit-text-stroke: 0; margin-top: 3px; }
     .adcard em { right: 10px; bottom: 7px; padding: 5px 10px 3px; background: #39b964; border: 2px solid #0b0806; color: #fff; font-size: 17px; text-shadow: 1px 1px 0 #0b0806; }
     .adcard.on-title { height: 124px; width: min(420px, calc(84 * var(--vw, 1vw))); box-sizing: border-box; } .adcard.on-title .ad-t { top: 27px; }
+    .adcard.on-garage { transition: opacity .5s; } .adcard.gone { opacity: 0; pointer-events: none; }
     .home-screen .ride-dock { z-index: 4; } .adcard.on-garage { position: absolute; z-index: 3; left: 14px; right: 14px; width: auto; max-width: 420px; margin: 0 auto; height: 92px; top: calc(143px + var(--sa-top, env(safe-area-inset-top))); box-sizing: border-box; } .adcard.on-garage .ad-t { top: 22px; right: 10px; } .adcard.on-garage .ad-t b { font-size: 27px; } .adcard.on-garage .ad-t small { display: none; } .adcard.on-garage em { bottom: 5px; font-size: 15px; }
     /* a poster: the bike over its name */
     html[data-wide] .adcard { position: absolute; width: 310px; height: 236px; max-width: none; margin: 0; } html[data-wide] .adcard.on-title { right: calc(4 * var(--vw, 1vw)); bottom: 0; } html[data-wide] .adcard.on-garage { left: 22px; right: auto; top: calc(16 * var(--vh, 1vh)); }
@@ -256,14 +257,14 @@
     .record { font-size: 13px; opacity: .7; letter-spacing: .06em; }
     /* THE TUTORIAL STAMP (12-13, Nathan: "doesn't look like a stamp, more like a label … haphazardly smashed over the corner"):
        red rubber-stamp ink — a double-ruled box, crooked, hanging off the corner, the ink chipped where it didn't take */
-    #b-qual, #pz-qual, #in-map { position: relative; overflow: visible; }
-    :is(#b-qual, #pz-qual, #in-map) .tut-stamp { position: absolute; top: -6px; right: -7px; z-index: 2; transform: rotate(15deg); font: 400 15px/1 Bangers, sans-serif; font-style: normal;
+    #b-arm, #pz-qual, #in-map { position: relative; overflow: visible; }
+    :is(#b-arm, #pz-qual, #in-map) .tut-stamp { position: absolute; top: -6px; right: -7px; z-index: 2; transform: rotate(15deg); font: 400 15px/1 Bangers, sans-serif; font-style: normal;
       letter-spacing: .12em; color: #ff3b24; padding: 3px 7px 2px 9px; border: 3px solid currentColor; border-radius: 5px; outline: 1.5px solid currentColor; outline-offset: 2px;
       background: rgba(255,59,36,.08); text-shadow: none; -webkit-text-stroke: 0; box-shadow: none; pointer-events: none; mix-blend-mode: normal; filter: drop-shadow(1px 1px 0 rgba(11,8,6,.85));
       -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.05'/%3E%3C/filter%3E%3Crect width='120' height='40' filter='url(%23n)'/%3E%3C/svg%3E");
       mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.05'/%3E%3C/filter%3E%3Crect width='120' height='40' filter='url(%23n)'/%3E%3C/svg%3E");
       -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
-    #b-qual .tut-stamp { top: -6px; right: -6px; font-size: 11px; padding: 2px 5px 1px 6px; border-width: 2px; outline-width: 1px; outline-offset: 1.5px; }
+    #b-arm .tut-stamp { top: -6px; right: -6px; font-size: 11px; padding: 2px 5px 1px 6px; border-width: 2px; outline-width: 1px; outline-offset: 1.5px; }
     .ver { position: absolute; right: calc(10px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(8px + var(--sa-bottom, env(safe-area-inset-bottom))); font: 700 12px/1 system-ui, sans-serif; letter-spacing: .08em; opacity: .75; pointer-events: auto; z-index: 5; }
     .wallet { position: absolute; top: calc(14px + var(--sa-top, env(safe-area-inset-top))); right: 16px; font-size: 18px; font-weight: 800; color: #ffd34d; }
     .heading { position: absolute; top: calc(18px + var(--sa-top, env(safe-area-inset-top))); left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 900; }
@@ -383,7 +384,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-jlAJHpXJ.js"></script>
+  <script type="module" crossorigin src="./assets/main-BxuJaXPd.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/OrbitControls-B1PFNBDD.js">
 </head>
 <body>
