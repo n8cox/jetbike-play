@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.152.860",
-  "commit": "b3b90cd",
-  "subject": "Twenty-fifth release: JOUST says when a tourney is in progress (#106)",
-  "build": 1798310295144,
-  "releases": 152,
-  "builds": 860,
-  "iterations": 1595,
+  "version": "v0.153.861",
+  "commit": "a2beb8a",
+  "subject": "Twenty-sixth release: the Copperhead off the home menu (#109)",
+  "build": 1798311035122,
+  "releases": 153,
+  "builds": 861,
+  "iterations": 1598,
   "manHours": 426,
   "sittings": 145,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T18:38:23.135Z",
+  "released": "2026-12-26T18:50:43.181Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

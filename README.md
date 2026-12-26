@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `b3b90cd` (build 1798310295144), 2026-12-26: Twenty-fifth release: JOUST says when a tourney is in progress (#106)
+This repository holds only the built game. Release `a2beb8a` (build 1798311035122), 2026-12-26: Twenty-sixth release: the Copperhead off the home menu (#109)
