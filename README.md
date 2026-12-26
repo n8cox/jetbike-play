@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `c0b071f` (build 1798295201322), 2026-12-26: Twenty-first release: the Candy Cane Lance and the Santa Bot Hat (#98)
+This repository holds only the built game. Release `2203f15` (build 1798296486867), 2026-12-26: Twenty-second release: a link to the Candy Cane Lance offer (#100)
