@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.143.850",
-  "commit": "d251b37",
-  "subject": "Sixteenth release: the arm computer in the garage (#88)",
-  "build": 1798252266681,
-  "releases": 143,
-  "builds": 850,
-  "iterations": 1565,
+  "version": "v0.144.852",
+  "commit": "6901899",
+  "subject": "Seventeenth release: the After Christmas Clean Up Cup (#90)",
+  "build": 1798271776433,
+  "releases": 144,
+  "builds": 852,
+  "iterations": 1570,
   "manHours": 421,
-  "sittings": 142,
+  "sittings": 143,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T02:31:14.760Z",
+  "released": "2026-12-26T07:56:24.382Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

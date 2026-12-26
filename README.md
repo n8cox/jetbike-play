@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `d251b37` (build 1798252266681), 2026-12-26: Sixteenth release: the arm computer in the garage (#88)
+This repository holds only the built game. Release `6901899` (build 1798271776433), 2026-12-26: Seventeenth release: the After Christmas Clean Up Cup (#90)
