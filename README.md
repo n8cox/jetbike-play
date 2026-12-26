@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `a2beb8a` (build 1798311035122), 2026-12-26: Twenty-sixth release: the Copperhead off the home menu (#109)
+This repository holds only the built game. Release `14571465` (build 1798311260903), 2026-12-26: Twenty-seventh release: the JBJ Workshop for every maker (#107)

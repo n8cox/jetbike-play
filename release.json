@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.153.861",
-  "commit": "a2beb8a",
-  "subject": "Twenty-sixth release: the Copperhead off the home menu (#109)",
-  "build": 1798311035122,
-  "releases": 153,
-  "builds": 861,
-  "iterations": 1598,
+  "version": "v0.154.865",
+  "commit": "14571465",
+  "subject": "Twenty-seventh release: the JBJ Workshop for every maker (#107)",
+  "build": 1798311260903,
+  "releases": 154,
+  "builds": 865,
+  "iterations": 1602,
   "manHours": 426,
   "sittings": 145,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T18:50:43.181Z",
+  "released": "2026-12-26T18:54:29.240Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
