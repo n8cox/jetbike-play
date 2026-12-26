@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.144.852",
-  "commit": "6901899",
-  "subject": "Seventeenth release: the After Christmas Clean Up Cup (#90)",
-  "build": 1798271776433,
-  "releases": 144,
-  "builds": 852,
-  "iterations": 1570,
-  "manHours": 421,
+  "version": "v0.145.853",
+  "commit": "abdd391",
+  "subject": "Eighteenth release: new ink on Santa Bot and his reindeer (#92)",
+  "build": 1798272386276,
+  "releases": 145,
+  "builds": 853,
+  "iterations": 1573,
+  "manHours": 422,
   "sittings": 143,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T07:56:24.382Z",
+  "released": "2026-12-26T08:06:33.575Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
