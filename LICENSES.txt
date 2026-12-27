@@ -552,6 +552,18 @@ and repainted them, posed the stone knights, and seated the riders. The artists 
 "Santa Hat" by 3d-Pauer: SANTA's hat, and the Santa Bot Hat riders wear
   https://sketchfab.com/3d-models/santa-hat-73e47e8d858f4d5992508da5987951b2
 
+"Postapo Humanoid Robot" by Marcin.Kwiatkowski: the bot hunters on the Journey road
+  https://sketchfab.com/3d-models/postapo-humanoid-robot-f6b3f90e14a54102ba50bb0c0aca58da
+
+"Robot" by Daniel Gryningstjerna: the haulers on the Journey road (its textures were by Heroinfather)
+  https://sketchfab.com/3d-models/robot-c46bd21f1d284ae0b4bda7ac577448c2
+
+"Sci-fi Crate 1" by NotARealStudio: the boxes at a hauler's sides
+  https://sketchfab.com/3d-models/sci-fi-crate-1-e73a9cffd4504783974881bd00e66ae7
+
+"Cargo Crate" by boysichterman: a hauler's strongbox
+  https://sketchfab.com/3d-models/cargo-crate-19a32159a3d6443e95105f4f7cb51c39
+
 
 ======================================================================
 3D models from NASA, adapted for this game

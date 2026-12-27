@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `7e89e71` (build 1798385410954), 2026-12-27: Twenty-ninth release: swap gear with anyone, bots included (#118)
+This repository holds only the built game. Release `cae471f` (build 1798387832403), 2026-12-27: Thirtieth release: the bot hunters and haulers get their looks (#120)
