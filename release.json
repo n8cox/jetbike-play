@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.164.891",
-  "commit": "5ba4ce45",
-  "subject": "Thirty-seventh release: fewer clear misses that score (#135)",
-  "build": 1798408889796,
-  "releases": 164,
-  "builds": 891,
-  "iterations": 1657,
-  "manHours": 433,
+  "version": "v0.165.895",
+  "commit": "1ca6ba4a",
+  "subject": "Thirty-eighth release: lighter on phones, quicker lance (#137)",
+  "build": 1798412433408,
+  "releases": 165,
+  "builds": 895,
+  "iterations": 1663,
+  "manHours": 434,
   "sittings": 147,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-27T22:01:37.880Z",
+  "released": "2026-12-27T23:00:40.855Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

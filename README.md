@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `5ba4ce45` (build 1798408889796), 2026-12-27: Thirty-seventh release: fewer clear misses that score (#135)
+This repository holds only the built game. Release `1ca6ba4a` (build 1798412433408), 2026-12-27: Thirty-eighth release: lighter on phones, quicker lance (#137)
