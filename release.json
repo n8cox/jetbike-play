@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.162.888",
-  "commit": "3b5f0022",
-  "subject": "Thirty-fifth release: hits land where riders are drawn (#131)",
-  "build": 1798403257633,
-  "releases": 162,
-  "builds": 888,
-  "iterations": 1649,
-  "manHours": 432,
+  "version": "v0.163.890",
+  "commit": "f1efce67",
+  "subject": "Thirty-sixth release: lances that touch clash (#133)",
+  "build": 1798407283460,
+  "releases": 163,
+  "builds": 890,
+  "iterations": 1654,
+  "manHours": 433,
   "sittings": 147,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-27T20:27:46.002Z",
+  "released": "2026-12-27T21:34:51.129Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

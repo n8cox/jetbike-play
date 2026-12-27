@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `3b5f0022` (build 1798403257633), 2026-12-27: Thirty-fifth release: hits land where riders are drawn (#131)
+This repository holds only the built game. Release `f1efce67` (build 1798407283460), 2026-12-27: Thirty-sixth release: lances that touch clash (#133)
