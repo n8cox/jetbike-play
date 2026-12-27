@@ -1,4 +1,4 @@
-import{a5 as O,D as L,bZ as C,m as R,b_ as g,br as H,by as I,aI as F,X as U,P as D,x as j,C as z,a0 as q,a1 as B,bi as P,bv as G,bj as N,ad as w,G as v,b as k,K,E as W}from"./open-Bsptmezz.js";import{O as Y}from"./OutlineEffect-bx6lUqnm.js";const J=`
+import{a5 as O,D as L,bZ as C,m as R,b_ as g,br as H,by as I,aI as F,X as U,P as D,x as j,C as z,a0 as q,a1 as B,bi as P,bv as G,bj as N,ad as w,G as v,b as k,K,E as W}from"./open-r6fnoEez.js";import{O as Y}from"./OutlineEffect-frfCGaZx.js";const J=`
 *{box-sizing:border-box}body{margin:0;background:#120d0a;color:#f4ece0;font:500 16px/1.45 system-ui,-apple-system,sans-serif}
 a{color:#ffc94d}button,.btn{font:700 15px system-ui;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;background:#ffc94d;color:#1a120c;text-decoration:none;display:inline-block}
 .btn.ghost,button.ghost{background:#ffffff14;color:#f4ece0}

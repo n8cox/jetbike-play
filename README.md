@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `cdc8d61` (build 1798391492886), 2026-12-27: Thirty-third release: links opened inside other apps lead to a real browser (#127)
+This repository holds only the built game. Release `82b8b181` (build 1798393405118), 2026-12-27: Thirty-fourth release: one feedback window, with answers (#129)
