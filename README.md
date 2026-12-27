@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `cae471f` (build 1798387832403), 2026-12-27: Thirtieth release: the bot hunters and haulers get their looks (#120)
+This repository holds only the built game. Release `2519401` (build 1798389817390), 2026-12-27: Thirty-first release: the garage furniture gets its final looks (#122)

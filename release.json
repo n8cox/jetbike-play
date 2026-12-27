@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.157.868",
-  "commit": "cae471f",
-  "subject": "Thirtieth release: the bot hunters and haulers get their looks (#120)",
-  "build": 1798387832403,
-  "releases": 157,
-  "builds": 868,
-  "iterations": 1615,
+  "version": "v0.158.869",
+  "commit": "2519401",
+  "subject": "Thirty-first release: the garage furniture gets its final looks (#122)",
+  "build": 1798389817390,
+  "releases": 158,
+  "builds": 869,
+  "iterations": 1619,
   "manHours": 429,
   "sittings": 146,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-27T16:10:39.393Z",
+  "released": "2026-12-27T16:43:44.249Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

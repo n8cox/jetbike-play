@@ -564,6 +564,27 @@ and repainted them, posed the stone knights, and seated the riders. The artists 
 "Cargo Crate" by boysichterman: a hauler's strongbox
   https://sketchfab.com/3d-models/cargo-crate-19a32159a3d6443e95105f4f7cb51c39
 
+"Old Victorian Leather Sofa" by Oleksandr Tserkovniy: the garage's couch
+  https://sketchfab.com/3d-models/old-victorian-leather-sofa-beaff7cdb8504373a22f3bbd6b2dd07d
+
+"Stylized Cactus" by Onur: Spike, the garage's cactus
+  https://sketchfab.com/3d-models/stylized-cactus-420019167f414c499cd1cdb6c1341764
+
+"Jukebox Asset" by Adam.Fautley: the garage's jukebox
+  https://sketchfab.com/3d-models/jukebox-asset-c769446049114aa789369eea83ea4ab9
+
+"Tool Cart" by jimbogies: the paint cart
+  https://sketchfab.com/3d-models/tool-cart-16ceecf05f3e453e96c050f4c43f86b5
+
+"Trophy Cup 001" by NgoHongMinhVN: the cups in the trophy case
+  https://sketchfab.com/3d-models/trophy-cup-001-6837514b47324792bcfd9b970f8a7853
+
+"Medieval Wood Heater Shield" by iedalton: the quintain's shield
+  https://sketchfab.com/3d-models/medieval-wood-heater-shield-2a3aba2c1ef041168fab0c595e2e5882
+
+"Sandbag" by challe3d: the quintain's sandbag, and the cushion on the couch
+  https://sketchfab.com/3d-models/sandbag-169d7e568e594e0780f5742c48a9e3b0
+
 
 ======================================================================
 3D models from NASA, adapted for this game
