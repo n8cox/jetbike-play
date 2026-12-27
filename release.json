@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.155.866",
-  "commit": "7b432d0",
-  "subject": "Twenty-eighth release: two crossed lances on JOUST (#112)",
-  "build": 1798314004522,
-  "releases": 155,
-  "builds": 866,
-  "iterations": 1605,
-  "manHours": 427,
-  "sittings": 145,
+  "version": "v0.156.867",
+  "commit": "7e89e71",
+  "subject": "Twenty-ninth release: swap gear with anyone, bots included (#118)",
+  "build": 1798385410954,
+  "releases": 156,
+  "builds": 867,
+  "iterations": 1612,
+  "manHours": 428,
+  "sittings": 146,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-26T19:40:14.422Z",
+  "released": "2026-12-27T15:30:19.682Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
