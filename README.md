@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `82b8b181` (build 1798393405118), 2026-12-27: Thirty-fourth release: one feedback window, with answers (#129)
+This repository holds only the built game. Release `3b5f0022` (build 1798403257633), 2026-12-27: Thirty-fifth release: hits land where riders are drawn (#131)
