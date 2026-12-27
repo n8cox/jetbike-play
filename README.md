@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `2519401` (build 1798389817390), 2026-12-27: Thirty-first release: the garage furniture gets its final looks (#122)
+This repository holds only the built game. Release `c22a472` (build 1798390470390), 2026-12-27: Thirty-second release: the thumb stick never stays stuck in boost (#124)

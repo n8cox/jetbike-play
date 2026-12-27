@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.158.869",
-  "commit": "2519401",
-  "subject": "Thirty-first release: the garage furniture gets its final looks (#122)",
-  "build": 1798389817390,
-  "releases": 158,
-  "builds": 869,
-  "iterations": 1619,
-  "manHours": 429,
+  "version": "v0.159.871",
+  "commit": "c22a472",
+  "subject": "Thirty-second release: the thumb stick never stays stuck in boost (#124)",
+  "build": 1798390470390,
+  "releases": 159,
+  "builds": 871,
+  "iterations": 1623,
+  "manHours": 430,
   "sittings": 146,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-27T16:43:44.249Z",
+  "released": "2026-12-27T16:54:40.517Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
