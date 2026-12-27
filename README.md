@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `c22a472` (build 1798390470390), 2026-12-27: Thirty-second release: the thumb stick never stays stuck in boost (#124)
+This repository holds only the built game. Release `cdc8d61` (build 1798391492886), 2026-12-27: Thirty-third release: links opened inside other apps lead to a real browser (#127)

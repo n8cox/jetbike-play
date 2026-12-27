@@ -44,6 +44,23 @@
     html:not(.fl) #boot .bt { visibility: hidden; }
   </style>
   <script>
+    // OPENED INSIDE ANOTHER APP (12-27, Nathan: nobody plays in an app's own browser; show the trailer and a button that opens a real one). openin.js draws that page.
+    // Here only: which app is it, and if it is one, the rest of this page is turned to plain hidden text before any of it runs, so the game never starts and nothing is saved.
+    // Bots keep their seat (?bot). A guess (no app named, only the marks of a built-in browser) can be waved off by the player: ?stay. The game on a home screen has those marks too: never stopped.
+    (function () {
+      var u = navigator.userAgent, q = new URLSearchParams(location.search), app = "", ios = /iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1);
+      [["messenger", /MessengerForiOS|Orca-Android|FB\w*\/Messenger|MessengerLite/i], ["instagram", /\bInstagram\b/], ["threads", /\bBarcelona\b/], ["facebook", /\bFBA[NV]\/|\bFB_IAB\/|\bFBIOS\b|\bFB4A\b/], ["tiktok", /musical_ly|\btrill_|BytedanceWebview|\bTikTok\b/i],
+        ["x", /Twitter for i|TwitterAndroid/], ["linkedin", /LinkedInApp/], ["snapchat", /\bSnapchat\b/], ["pinterest", /\[?Pinterest\//]].some(function (a) { if (a[1].test(u)) app = a[0]; return app; });
+      var sure = !!app, home = navigator.standalone === true || matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches, stay = q.has("stay"); try { stay = stay || sessionStorage.getItem("jbj.openin.stay") === "1"; } catch (e) { /* storage blocked */ }
+      if (!sure && !stay && (/;\s*wv\)/.test(u) || (ios && /AppleWebKit/.test(u) && !/Safari\//.test(u)))) app = "other";
+      if (!app || home || q.has("bot")) return;
+      window.__openin = { app: app, ios: ios, sure: sure };
+      var s = document.createElement("script"); s.src = "openin.js"; s.onerror = function () { document.body.insertAdjacentHTML("beforeend", "<p style='color:#f4ead8;font:20px/1.5 sans-serif;padding:24px'>JetBike Jousting plays in your own browser. Open this app's menu and tap Open in browser.</p>"); };
+      document.addEventListener("DOMContentLoaded", function () { document.head.appendChild(s); });
+      document.write('<plaintext style="display:none">');
+    })();
+  </script>
+  <script>
     // THE QA RUN'S OWN SAVE (qarun.ts, 12-17): while a QA run is on (SETTINGS → QA AUTOPLAY, or ?qaplay=skilled|clumsy|idle
     // &path=led|joust&bouts=5), every localStorage key the game touches is read and written under "jbjqa:", so the run starts
     // as a true new game and the player's own save is never read, written or reset. It runs before any game code.
@@ -392,7 +409,7 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-DuDX0JMq.js"></script>
+  <script type="module" crossorigin src="./assets/main-DVufhN57.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/open-Bsptmezz.js">
 </head>
 <body>

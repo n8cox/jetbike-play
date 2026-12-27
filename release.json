@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.159.871",
-  "commit": "c22a472",
-  "subject": "Thirty-second release: the thumb stick never stays stuck in boost (#124)",
-  "build": 1798390470390,
-  "releases": 159,
-  "builds": 871,
-  "iterations": 1623,
+  "version": "v0.160.874",
+  "commit": "cdc8d61",
+  "subject": "Thirty-third release: links opened inside other apps lead to a real browser (#127)",
+  "build": 1798391492886,
+  "releases": 160,
+  "builds": 874,
+  "iterations": 1628,
   "manHours": 430,
   "sittings": 146,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-27T16:54:40.517Z",
+  "released": "2026-12-27T17:11:42.686Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
