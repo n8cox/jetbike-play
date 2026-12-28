@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `48e8e8a3` (build 1798416986179), 2026-12-28: Thirty-ninth release: your own lance on the open roads (#138)
+This repository holds only the built game. Release `91a1b4d5` (build 1798417504814), 2026-12-28: Fortieth release: an invitation to makers, and the JBJ plugin for Claude (#139)

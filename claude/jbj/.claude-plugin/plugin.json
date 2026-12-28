@@ -1,0 +1,16 @@
+{
+ "name": "jbj",
+ "description": "Make parts for JetBike Jousting with Claude: the game's own sizes and rules, building and exporting a part that fits, and sending it to your arm computer when the game's connector is on.",
+ "author": {
+  "name": "JetBike Jousting",
+  "url": "https://n8cox.github.io/jetbike-play/workshop.html"
+ },
+ "homepage": "https://n8cox.github.io/jetbike-play/workshop.html",
+ "keywords": [
+  "game",
+  "3d",
+  "glb",
+  "jetbike-jousting"
+ ],
+ "version": "0.167.903"
+}

@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.166.898",
-  "commit": "48e8e8a3",
-  "subject": "Thirty-ninth release: your own lance on the open roads (#138)",
-  "build": 1798416986179,
-  "releases": 166,
-  "builds": 898,
-  "iterations": 1669,
+  "version": "v0.167.903",
+  "commit": "91a1b4d5",
+  "subject": "Fortieth release: an invitation to makers, and the JBJ plugin for Claude (#139)",
+  "build": 1798417504814,
+  "releases": 167,
+  "builds": 903,
+  "iterations": 1675,
   "manHours": 437,
   "sittings": 147,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-28T00:16:33.726Z",
+  "released": "2026-12-28T00:25:12.223Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

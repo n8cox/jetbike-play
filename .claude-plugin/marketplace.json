@@ -1,0 +1,14 @@
+{
+ "name": "jetbike-jousting",
+ "owner": { "name": "JetBike Jousting", "url": "https://n8cox.github.io/jetbike-play/workshop.html" },
+ "metadata": { "description": "Make parts for JetBike Jousting with Claude." },
+ "plugins": [
+  {
+   "name": "jbj",
+   "source": "./claude/jbj",
+   "description": "Make lances, helmets, chest plates and bike parts for JetBike Jousting: the game's own sizes and rules, how to build and export a part that fits, and, when the game's connector is on, sending it straight to your arm computer.",
+   "homepage": "https://n8cox.github.io/jetbike-play/workshop.html",
+   "category": "games"
+  }
+ ]
+}
