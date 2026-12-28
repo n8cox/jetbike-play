@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `2ec6afcf` (build 1798450848405), 2026-12-28: Forty-second release: two on this screen, and the bots' seat sees where it aims (#143)
+This repository holds only the built game. Release `fc824576` (build 1798470098893), 2026-12-28: Forty-third release: bots that click can aim, and the play record holds how they ride (#146)
