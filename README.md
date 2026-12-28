@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `fc824576` (build 1798470098893), 2026-12-28: Forty-third release: bots that click can aim, and the play record holds how they ride (#146)
+This repository holds only the built game. Release `c2ef09d1` (build 1798471118309), 2026-12-28: Forty-fourth release: visits before a first joust are counted, with no ids (#148)

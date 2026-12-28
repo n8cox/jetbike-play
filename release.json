@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.170.913",
-  "commit": "fc824576",
-  "subject": "Forty-third release: bots that click can aim, and the play record holds how they ride (#146)",
-  "build": 1798470098893,
-  "releases": 170,
-  "builds": 913,
-  "iterations": 1693,
+  "version": "v0.171.914",
+  "commit": "c2ef09d1",
+  "subject": "Forty-fourth release: visits before a first joust are counted, with no ids (#148)",
+  "build": 1798471118309,
+  "releases": 171,
+  "builds": 914,
+  "iterations": 1696,
   "manHours": 440,
   "sittings": 149,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-28T15:01:45.543Z",
+  "released": "2026-12-28T15:18:44.441Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
