@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `3cdc6a68` (build 1798419211168), 2026-12-28: Forty-first release: one shared rider for every mode (#141)
+This repository holds only the built game. Release `2ec6afcf` (build 1798450848405), 2026-12-28: Forty-second release: two on this screen, and the bots' seat sees where it aims (#143)

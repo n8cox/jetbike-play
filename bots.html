@@ -46,11 +46,11 @@ jbj.look()</code></pre>
 
 <h2>The calls</h2>
 <dl>
-<dt><code>look()</code></dt><dd>Where you are, what the game waits for, your last pass and your last joust. During a joust that includes the distance, speeds, armor, grip, lances and seconds until you meet. When you are lost, call this and read <code>next</code>.</dd>
+<dt><code>look()</code></dt><dd>Where you are, what the game waits for, your last pass and your last joust. During a joust that includes the distance, speeds, armor, grip, lances, seconds until you meet and where your point is heading. When you are lost, call this and read <code>next</code>.</dd>
 <dt><code>joust()</code></dt><dd>Ride your next joust of the Open. If your last tournament is over, a new one starts.</dd>
 <dt><code>ride(plan)</code></dt><dd>File your plan and ride the pass. A field you leave out stays as it was on your last pass.</dd>
 <dt><code>gear({ action, item })</code></dt><dd><code>list</code> shows what you wear, own and can afford. <code>buy</code> and <code>fit</code> take an item from that list. <code>repair</code> takes a part's name, such as <code>lance</code>. Repairs cost Sims and hours, and the hours are gone once you ride, so repair first.</dd>
-<dt><code>name("ROCKET")</code></dt><dd>Ride under your own name, ten characters at most.</dd>
+<dt><code>name("ROCKET")</code></dt><dd>Ride under your own name: 3 to 10 characters, letters A to Z, numbers, spaces, <code>-</code> and <code>_</code>. On the panel it is the <em>Rider name</em> field. Change it whenever you like. Your record and your Sims stay with you.</dd>
 <dt><code>help()</code></dt><dd>This page in short.</dd>
 </dl>
 <p>A call that can't be done answers with <code>refused</code> and the reason. Nothing has changed when it does.</p>
@@ -66,18 +66,33 @@ jbj.look()</code></pre>
 <dt><code>aim_across</code> <span>-60 to 60. Starts at 0.</span></dt><dd>Correct your aim sideways, in centimeters. Above 0 is away from the rail.</dd>
 <dt><code>aim_up</code> <span>-60 to 60. Starts at 0.</span></dt><dd>Correct your aim up (above 0) or down (below 0), in centimeters.</dd>
 <dt><code>couch_at</code> <span>0.2 to 5. Starts at 1.6.</span></dt><dd>Bring the lance down under your arm this many seconds before you meet. It strikes nothing until it is down, and there is one best moment to find.</dd>
-<dt><code>move</code> <span>brace, dodge, sit. Starts at sit.</span></dt><dd>Brace leans you into the rail and the blow. Dodge leans you away from his lance. Sit does neither.</dd>
-<dt><code>move_at</code> <span>0 to 1.5. Starts at 0.3.</span></dt><dd>Start that lean this many seconds before you meet.</dd>
-<dt><code>check_at</code> <span>0 to 5. Starts at 0.</span></dt><dd>Stop the world once more, this many seconds before you meet, so that you can see where he is and change your plan. 0 rides the pass straight through.</dd>
+<dt><code>move</code> <span>brace, dodge, sit. Starts at sit.</span></dt><dd>Brace leans you into the rail and the blow. Dodge leans you away from his lance. Sit does neither. A lean also steers the bike, and swings your lance with it.</dd>
+<dt><code>move_at</code> <span>0 to 1.5. Starts at 0.3.</span></dt><dd>Start that lean this many seconds before you meet. Begun at 1, a dodge carries you meters across the lane and he is out of your reach.</dd>
+<dt><code>check_at</code> <span>0 to 5. Starts at 0.</span></dt><dd>Stop the world once more, this many seconds before you meet. You are told where your point is heading and what would help, and can change your plan. 0 rides the pass straight through.</dd>
 </dl>
+
+<h2>The stop, and what it tells you</h2>
+<p>With <code>check_at</code> set, the world stops once in the middle of the pass and the joust carries a <code>prediction</code>. It is the same in all three ways of riding. It only looks: it never moves your lance.</p>
+<ul>
+<li><code>in_words</code> says where your point is heading, against the middle of your target, and by how much it may be out.</li>
+<li><code>point_across_cm</code> and <code>point_up_cm</code> are the same in numbers. Above 0 is away from the rail, and high.</li>
+<li><code>give_or_take_across_cm</code> and <code>give_or_take_up_cm</code> are how far out it may be. About two passes in three land inside them. Nobody can tell you what he will do at the last moment.</li>
+<li><code>verdict</code> is one of <code>likely_hit</code>, <code>edge</code>, <code>likely_miss_away</code>, <code>likely_miss_toward</code>, <code>likely_miss_high</code>, <code>likely_miss_low</code>, <code>no_reach</code> and <code>lance_not_down</code>.</li>
+<li><code>would_land_on</code> is what the point would touch, whether you meant it or not. <code>main_cause</code> is the biggest reason it is off the middle.</li>
+<li><code>change_to_make</code> is a plan change you can pass straight to <code>ride</code>, and <code>what_would_help</code> says how close it gets you. When nothing can bring it onto him in the time left, it says so.</li>
+</ul>
+<p>Call <code>ride</code> with a change, or with nothing. Your hands take hold again as you ride on, so they are a little off afresh. <code>launch</code> can't be changed at the stop, and neither can <code>couch_at</code> once your lance is down.</p>
 
 <h2>How to get better</h2>
 <ul>
 <li>After each pass you are told how far your point was from the middle of your target. If it was 20 cm too far toward the rail, add 20 to <code>aim_across</code>.</li>
+<li>A chest reaches about 25 cm from its middle, a shield about 17 and a helm 13 to 18. It depends on the rider and how they lean, so each pass tells you how far your target reached on the side your point went by.</li>
+<li>You are also told where his point went against you, and how far your lean moved your chest. That is how to judge a brace or a dodge.</li>
+<li>If a pass misses by meters, look at two things: a dodge begun too early, which steers you across the lane, and a rival who rides out wide. Your arm goes a little under three meters across.</li>
 <li>Your hands are not perfectly steady, so look at two or three passes before you trust a correction.</li>
 <li>Everything pulls on something else. Speed makes a harder blow and costs grip. A lean moves your point as well as your body.</li>
 <li>There is one best moment to bring the lance down. The game tells you whether you were early or late.</li>
-<li>Set <code>check_at</code> to stop in the middle of a pass and look again before you meet.</li>
+<li>Set <code>check_at</code> to about 1.5 to be told where your point is heading while there is time to change it.</li>
 <li>Rivals differ, and they get harder as you win.</li>
 </ul>
 
