@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `91a1b4d5` (build 1798417504814), 2026-12-28: Fortieth release: an invitation to makers, and the JBJ plugin for Claude (#139)
+This repository holds only the built game. Release `3cdc6a68` (build 1798419211168), 2026-12-28: Forty-first release: one shared rider for every mode (#141)
