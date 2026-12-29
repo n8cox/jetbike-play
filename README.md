@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `3dcab709` (build 1798537194057), 2026-12-29: Fifty-first release: the Sims get an exchange rate, and Arena Pal takes it seriously (#158)
+This repository holds only the built game. Release `e5f6e632` (build 1798543402139), 2026-12-29: Fifty-second release: opponents ride every bike and wear every part (#160)

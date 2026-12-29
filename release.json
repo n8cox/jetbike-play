@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.178.934",
-  "commit": "3dcab709",
-  "subject": "Fifty-first release: the Sims get an exchange rate, and Arena Pal takes it seriously (#158)",
-  "build": 1798537194057,
-  "releases": 178,
-  "builds": 934,
-  "iterations": 1731,
-  "manHours": 450,
+  "version": "v0.179.939",
+  "commit": "e5f6e632",
+  "subject": "Fifty-second release: opponents ride every bike and wear every part (#160)",
+  "build": 1798543402139,
+  "releases": 179,
+  "builds": 939,
+  "iterations": 1742,
+  "manHours": 452,
   "sittings": 150,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T09:40:01.873Z",
+  "released": "2026-12-29T11:23:30.540Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
