@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `3deee927` (build 1798506229961), 2026-12-29: Forty-fifth release: visit counts send only the hour, in every time zone (#151)
+This repository holds only the built game. Release `53df160f` (build 1798506666103), 2026-12-29: Forty-sixth release: a new player's first joust says how to launch, steer and aim (#150)

@@ -1,13 +1,13 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.172.915",
-  "commit": "3deee927",
-  "subject": "Forty-fifth release: visit counts send only the hour, in every time zone (#151)",
-  "build": 1798506229961,
-  "releases": 172,
-  "builds": 915,
-  "iterations": 1698,
-  "manHours": 441,
+  "version": "v0.173.917",
+  "commit": "53df160f",
+  "subject": "Forty-sixth release: a new player's first joust says how to launch, steer and aim (#150)",
+  "build": 1798506666103,
+  "releases": 173,
+  "builds": 917,
+  "iterations": 1703,
+  "manHours": 442,
   "sittings": 150,
   "tokens": {
     "total": 6225315868,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T01:03:59.201Z",
+  "released": "2026-12-29T01:11:15.217Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
