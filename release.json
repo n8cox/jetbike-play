@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.171.914",
-  "commit": "c2ef09d1",
-  "subject": "Forty-fourth release: visits before a first joust are counted, with no ids (#148)",
-  "build": 1798471118309,
-  "releases": 171,
-  "builds": 914,
-  "iterations": 1696,
-  "manHours": 440,
-  "sittings": 149,
+  "version": "v0.172.915",
+  "commit": "3deee927",
+  "subject": "Forty-fifth release: visit counts send only the hour, in every time zone (#151)",
+  "build": 1798506229961,
+  "releases": 172,
+  "builds": 915,
+  "iterations": 1698,
+  "manHours": 441,
+  "sittings": 150,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-28T15:18:44.441Z",
+  "released": "2026-12-29T01:03:59.201Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

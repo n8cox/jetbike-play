@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `c2ef09d1` (build 1798471118309), 2026-12-28: Forty-fourth release: visits before a first joust are counted, with no ids (#148)
+This repository holds only the built game. Release `3deee927` (build 1798506229961), 2026-12-29: Forty-fifth release: visit counts send only the hour, in every time zone (#151)
