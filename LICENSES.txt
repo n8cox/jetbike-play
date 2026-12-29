@@ -513,9 +513,6 @@ and repainted them, posed the stone knights, and seated the riders. The artists 
 "Spacecraft Thruster 01" by Gvardiecky: the grand thruster
   https://sketchfab.com/3d-models/spacecraft-thruster-01-6e2863ba957a4b9e8187ac6cc7e39383
 
-"Pegasus Shaffron" by Haley Nettleton: the nose plating
-  https://sketchfab.com/3d-models/pegasus-shaffron-b69b7e87558b489f955ad7fb235f1c23
-
 "Medieval Knight - rigged for UE4/5" by Andy Woodhead: the flank shields and the arena's stone knights
   https://sketchfab.com/3d-models/medieval-knight-rigged-for-ue45-1c7a83c0832a4ab28d9f1a46d282fcf9
 
@@ -524,6 +521,24 @@ and repainted them, posed the stone knights, and seated the riders. The artists 
 
 "Roman Legionnaire Helmet" by AlbertoGalindo3D: the grand helmet
   https://sketchfab.com/3d-models/roman-legionnaire-helmet-608c6fdd20174b7b8c77ac585042664c
+
+"Maximilian Helmet" by The Royal Armoury (Livrustkammaren): the fluted helmet
+  https://sketchfab.com/3d-models/maximilian-helmet-030abbcd9cf548968ae5b5204210ab6b
+
+"Helmet with Beaked Visor" by The Royal Armoury (Livrustkammaren): the beaked helmet
+  https://sketchfab.com/3d-models/helmet-with-beaked-visor-47bd6028d3244fa5b698388a9a6dda38
+
+"Jousting Helmet" by The Royal Armoury (Livrustkammaren): the great jousting helmet
+  https://sketchfab.com/3d-models/jousting-helmet-a4eea31d9d9441af9434a7da5ae46b54
+
+"King Gustav Vasa's Helmet with a Gilt Crown" by The Royal Armoury (Livrustkammaren): the crowned helmet
+  https://sketchfab.com/3d-models/king-gustav-vasas-helmet-with-a-gilt-crown-b9766d88112141369b170070fb973c96
+
+"The Parade Armour of King Erik XIV of Sweden" by The Royal Armoury (Livrustkammaren): the king's armor
+  https://sketchfab.com/3d-models/the-parade-armour-of-king-erik-xiv-of-sweden-bd189bba7d9e4924b12826a6d68200d9
+
+"The Parade Shield of King Erik XIV of Sweden" by The Royal Armoury (Livrustkammaren): the king's flank shields
+  https://sketchfab.com/3d-models/the-parade-shield-of-king-erik-xiv-of-sweden-ef735474305b4d3593c9d47ebd823f13
 
 "SciFi Character Model - FastLane" by Lukas Guhse: the rider VANCE
   https://sketchfab.com/3d-models/scifi-character-model-fastlane-e04d4f8606854c858ec6771d044b5693
@@ -584,6 +599,22 @@ and repainted them, posed the stone knights, and seated the riders. The artists 
 
 "Sandbag" by challe3d: the quintain's sandbag, and the cushion on the couch
   https://sketchfab.com/3d-models/sandbag-169d7e568e594e0780f5742c48a9e3b0
+
+
+======================================================================
+Museum scans in the public domain, adapted for this game
+======================================================================
+These museums share their scans under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+We changed all of them. The museums have not endorsed this game.
+
+"Salada type helmet" by Virtual Museums of Małopolska: the tailed helmet
+  https://sketchfab.com/3d-models/salada-type-helmet-c1d459a7014442889b1729460b0e4228
+
+"Hussar half-armour" by Virtual Museums of Małopolska: the hussar armor and its wings
+  https://sketchfab.com/3d-models/hussar-half-armour-ee894ccf64b3423cb7c5c988bf224ca6
+
+"Late Bronze Age, Yetholm Shield" by The Hunt Museum: the round bronze flank shields
+  https://sketchfab.com/3d-models/late-bronze-age-yetholm-shield-4de8add67c144fc996d88a2d61a0f74d
 
 
 ======================================================================

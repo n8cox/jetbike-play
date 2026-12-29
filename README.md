@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `53df160f` (build 1798506666103), 2026-12-29: Forty-sixth release: a new player's first joust says how to launch, steer and aim (#150)
+This repository holds only the built game. Release `e5aac45f` (build 1798525578542), 2026-12-29: Forty-seventh release: gear fits every rider, metal shines, and museum armor joins (#153)

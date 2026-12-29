@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.173.917",
-  "commit": "53df160f",
-  "subject": "Forty-sixth release: a new player's first joust says how to launch, steer and aim (#150)",
-  "build": 1798506666103,
-  "releases": 173,
-  "builds": 917,
-  "iterations": 1703,
-  "manHours": 442,
-  "sittings": 150,
+  "version": "v0.174.919",
+  "commit": "e5aac45f",
+  "subject": "Forty-seventh release: gear fits every rider, metal shines, and museum armor joins (#153)",
+  "build": 1798525578542,
+  "releases": 174,
+  "builds": 919,
+  "iterations": 1706,
+  "manHours": 443,
+  "sittings": 151,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T01:11:15.217Z",
+  "released": "2026-12-29T06:26:26.639Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
