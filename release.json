@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.180.944",
-  "commit": "ad17fd04",
-  "subject": "Fifty-third release: the map and settings redrawn, and patrons' tournaments (#163)",
-  "build": 1798547720790,
-  "releases": 180,
-  "builds": 944,
-  "iterations": 1749,
-  "manHours": 453,
-  "sittings": 150,
+  "version": "v0.181.945",
+  "commit": "4946f90a",
+  "subject": "Fifty-fourth release: the map in epic sci-fi, and a shanty town gear store (#166)",
+  "build": 1798565118771,
+  "releases": 181,
+  "builds": 945,
+  "iterations": 1755,
+  "manHours": 454,
+  "sittings": 151,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T12:35:28.632Z",
+  "released": "2026-12-29T17:25:29.088Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

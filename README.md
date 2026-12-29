@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `ad17fd04` (build 1798547720790), 2026-12-29: Fifty-third release: the map and settings redrawn, and patrons' tournaments (#163)
+This repository holds only the built game. Release `4946f90a` (build 1798565118771), 2026-12-29: Fifty-fourth release: the map in epic sci-fi, and a shanty town gear store (#166)
