@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `e5f6e632` (build 1798543402139), 2026-12-29: Fifty-second release: opponents ride every bike and wear every part (#160)
+This repository holds only the built game. Release `ad17fd04` (build 1798547720790), 2026-12-29: Fifty-third release: the map and settings redrawn, and patrons' tournaments (#163)

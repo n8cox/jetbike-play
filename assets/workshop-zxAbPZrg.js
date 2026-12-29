@@ -1,4 +1,4 @@
-import{a5 as O,D as z,c6 as I,m as L,bJ as g,bL as j,bI as U,aP as R,X as B,Q as D,x as H,C as $,a0 as F,a1 as q,br as P,bO as J,bs as G,ae as k,G as v,b as w,P as N,E as Y}from"./specs-BVwe3LIW.js";import{O as W}from"./OutlineEffect-Bwc0W5TH.js";const K=`
+import{a5 as O,D as z,c6 as I,m as L,bJ as g,bL as j,bI as U,aP as R,X as B,Q as D,x as H,C as $,a0 as F,a1 as q,br as P,bO as J,bs as G,ae as k,G as v,b as w,P as N,E as Y}from"./specs-B4Fhhrz2.js";import{O as W}from"./OutlineEffect-C1um48kU.js";const K=`
 *{box-sizing:border-box}body{margin:0;background:#120d0a;color:#f4ece0;font:500 16px/1.45 system-ui,-apple-system,sans-serif}
 a{color:#ffc94d}button,.btn{font:700 15px system-ui;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;background:#ffc94d;color:#1a120c;text-decoration:none;display:inline-block}
 .btn.ghost,button.ghost{background:#ffffff14;color:#f4ece0}
