@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `e5aac45f` (build 1798525578542), 2026-12-29: Forty-seventh release: gear fits every rider, metal shines, and museum armor joins (#153)
+This repository holds only the built game. Release `57db2e17` (build 1798527288557), 2026-12-29: Forty-eighth release: trophy tournaments, gold gear, and the Clean Up Cup's dates and prizes (#154)
