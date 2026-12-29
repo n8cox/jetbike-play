@@ -1,12 +1,12 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.176.929",
-  "commit": "ea12dc5d",
-  "subject": "Forty-ninth release: opponents play by your rules, and the game is retuned around it (#152)",
-  "build": 1798535603878,
-  "releases": 176,
-  "builds": 929,
-  "iterations": 1725,
+  "version": "v0.177.932",
+  "commit": "0ce02737",
+  "subject": "Fiftieth release: Arena Pal runs the tournaments, always plenty for Sims alone (#156)",
+  "build": 1798536273041,
+  "releases": 177,
+  "builds": 932,
+  "iterations": 1729,
   "manHours": 450,
   "sittings": 150,
   "tokens": {
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T09:13:32.054Z",
+  "released": "2026-12-29T09:24:41.110Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

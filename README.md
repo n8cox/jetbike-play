@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `ea12dc5d` (build 1798535603878), 2026-12-29: Forty-ninth release: opponents play by your rules, and the game is retuned around it (#152)
+This repository holds only the built game. Release `0ce02737` (build 1798536273041), 2026-12-29: Fiftieth release: Arena Pal runs the tournaments, always plenty for Sims alone (#156)

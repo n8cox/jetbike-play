@@ -68,9 +68,10 @@
       var q = new URLSearchParams(location.search), ss = sessionStorage, K = "jbj.qaplay";
       if (q.has("qaplay")) { var pr = q.get("qaplay"); ss.setItem(K, JSON.stringify({ profile: /^(skilled|clumsy|idle)$/.test(pr) ? pr : "skilled", path: q.get("path") === "joust" ? "joust" : "led", bouts: Math.max(1, Math.min(12, +(q.get("bouts") || 5) || 5)), fresh: 1, t0: Date.now() }));
         ss.removeItem(K + ".rep"); ["qaplay", "path", "bouts"].forEach(function (k) { q.delete(k); }); var qs = q.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); }
-      // A BOT'S OWN SAVE (bot.ts, 12-25): ?bot seats an AI agent. Its career is kept the same way, under "jbjbot:", and never emptied
-      var raw = ss.getItem(K), bot = !raw && q.has("bot"); if (!raw && !bot) return;
-      var cfg = bot ? {} : JSON.parse(raw), real = window.localStorage, P = bot ? "jbjbot:" : "jbjqa:";
+      // A BOT'S OWN SAVE (bot.ts, 12-25): ?bot seats an AI agent. Its career is kept the same way, under "jbjbot:", and never emptied.
+      // ARENA PAL'S DESK (paldesk.ts, 12-29): ?pal, the same again under "jbjpal:"
+      var raw = ss.getItem(K), pal = !raw && !q.has("bot") && q.has("pal"), bot = pal || (!raw && q.has("bot")); if (!raw && !bot) return;
+      var cfg = bot ? {} : JSON.parse(raw), real = window.localStorage, P = pal ? "jbjpal:" : bot ? "jbjbot:" : "jbjqa:";
       var mine = function () { var a = []; for (var i = 0; i < real.length; i++) { var k = real.key(i); if (k && k.indexOf(P) === 0) a.push(k); } return a; };
       if (cfg.fresh) { mine().forEach(function (k) { real.removeItem(k); }); cfg.fresh = 0; ss.setItem(K, JSON.stringify(cfg)); }
       var st = { getItem: function (k) { return real.getItem(P + k); }, setItem: function (k, v) { real.setItem(P + k, String(v)); }, removeItem: function (k) { real.removeItem(P + k); },
@@ -78,7 +79,7 @@
       Object.defineProperty(st, "length", { get: function () { return mine().length; } });
       Object.defineProperty(window, "localStorage", { configurable: true, get: function () { return st; } });
       if (window.localStorage !== st || localStorage !== st) { if (bot) return; ss.removeItem(K); location.reload(); return; }   // never a run, or a bot, on the player's own save
-      if (bot) window.__bot = 1; else window.__qaplay = cfg;
+      if (pal) window.__paldesk = 1; else if (bot) window.__bot = 1; else window.__qaplay = cfg;
     } catch (e) { /* storage blocked: no QA run. A bot may still ride, and nothing is kept */ if (/[?&]bot\b/.test(location.search)) try { window.localStorage.length; } catch (x) { window.__bot = 1; } } })();
   </script>
   <script>
@@ -411,8 +412,8 @@
     #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
     #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
   </style>
-  <script type="module" crossorigin src="./assets/main-DKxGqSaw.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/specs-C9rZeA2R.js">
+  <script type="module" crossorigin src="./assets/main-8IzyBXxY.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/specs-RTEq-TWZ.js">
 </head>
 <body>
   <canvas id="game"></canvas>
