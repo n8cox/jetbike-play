@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `57db2e17` (build 1798527288557), 2026-12-29: Forty-eighth release: trophy tournaments, gold gear, and the Clean Up Cup's dates and prizes (#154)
+This repository holds only the built game. Release `ea12dc5d` (build 1798535603878), 2026-12-29: Forty-ninth release: opponents play by your rules, and the game is retuned around it (#152)

@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.175.921",
-  "commit": "57db2e17",
-  "subject": "Forty-eighth release: trophy tournaments, gold gear, and the Clean Up Cup's dates and prizes (#154)",
-  "build": 1798527288557,
-  "releases": 175,
-  "builds": 921,
-  "iterations": 1709,
-  "manHours": 443,
-  "sittings": 151,
+  "version": "v0.176.929",
+  "commit": "ea12dc5d",
+  "subject": "Forty-ninth release: opponents play by your rules, and the game is retuned around it (#152)",
+  "build": 1798535603878,
+  "releases": 176,
+  "builds": 929,
+  "iterations": 1725,
+  "manHours": 450,
+  "sittings": 150,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T06:54:57.060Z",
+  "released": "2026-12-29T09:13:32.054Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
