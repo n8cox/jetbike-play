@@ -139,14 +139,6 @@
    "model": "https://n8cox.github.io/jetbike-play/assets/gear/thruster_t3.glb"
   },
   {
-   "id": "plating_t2",
-   "name": "Steel plating",
-   "slot": "plating",
-   "kind": "Bike part",
-   "brief": "Plating that armours the bike.",
-   "model": "https://n8cox.github.io/jetbike-play/assets/gear/plating_t2.glb"
-  },
-  {
    "id": "plating_t3",
    "name": "Gold plating",
    "slot": "plating",

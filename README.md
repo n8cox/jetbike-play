@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `4946f90a` (build 1798565118771), 2026-12-29: Fifty-fourth release: the map in epic sci-fi, and a shanty town gear store (#166)
+This repository holds only the built game. Release `8358ca13` (build 1798659292475), 2026-12-30: Fifty-fifth release: phone play is recorded, and open apps update again (#181)

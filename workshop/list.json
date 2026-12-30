@@ -46,15 +46,6 @@
    "tris": 3000
   },
   {
-   "id": "plating_t2",
-   "name": "Steel plating",
-   "kind": "Bike part",
-   "level": "Starter",
-   "model": "assets/gear/plating_t2.glb",
-   "brief": "Plating that armours the bike.",
-   "tris": 3000
-  },
-  {
    "id": "plating_t3",
    "name": "Gold plating",
    "kind": "Bike part",
