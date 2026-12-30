@@ -321,6 +321,53 @@
    ],
    "bus": "music",
    "loop": 66.20689655172414
+  },
+  "mus_backbone": {
+   "files": [
+    "mus_backbone.mp3.b64"
+   ],
+   "bus": "music",
+   "loop": 16.551724137931036,
+   "group": "volcano"
+  },
+  "mus_metal1": {
+   "files": [
+    "mus_metal1.mp3.b64"
+   ],
+   "bus": "music",
+   "loop": 16.551724137931036,
+   "group": "volcano"
+  },
+  "mus_metal2": {
+   "files": [
+    "mus_metal2.mp3.b64"
+   ],
+   "bus": "music",
+   "loop": 16.551724137931036,
+   "group": "volcano"
+  },
+  "mus_metal3": {
+   "files": [
+    "mus_metal3.mp3.b64"
+   ],
+   "bus": "music",
+   "loop": 16.551724137931036,
+   "group": "volcano"
+  },
+  "mus_riser": {
+   "files": [
+    "mus_riser.mp3.b64"
+   ],
+   "bus": "music",
+   "loop": 8.275862068965518,
+   "group": "volcano"
+  },
+  "mus_cauldron_hit": {
+   "files": [
+    "mus_cauldron_hit.mp3.b64"
+   ],
+   "bus": "music",
+   "group": "volcano"
   }
  },
  "bpm": 116
