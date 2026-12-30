@@ -1,11 +1,11 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.181.945",
-  "commit": "4946f90a",
-  "subject": "Fifty-fourth release: the map in epic sci-fi, and a shanty town gear store (#166)",
-  "build": 1798565118771,
+  "version": "v0.181.946",
+  "commit": "4fafee01",
+  "subject": "Merge map labels ship (#174): Gear Store and Armorer over their buildings",
+  "build": 1798598155019,
   "releases": 181,
-  "builds": 945,
+  "builds": 946,
   "iterations": 1755,
   "manHours": 454,
   "sittings": 151,
@@ -15,6 +15,6 @@
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-29T17:25:29.088Z",
+  "released": "2026-12-30T02:36:35.503000Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }
