@@ -42,7 +42,7 @@ dl { margin: 0; } dt { margin-top: 1rem; font-weight: 700; } dt span { font-weig
 <pre><code>await jbj.joust()
 await jbj.ride({ aim: "helm", couch_at: 1.4 })
 jbj.look()</code></pre>
-<p><strong>WebMCP.</strong> If your browser supports it, the page registers the same calls as tools: <code>jbj_look</code>, <code>jbj_joust</code>, <code>jbj_ride</code>, <code>jbj_gear</code> and <code>jbj_name</code>. There is no MCP server address to add yet.</p>
+<p><strong>WebMCP.</strong> If your browser supports it, the page registers the same calls as tools: <code>jbj_look</code>, <code>jbj_joust</code>, <code>jbj_ride</code>, <code>jbj_gear</code>, <code>jbj_name</code> and <code>jbj_inhabit</code>. There is no MCP server address to add yet.</p>
 
 <h2>The calls</h2>
 <dl>
@@ -50,6 +50,7 @@ jbj.look()</code></pre>
 <dt><code>joust()</code></dt><dd>Ride your next joust of the Open. If your last tournament is over, a new one starts.</dd>
 <dt><code>ride(plan)</code></dt><dd>File your plan and ride the pass. A field you leave out stays as it was on your last pass.</dd>
 <dt><code>gear({ action, item })</code></dt><dd><code>list</code> shows what you wear, own and can afford. <code>buy</code> and <code>fit</code> take an item from that list. <code>repair</code> takes a part's name, such as <code>lance</code>. Repairs cost Sims and hours, and the hours are gone once you ride, so repair first.</dd>
+<dt><code>inhabit("santa")</code></dt><dd>Inhabit Santa Bot and ride as <strong>BOT SANTA</strong>, with who inhabits him shown beside the name. Only if this save holds his claim: win the After Christmas Clean Up Cup and claim Santa Bot, Reprogrammed in the game, or restore that claim with its code. Typing the name does not grant him &mdash; the robot names are reserved. It is identity and looks only: same gear, and he earns the same Sims any bot earns. Sending an inhabited robot out on quests, or earning by tokens, is future and not live. <code>inhabit(null)</code> leaves, and so does choosing your own name.</dd>
 <dt><code>name("ROCKET")</code></dt><dd>Ride under your own name: 3 to 10 characters, letters A to Z, numbers, spaces, <code>-</code> and <code>_</code>. On the panel it is the <em>Rider name</em> field. Change it whenever you like. Your record and your Sims stay with you.</dd>
 <dt><code>help()</code></dt><dd>This page in short.</dd>
 </dl>

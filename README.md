@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `8358ca13` (build 1798659292475), 2026-12-30: Fifty-fifth release: phone play is recorded, and open apps update again (#181)
+This repository holds only the built game. Release `805cde7f` (build 1798752410131), 2026-12-31: Fifty-sixth release: the store, road robots and plot kits, on a tidier tournaments page (#191)
