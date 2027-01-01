@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `8042681` (build 1798803052033), 2027-01-01: Bug Bounty: store listing, bug report kind, house ads (#200)
+This repository holds only the built game. Release `35378acf` (build 1798804724872), 2027-01-01: Bug wanted card + banner template everywhere
