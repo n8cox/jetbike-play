@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<title>Moon Studio greybox — scoreboards everywhere (JBJ)</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#04070d;font-family:system-ui}
+canvas{display:block;touch-action:none}
+#hud{position:fixed;left:10px;right:10px;bottom:10px;color:#eef2f5;pointer-events:none;z-index:10}
+#title{font-weight:900;font-size:17px;text-shadow:0 2px 6px #000}
+#sub,#keys{font-size:13px;opacity:.92;text-shadow:0 1px 4px #000}
+#score{font-weight:800;font-size:15px;color:#F0D070;text-shadow:0 1px 4px #000;margin:4px 0}
+#btns{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0;pointer-events:auto}
+#btns button{font:800 13px system-ui;padding:8px 11px;border-radius:10px;border:0;
+ background:#E1702B;color:#fff;cursor:pointer}
+#btns button:active{filter:brightness(1.25)}</style></head><body>
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { MoonStudio } from "./studio.js";
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.12;
+document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.05,500);
+const studio=new MoonStudio(scene,camera,renderer.domElement);
+addEventListener("resize",()=>{camera.aspect=innerWidth/innerHeight;
+ camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+let last=performance.now();
+renderer.setAnimationLoop(now=>{const dt=Math.min(.05,(now-last)/1000);last=now;
+ studio.update(dt);renderer.render(scene,camera);});
+</script></body></html>

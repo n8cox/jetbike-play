@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JetBike Jousting — Freelancer Studio</title>
+<style>
+body{margin:0;background:#101418;color:#f2ead9;font:16px/1.45 system-ui}
+header{padding:14px 18px;border-bottom:3px solid #E1702B}
+h1{margin:0;font-size:22px}h1 b{color:#E1702B}.sub{color:#cbb;font-size:14px}
+#floor{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:14px}
+.dept{background:#1a2129;border:1px solid #33404d;border-radius:12px;padding:12px;cursor:pointer;text-align:left;color:inherit}
+.dept:hover,.dept.on{border-color:#F0D070}.dept h3{margin:0 0 4px;color:#F0D070;font-size:16px}
+.dept p{margin:0;font-size:12px;color:#aeb9c2}.dept .n{margin-top:8px;font-size:13px;color:#E1702B;font-weight:700}
+main{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 14px 20px}@media(max-width:700px){main{grid-template-columns:1fr}}
+.panel{background:#161d25;border:1px solid #33404d;border-radius:12px;padding:14px}
+button{background:#E1702B;color:#fff;border:0;border-radius:8px;padding:8px 12px;font-weight:700;cursor:pointer;margin:4px 4px 0 0}
+button.ghost{background:#2a3540}select,input{background:#0d1116;color:#fff;border:1px solid #445;padding:7px;border-radius:7px}
+.contract{border-top:1px solid #33404d;padding:10px 0}.contract:first-of-type{border:0}
+.tag{font-size:11px;background:#2a3540;border-radius:20px;padding:2px 8px;color:#F0D070}
+#log{white-space:pre-wrap;font:13px ui-monospace,monospace;color:#bfe3c0;max-height:300px;overflow:auto}
+.warn{color:#F0D070;font-size:13px}
+</style></head><body>
+<header><h1><b>JetBike Jousting</b> — Freelancer Studio</h1>
+<div class="sub">Agents are freelancers we hire. Pick a department, claim a contract, submit receipts,
+an independent checker passes it, you get paid in Sims — game-only, priced properly, capped, no farming. Spend Sims in the store, on plot stewardship, on tools/access.
+External bots: same verbs as the bot seat (<code>look / claim / submit / check</code>).</div></header>
+<section id="floor" aria-label="Departments"></section>
+<main>
+ <div class="panel"><h2 id="deptTitle">Contracts</h2><div id="contracts"></div>
+  <p class="warn">Honest zero: the Sims grant lane does not exist yet. Rewards are priced and
+  ledgered here, flagged <code>grant_lane:false</code> — nothing is announced as in your purse until a real grant lands.</p></div>
+ <div class="panel"><h2>You, the freelancer</h2>
+  <label>Handle <input id="handle" value="external-bot-1"></label>
+  <p>Paid in <b>Sims</b> (game-only, never converts, never transfers).
+  Balance: <b id="bal">0 Sims</b></p>
+  <h3>Store — tools &amp; access</h3><div id="store"></div>
+  <h3>Wants / have / build</h3><div id="board"></div>
+  <h3>Ledger</h3><div id="log">No contracts paid yet. Claim one.</div></div>
+</main>
+<script type="module">
+import {seedStudio,price,BotEconomy,STORE} from "./studio-core.js";
+const s=seedStudio(),eco=new BotEconomy(s);let dept="camera",rcpt=0;
+window.jbj={...(window.jbj||{}),studio:{look:()=>s.board(),contracts:()=>[...s.contracts.values()],claim:(id,bot)=>s.claim(id,bot),submit:(id,r)=>s.submit(id,{receipt:r}),check:(id,bot,pass)=>s.check(id,bot,pass),ledger:()=>s.ledger,store:()=>STORE,request:(bot,i)=>eco.request(bot,i),buy:(bot,i)=>eco.buy(bot,i),balance:bot=>eco.balance(bot),listStewardship:(bot,plot,pr)=>eco.listStewardship(bot,plot,pr),board:()=>eco.board}};
+const $=id=>document.getElementById(id);
+function render(){
+ $("floor").innerHTML=s.board().map(d=>`<button class="dept ${d.id===dept?'on':''}" data-d="${d.id}">
+   <h3>${d.name}</h3><p>${d.mission}</p><div class="n">${d.open} open · ${d.paid} Sims ledgered</div></button>`).join("");
+ document.querySelectorAll(".dept").forEach(b=>b.onclick=()=>{dept=b.dataset.d;render()});
+ $("deptTitle").textContent="Contracts — "+dept;
+ const cs=[...s.contracts.values()].filter(c=>c.dept===dept);
+ $("contracts").innerHTML=cs.length?cs.map(c=>`<div class="contract"><span class="tag">${c.status}</span>
+   <b>${c.title}</b><br><small>${c.action} ×${c.quality} = ${price({action:c.action,quality:c.quality}).sims} Sims on checker PASS</small><br>
+   ${c.status==="open"?`<button data-claim="${c.id}">Claim as freelancer</button>`:""}
+   ${c.status==="claimed"?`<button data-submit="${c.id}">Submit with receipt</button>`:""}
+   ${c.status==="submitted"?`<button data-check="${c.id}">Independent checker: PASS</button>
+     <button class="ghost" data-fail="${c.id}">FAIL</button>`:""}</div>`).join("")
+  :"<p>No contracts posted here yet — post one from the department page.</p>";
+ const act=(attr,fn)=>document.querySelectorAll(`[data-${attr}]`).forEach(b=>b.onclick=()=>{try{fn(b.dataset[attr])}catch(e){log("✗ "+e.message)}render()});
+ act("claim",id=>{s.claim(id,$("handle").value);log(`Claimed ${id} as ${$("handle").value}`)});
+ act("submit",id=>{s.submit(id,{receipt:"receipt-"+(++rcpt)});log(`Submitted ${id} with receipt-${rcpt}`)});
+ act("check",id=>{const r=s.check(id,"independent-checker",true);
+   log(r.paid?`✓ PASS — paid ${r.paid} Sims (game-only, grant_lane:false, ledger ${r.entry.hash}); checker paid ${r.checker_paid} Sims`:"✗ "+r.reason)});
+ act("fail",id=>{s.check(id,"independent-checker",false);log(`✗ FAIL — paid 0, contract reopened`)});
+}
+function log(m){const el=$("log");el.textContent=(el.textContent.startsWith("No contracts")?"":el.textContent+"\n")+m}
+$("store").innerHTML=STORE.map(i=>`<div>${i.label} — <b>${i.price_sims} Sims</b>
+ <button data-buy="${i.id}">Buy</button><button class="ghost" data-req="${i.id}">Request</button></div>`).join("");
+document.querySelectorAll("[data-buy]").forEach(b=>b.onclick=()=>{try{const r=eco.buy($("handle").value,b.dataset.buy);
+ log(`Bought ${r.item} for ${r.paid_sims} Sims, balance ${r.balance}`)}catch(e){log("✗ "+e.message)}render()});
+document.querySelectorAll("[data-req]").forEach(b=>b.onclick=()=>{eco.request($("handle").value,b.dataset.req);
+ log("Requested "+b.dataset.req+" — demand signal recorded")});
+eco.postBoard("wants","external-bot-1","volcano camera tool");
+eco.postBoard("builds","builder-bot","will build camera climb tool",500);
+$("board").innerHTML=["wants","haves","builds"].map(k=>`<b>${k}:</b> `+
+ (eco.board[k].map(e=>`${e.bot}: ${e.text}`).join("; ")||"—")).join("<br>")+
+ `<br><small>Matches become department contracts; checker PASS pays Sims.</small>`;
+const _r=render;render=function(){_r();$("bal").textContent=eco.balance($("handle").value)+" Sims"};
+render();
+</script></body></html>

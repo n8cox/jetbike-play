@@ -1,0 +1,239 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>JBJ Terrain Engine — free ride prototype</title>
+<style>
+:root{--orange:#E1702B;--sun:#F0D070}
+*{box-sizing:border-box}html,body{margin:0;height:100dvh;overflow:hidden;background:#f0d9ae;font-family:system-ui,sans-serif}
+canvas{display:block}
+#hud{position:fixed;top:calc(10px + env(safe-area-inset-top));left:12px;color:#fff;text-shadow:0 1px 6px rgba(60,30,0,.55);pointer-events:none}
+#hud h1{margin:0;font-size:19px;letter-spacing:.05em}#hud h1 span{color:var(--orange)}
+#biome{font-size:13px;letter-spacing:.22em;color:var(--sun);font-weight:700;margin-top:2px}
+#stats{font-size:12px;opacity:.92;margin-top:3px;font-variant-numeric:tabular-nums}
+#help{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);color:#fff;background:rgba(20,12,6,.45);padding:7px 14px;border-radius:99px;font-size:13px;white-space:nowrap;pointer-events:none}
+#touch{position:fixed;inset:auto 0 0 0;display:none;justify-content:space-between;padding:0 18px calc(52px + env(safe-area-inset-bottom));pointer-events:none}
+#touch button{pointer-events:auto;width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:rgba(20,12,6,.35);color:#fff;font-size:24px}
+@media(pointer:coarse){#touch{display:flex}#help{display:none}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head><body>
+<div id="hud"><h1>JETBIKE <span>JOUSTING</span> · TERRAIN ENGINE</h1><div id="biome">—</div><div id="stats">loading…</div></div>
+<div id="help">W/S ride · A/D steer · Shift boost · Space hop · drag to look</div>
+<div id="touch"><div><button id="tl">◀</button> <button id="tr">▶</button></div><button id="tb">▲</button></div>
+<script type="module">
+import * as THREE from 'three';
+import { height, colorAt, biomeAt, hash2, featureAt, CELL } from './terrain-core.js';
+
+const q = new URLSearchParams(location.search);
+const AUTO = q.has('auto');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xf2d9ae);
+scene.fog = new THREE.Fog(0xf0d9ae, 380, 1500);
+const cam = new THREE.PerspectiveCamera(62, innerWidth / innerHeight, 0.3, 2600);
+const skyDome = new THREE.Mesh(new THREE.SphereGeometry(2200, 24, 12), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false,
+  vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+  fragmentShader: 'varying vec3 vP; void main(){ float t = clamp(normalize(vP).y * 1.6 + 0.25, 0.0, 1.0); vec3 c = mix(vec3(0.98,0.85,0.62), vec3(0.55,0.72,0.92), t); gl_FragColor = vec4(c,1.0); }' }));
+scene.add(skyDome);
+scene.add(new THREE.HemisphereLight(0xcfe4ff, 0x8a5a34, 0.95));
+const sun = new THREE.DirectionalLight(0xfff0d8, 2.5);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -90; sun.shadow.camera.right = 90; sun.shadow.camera.top = 90; sun.shadow.camera.bottom = -90;
+sun.shadow.camera.far = 700; scene.add(sun, sun.target);
+
+// ── CHUNK STREAMING (journey.ts stream()/chunkJob law, 2D) ──
+// 128 m chunks in a 9x9 ring. LOD by Chebyshev distance: 2 m grid near, 4 m mid, 8 m far,
+// skirt ring hides LOD seams (terrain.ts). Builds are sliced: <=5 ms of building per frame,
+// nearest chunk first; the ring under the bike is built whole if missing.
+const CH = 128, RING = 4;
+const chunks = new Map();       // "cx,cz" -> {mesh, lod, scatter}
+const buildQueue = [];
+const terrainMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.96, metalness: 0, flatShading: true });
+const rockGeo = new THREE.IcosahedronGeometry(1, 0);
+const rockMat = new THREE.MeshStandardMaterial({ color: 0x8a6a52, roughness: 1, flatShading: true });
+const treeGeo = new THREE.ConeGeometry(1.6, 5.2, 7);
+const treeMat = new THREE.MeshStandardMaterial({ color: 0x3d6b2a, roughness: 1, flatShading: true });
+const lodFor = d => d <= 1 ? 2 : d <= 2 ? 4 : 8;   // grid step in metres
+
+function buildChunk(cx, cz, step) {
+  const n = CH / step, N = n + 3;                  // +1 border each side for grid normals
+  const H = new Float32Array(N * N);
+  for (let j = 0; j < N; j++) for (let i = 0; i < N; i++)
+    H[j * N + i] = height(cx * CH + (i - 1) * step, cz * CH + (j - 1) * step);
+  const verts = (n + 1) * (n + 1), skirt = 4 * n;
+  const P = new Float32Array((verts + skirt) * 3), Nr = new Float32Array((verts + skirt) * 3), C = new Float32Array((verts + skirt) * 3);
+  let k = 0;
+  const put = (i, j, drop) => {
+    const x = cx * CH + i * step, z = cz * CH + j * step, h = H[(j + 1) * N + i + 1];
+    const gx = (H[(j + 1) * N + i + 2] - H[(j + 1) * N + i]) / (2 * step);
+    const gz = (H[(j + 2) * N + i + 1] - H[j * N + i + 1]) / (2 * step);
+    const inv = 1 / Math.hypot(gx, 1, gz);
+    P[k] = x; P[k + 1] = h - drop; P[k + 2] = z;
+    Nr[k] = -gx * inv; Nr[k + 1] = inv; Nr[k + 2] = -gz * inv;
+    const c = colorAt(x, z, h, inv); C[k] = c[0]; C[k + 1] = c[1]; C[k + 2] = c[2];
+    k += 3;
+  };
+  for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) put(i, j, 0);
+  for (let i = 0; i < n; i++) put(i, 0, 4); for (let j = 0; j < n; j++) put(n, j, 4);
+  for (let i = n; i > 0; i--) put(i, n, 4); for (let j = n; j > 0; j--) put(0, j, 4);
+  const I = [], v = (i, j) => j * (n + 1) + i, S = verts;
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const a = v(i, j), b = a + 1, c = a + n + 1, d = c + 1; I.push(a, c, b, b, c, d); }
+  const ring = []; for (let i = 0; i < n; i++) ring.push(v(i, 0)); for (let j = 0; j < n; j++) ring.push(v(n, j));
+  for (let i = n; i > 0; i--) ring.push(v(i, n)); for (let j = n; j > 0; j--) ring.push(v(0, j));
+  for (let s = 0; s < ring.length; s++) { const a = ring[s], b = ring[(s + 1) % ring.length], A = S + s, B = S + (s + 1) % ring.length; I.push(a, b, A, b, B, A); }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(P, 3));
+  g.setAttribute('normal', new THREE.BufferAttribute(Nr, 3));
+  g.setAttribute('color', new THREE.BufferAttribute(C, 3));
+  g.setIndex(I); g.computeBoundingSphere();
+  const mesh = new THREE.Mesh(g, terrainMat); mesh.receiveShadow = true; mesh.matrixAutoUpdate = false;
+  // scatter: deterministic per chunk, instanced, capped (phone budget law R6)
+  const group = new THREE.Group(); group.add(mesh);
+  if (step <= 4) {
+    const rocks = [], trees = [];
+    for (let i = 0; i < 46; i++) {
+      const x = cx * CH + hash2(cx * 91 + i, cz * 57, 501) * CH, z = cz * CH + hash2(cx * 33, cz * 71 + i, 502) * CH;
+      const h = height(x, z), b = biomeAt(x, z).kind, r = hash2(i, cx + cz, 503);
+      if (b === 'oasis' && r < 0.34) trees.push([x, h, z, 0.55 + r * 0.7]);
+      else if (r < 0.42) rocks.push([x, h, z, 0.35 + r * 1.5]);
+    }
+    const dummy = new THREE.Object3D();
+    if (rocks.length) { const im = new THREE.InstancedMesh(rockGeo, rockMat, rocks.length);
+      rocks.forEach(([x, h, z, s], i) => { dummy.position.set(x, h + s * 0.25, z); dummy.scale.set(s, s * 0.75, s); dummy.rotation.set(0, i * 2.4, 0); dummy.updateMatrix(); im.setMatrixAt(i, dummy.matrix); });
+      im.castShadow = true; group.add(im); }
+    if (trees.length) { const im = new THREE.InstancedMesh(treeGeo, treeMat, trees.length);
+      trees.forEach(([x, h, z, s], i) => { dummy.position.set(x, h + 2.4 * s, z); dummy.scale.setScalar(s); dummy.rotation.set(0, i * 1.7, 0); dummy.updateMatrix(); im.setMatrixAt(i, dummy.matrix); });
+      im.castShadow = true; group.add(im); }
+  }
+  return { group, tris: I.length / 3 };
+}
+function stream(px, pz, whole = false) {
+  const pcx = Math.floor(px / CH), pcz = Math.floor(pz / CH);
+  for (const [key, c] of chunks) {
+    const [cx, cz] = key.split(',').map(Number);
+    if (Math.abs(cx - pcx) > RING || Math.abs(cz - pcz) > RING) {
+      scene.remove(c.group); c.group.children.forEach(m => m.geometry?.dispose?.()); chunks.delete(key);
+    }
+  }
+  for (let j = pcz - RING; j <= pcz + RING; j++) for (let i = pcx - RING; i <= pcx + RING; i++) {
+    const d = Math.max(Math.abs(i - pcx), Math.abs(j - pcz)), step = lodFor(d), key = i + ',' + j;
+    const cur = chunks.get(key);
+    if (cur && cur.step === step) continue;
+    if (whole || d <= 1) {   // under/near bike: build now, never ride over a hole
+      if (cur) { scene.remove(cur.group); }
+      const built = buildChunk(i, j, step); scene.add(built.group);
+      chunks.set(key, { ...built, step });
+    } else if (!buildQueue.some(b => b.key === key && b.step === step)) buildQueue.push({ key, cx: i, cz: j, step, d });
+  }
+  buildQueue.sort((a, b) => a.d - b.d);
+}
+function pumpBuilds(budgetMs = 12) {
+  const t0 = performance.now();
+  while (buildQueue.length && performance.now() - t0 < budgetMs) {
+    const b = buildQueue.shift(), cur = chunks.get(b.key);
+    if (cur && cur.step === b.step) continue;
+    if (cur) scene.remove(cur.group);
+    const built = buildChunk(b.cx, b.cz, b.step); scene.add(built.group);
+    chunks.set(b.key, { ...built, step: b.step });
+  }
+}
+
+// ── BIKE: hover silhouette, ride.ts laws simplified — ground-follow, wall stop, air when crest falls away ──
+const bike = new THREE.Group();
+{
+  const hull = new THREE.Mesh(new THREE.CapsuleGeometry(0.34, 1.7, 4, 10), new THREE.MeshStandardMaterial({ color: 0xE1702B, roughness: 0.35, metalness: 0.25 }));
+  hull.rotation.x = Math.PI / 2; hull.position.y = 0.55; hull.castShadow = true; bike.add(hull);
+  const canopy = new THREE.Mesh(new THREE.SphereGeometry(0.42, 14, 10), new THREE.MeshStandardMaterial({ color: 0x18242e, roughness: 0.15, metalness: 0.6 }));
+  canopy.scale.set(0.85, 0.7, 1.5); canopy.position.set(0, 0.92, 0.15); canopy.castShadow = true; bike.add(canopy);
+  const fin = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.55, 0.7), hull.material);
+  fin.position.set(0, 0.85, -1.05); bike.add(fin);
+  const lance = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.012, 3.4, 8), new THREE.MeshStandardMaterial({ color: 0xf0d070, roughness: 0.3, metalness: 0.7 }));
+  lance.rotation.x = Math.PI / 2; lance.position.set(0.55, 0.95, 1.2); bike.add(lance);
+}
+bike.scale.setScalar(1.55); scene.add(bike);
+
+const startF = featureAt(0, -1);
+const P = { x: +(q.get('x') ?? 350), z: +(q.get('z') ?? -1580), y: 0, yaw: +(q.get('yaw') ?? 0), speed: 0, vy: 0, air: false };  // spawn looking at the crater
+P.y = height(P.x, P.z);
+const keys = {};
+addEventListener('keydown', e => keys[e.code] = true);
+addEventListener('keyup', e => keys[e.code] = false);
+let lookYaw = 0, lookPitch = 0, dragging = false, lx = 0, ly = 0;
+renderer.domElement.addEventListener('pointerdown', e => { dragging = true; lx = e.clientX; ly = e.clientY; });
+addEventListener('pointerup', () => dragging = false);
+addEventListener('pointermove', e => { if (!dragging) return; lookYaw -= (e.clientX - lx) * 0.005; lookPitch = Math.max(-0.5, Math.min(0.6, lookPitch + (e.clientY - ly) * 0.004)); lx = e.clientX; ly = e.clientY; });
+const touch = { l: false, r: false, b: false };
+for (const [id, k] of [['tl','l'],['tr','r'],['tb','b']]) {
+  const el = document.getElementById(id);
+  el.addEventListener('pointerdown', e => { e.preventDefault(); touch[k] = true; });
+  el.addEventListener('pointerup', () => touch[k] = false); el.addEventListener('pointerleave', () => touch[k] = false);
+}
+stream(P.x, P.z);  // near chunks whole, far ring queued in slices (boot law)
+
+const biomeEl = document.getElementById('biome'), statsEl = document.getElementById('stats');
+let last = 0, fpsEMA = 60, simT = 0, frames = 0;
+function frame(now) {
+  requestAnimationFrame(frame);
+  const rawDt = (now - last) / 1000; last = now; const dt = Math.max(0, Math.min(0.05, rawDt)); simT += dt; frames++;
+  if (rawDt > 0) fpsEMA = fpsEMA * 0.95 + (1 / rawDt) * 0.05;
+  // input / autopilot (capture lane: ride toward nearest feature, gentle weave)
+  let throttle = (keys.KeyW || keys.ArrowUp || touch.b) ? 1 : (keys.KeyS || keys.ArrowDown) ? -0.5 : 0;
+  let steer = ((keys.KeyA || keys.ArrowLeft || touch.l) ? 1 : 0) - ((keys.KeyD || keys.ArrowRight || touch.r) ? 1 : 0);
+  let boost = keys.ShiftLeft || keys.ShiftRight;
+  if (AUTO) {
+    throttle = 1; boost = simT % 9 > 6;
+    const cx = Math.floor(P.x / CELL), cz = Math.floor(P.z / CELL);
+    let best = null, bd = 1e18;
+    for (let j = cz - 1; j <= cz + 1; j++) for (let i = cx - 1; i <= cx + 1; i++) {
+      const f = featureAt(i, j); if (f.kind === 'none') continue;
+      const d = (f.fx - P.x) ** 2 + (f.fz - P.z) ** 2; if (d < bd) { bd = d; best = f; }
+    }
+    const want = Math.atan2(-(best.fx - P.x), -(best.fz - P.z));
+    let diff = want - P.yaw; while (diff > Math.PI) diff -= 2 * Math.PI; while (diff < -Math.PI) diff += 2 * Math.PI;
+    steer = Math.max(-1, Math.min(1, diff * 1.4)) + Math.sin(simT * 0.35) * 0.18;
+  }
+  const top = boost ? 58 : 34;
+  P.speed += (throttle * (boost ? 26 : 17) - P.speed * (throttle ? 0.28 : 0.55)) * dt;
+  P.speed = Math.max(-8, Math.min(top, P.speed));
+  P.yaw += steer * dt * (0.85 + Math.min(1, Math.abs(P.speed) / 30) * 0.5) * Math.sign(P.speed || 1);
+  const fx = -Math.sin(P.yaw), fz = -Math.cos(P.yaw);
+  const nx = P.x + fx * P.speed * dt, nz = P.z + fz * P.speed * dt;
+  const gy = height(nx, nz);
+  if (!P.air && gy - P.y > 2.2 && P.speed > 4) { P.speed *= 0.35; }   // ride.ts wall law: no cliff climbing
+  else { P.x = nx; P.z = nz; }
+  if (keys.Space && !P.air) { P.vy = 7.5; P.air = true; }
+  if (P.air) {
+    P.vy -= 22 * dt; P.y += P.vy * dt;
+    if (P.y <= gy) { P.y = gy; P.air = false; P.vy = 0; }
+  } else {
+    const follow = gy - P.y;
+    if (follow < -Math.max(2.5, Math.abs(P.speed) * dt * 1.6) && P.speed > 16) { P.air = true; P.vy = 0; }  // crest launch
+    else P.y += follow * Math.min(1, dt * 14);
+  }
+  bike.position.set(P.x, P.y + 0.15, P.z);
+  const ahead = height(P.x + fx * 3, P.z + fz * 3), behind = height(P.x - fx * 3, P.z - fz * 3);
+  const pitch = P.air ? Math.atan2(P.vy, Math.max(10, Math.abs(P.speed))) * 0.7 : Math.atan2(ahead - behind, 6);
+  bike.rotation.set(-pitch * 0.8, P.yaw + Math.PI, -steer * 0.38, 'YXZ');
+  stream(P.x, P.z); pumpBuilds(12);
+  // chase camera, ground-clamped (ride.ts ModeCam floor law)
+  const cy = P.yaw + lookYaw, back = 8.6;
+  const camX = P.x + Math.sin(cy) * back, camZ = P.z + Math.cos(cy) * back;
+  const camY = Math.max(P.y + 3.3 + lookPitch * 8, height(camX, camZ) + 1.6);
+  cam.position.lerp(new THREE.Vector3(camX, camY, camZ), Math.min(1, dt * 5));
+  cam.lookAt(P.x - Math.sin(cy) * 20, P.y + 1.9 - lookPitch * 6, P.z - Math.cos(cy) * 20);
+  skyDome.position.set(P.x, P.y, P.z);
+  sun.position.set(P.x - 260, P.y + 340, P.z - 180); sun.target.position.set(P.x, P.y, P.z);
+  const b = biomeAt(P.x, P.z);
+  scene.fog.color.set(b.fog).lerp(new THREE.Color(0xf2d9ae), 0.55);  // haze tints, never washes the sky out
+  biomeEl.textContent = b.name;
+  let tris = 0; for (const c of chunks.values()) tris += c.tris;
+  statsEl.textContent = `${Math.abs(P.speed * 3.6).toFixed(0)} km/h · ${chunks.size} chunks · ${(tris / 1000).toFixed(0)}k tris · ${fpsEMA.toFixed(0)} fps · queue ${buildQueue.length}`;
+  renderer.render(scene, cam);
+}
+requestAnimationFrame(frame);
+addEventListener('resize', () => { cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+window.__terrain = { P, chunks, height, get simT(){return simT}, get frames(){return frames}, get queue(){return buildQueue.length} };
+</script></body></html>

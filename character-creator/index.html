@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JBJ Character Creator — prototype</title>
+<style>
+:root{--orange:#E1702B;--sun:#F0D070;--bg:#0c1822;--panel:#122635;--ink:#eef4f7}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+#app{display:grid;grid-template-columns:1fr 340px;height:100dvh}
+#stage{position:relative;min-height:52dvh}canvas{display:block}
+#title{position:absolute;top:14px;left:16px;pointer-events:none}
+#title h1{margin:0;font-size:26px;letter-spacing:.04em}#title span{color:var(--orange)}
+#title p{margin:4px 0 0;opacity:.8;font-size:13px}
+#panel{background:var(--panel);padding:16px;overflow-y:auto}
+#panel h2{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--sun);margin:18px 0 8px}
+#panel h2:first-child{margin-top:0}
+.row{display:grid;grid-template-columns:92px 1fr 34px;align-items:center;gap:8px;margin:7px 0;font-size:14px}
+input[type=range]{accent-color:var(--orange);width:100%}
+.swatches{display:flex;gap:8px;flex-wrap:wrap}
+.sw{width:34px;height:34px;border-radius:50%;border:2px solid transparent;cursor:pointer}
+.sw.on{border-color:#fff}
+button{background:var(--orange);color:#fff;border:0;border-radius:10px;padding:11px 14px;font-size:15px;font-weight:650;cursor:pointer;margin:6px 6px 0 0}
+button.ghost{background:transparent;border:1px solid #3d5a6d;color:var(--ink)}
+#recipe{font-size:12px;opacity:.75;word-break:break-all;margin-top:10px}
+@media(max-width:760px){#app{grid-template-columns:1fr;grid-template-rows:52dvh 1fr}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
+</head><body><div id="app">
+<div id="stage"><div id="title"><h1>JETBIKE <span>JOUSTING</span></h1><p>Character creator prototype · drag to spin · pinch/scroll to zoom</p></div></div>
+<aside id="panel">
+<h2>Body</h2><div id="body"></div>
+<h2>Head</h2><div id="head"></div>
+<h2>Skin</h2><div class="swatches" id="skin"></div>
+<h2>Helmet slot</h2><div class="swatches" id="helmet"></div>
+<div><button id="random">🎲 Random rider</button><button class="ghost" id="reset">Reset</button></div>
+<div><button id="save">Save recipe</button></div>
+<div id="recipe"></div>
+<p style="font-size:12px;opacity:.65">Base mesh + morphs: MakeHuman/MPFB, CC0. Helmet is a slot placeholder for marketplace helmets. Recipe = tiny JSON (the “DNA”), no mesh upload.</p>
+</aside></div>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const stage=document.getElementById('stage');
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2)); stage.appendChild(renderer.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x0c1822);
+scene.fog=new THREE.Fog(0x0c1822,6,14);
+const cam=new THREE.PerspectiveCamera(38,1,.1,50); cam.position.set(1.6,1.45,3.4);
+const controls=new OrbitControls(cam,renderer.domElement);
+controls.target.set(0,.88,0); controls.enableDamping=true; controls.minDistance=1.2; controls.maxDistance=6;
+scene.add(new THREE.HemisphereLight(0xcfe8ff,0x33241a,1.15));
+const key=new THREE.DirectionalLight(0xfff2dd,2.4); key.position.set(2.5,4,3); scene.add(key);
+const rim=new THREE.DirectionalLight(0x5fd4e8,1.1); rim.position.set(-3,2,-3); scene.add(rim);
+const ground=new THREE.Mesh(new THREE.CircleGeometry(2.6,48),
+  new THREE.MeshStandardMaterial({color:0x16303f,roughness:.9}));
+ground.rotation.x=-Math.PI/2; scene.add(ground);
+const ring=new THREE.Mesh(new THREE.RingGeometry(1.02,1.09,64),
+  new THREE.MeshBasicMaterial({color:0xE1702B,side:THREE.DoubleSide}));
+ring.rotation.x=-Math.PI/2; ring.position.y=.002; scene.add(ring);
+
+const skinUniform={value:new THREE.Color(0xc68863)};
+let mesh=null, dict={};
+const recipe={morphs:{},skin:'#c68863',helmet:'#E1702B'};
+new GLTFLoader().load('./rider-base.glb',g=>{
+  mesh=g.scene.children[0]; scene.add(g.scene);
+  dict=mesh.morphTargetDictionary;
+  mesh.material.onBeforeCompile=s=>{
+    s.uniforms.uSkin=skinUniform;
+    s.fragmentShader=s.fragmentShader
+      .replace('#include <color_fragment>',
+       `#include <color_fragment>
+        if(vColor.r>0.92&&vColor.g>0.92&&vColor.b>0.92) diffuseColor.rgb*=uSkin;`)
+      .replace('void main() {','uniform vec3 uSkin;\nvoid main() {');
+  };
+  mesh.material.needsUpdate=true;
+  buildSliders(); apply();
+});
+const SLIDERS={body:[['female','Female'],['muscle','Muscle'],['weight','Weight'],['slim','Slim'],['age','Age'],['tall','Tall'],['short','Short']],
+               head:[['headRound','Round head'],['jaw','Jaw']]};
+function buildSliders(){
+  for(const [sec,list] of Object.entries(SLIDERS)){
+    const el=document.getElementById(sec); el.innerHTML='';
+    for(const [name,label] of list){
+      const row=document.createElement('div'); row.className='row';
+      row.innerHTML=`<label>${label}</label><input type="range" min="0" max="1" step="0.01" value="0" data-m="${name}"><output>0</output>`;
+      const input=row.querySelector('input'), out=row.querySelector('output');
+      input.oninput=()=>{recipe.morphs[name]=+input.value; out.textContent=Math.round(input.value*100); apply();};
+      el.appendChild(row);
+    }
+  }
+}
+// helmet slot placeholder (smooth shell + visor), sized to head, follows tall/short approx
+const helmet=new THREE.Group();
+const shell=new THREE.Mesh(new THREE.SphereGeometry(.122,40,28,0,Math.PI*2,0,Math.PI*.58),
+  new THREE.MeshStandardMaterial({color:0xE1702B,roughness:.32,metalness:.15}));
+shell.scale.set(.92,1.08,1.05);
+const visor=new THREE.Mesh(new THREE.SphereGeometry(.124,40,20,Math.PI/2-.8,1.6,Math.PI*.30,Math.PI*.20),
+  new THREE.MeshStandardMaterial({color:0x10151c,roughness:.12,metalness:.4}));
+visor.scale.copy(shell.scale); 
+helmet.add(shell,visor); helmet.position.set(0,1.575,.01); scene.add(helmet);
+function swatches(id,colors,fn){
+  const el=document.getElementById(id);
+  colors.forEach((c,i)=>{const b=document.createElement('button');b.className='sw'+(i===2?' on':'');
+    b.style.background=c;b.title=c;b.onclick=()=>{el.querySelectorAll('.sw').forEach(x=>x.classList.remove('on'));b.classList.add('on');fn(c);};
+    el.appendChild(b);});
+}
+swatches('skin',['#f1c6a5','#e0ac82','#c68863','#9c6644','#6f4428','#4a2c1a'],c=>{recipe.skin=c;apply();});
+swatches('helmet',['none','#E1702B','#F0D070','#3EC3CD','#e8e8e8','#22262e'],c=>{recipe.helmet=c;apply();});
+function apply(){
+  if(mesh) for(const [name,i] of Object.entries(dict))
+    mesh.morphTargetInfluences[i]=recipe.morphs[name]||0;
+  skinUniform.value.set(recipe.skin);
+  helmet.visible=recipe.helmet!=='none';
+  if(helmet.visible) shell.material.color.set(recipe.helmet);
+  const lift=(recipe.morphs.tall||0)*.10-(recipe.morphs.short||0)*.10;
+  helmet.position.y=1.575+lift;
+  document.getElementById('recipe').textContent=JSON.stringify(recipe);
+}
+document.getElementById('random').onclick=()=>{
+  for(const list of Object.values(SLIDERS)) for(const [name] of list)
+    recipe.morphs[name]=Math.round(Math.random()*80)/100;
+  document.querySelectorAll('input[data-m]').forEach(i=>{i.value=recipe.morphs[i.dataset.m]||0;
+    i.nextElementSibling.textContent=Math.round(i.value*100);});
+  apply();
+};
+document.getElementById('reset').onclick=()=>{recipe.morphs={};
+  document.querySelectorAll('input[data-m]').forEach(i=>{i.value=0;i.nextElementSibling.textContent=0;});apply();};
+document.getElementById('save').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(recipe,null,1)],{type:'application/json'}));
+  a.download='jbj-rider-recipe.json'; a.click();
+};
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;
+  renderer.setSize(w,h); cam.aspect=w/h; cam.updateProjectionMatrix();}
+addEventListener('resize',resize); resize();
+renderer.setAnimationLoop(()=>{controls.update(); renderer.render(scene,cam);});
+window.__ready=()=>!!mesh;
+</script></body></html>
