@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.184.976",
-  "commit": "805cde7f",
-  "subject": "Fifty-sixth release: the store, road robots and plot kits, on a tidier tournaments page (#191)",
-  "build": 1798752410131,
-  "releases": 184,
-  "builds": 976,
-  "iterations": 1802,
-  "manHours": 464,
-  "sittings": 157,
+  "version": "v0.185.979",
+  "commit": "2df74bcc",
+  "subject": "Merge pull request #195 from n8cox/claude/project-thread-cxtcl6",
+  "build": 1798784258530,
+  "releases": 185,
+  "builds": 979,
+  "iterations": 1807,
+  "manHours": 466,
+  "sittings": 159,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2026-12-31T21:26:57.609Z",
+  "released": "2027-01-01T06:17:44.566Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

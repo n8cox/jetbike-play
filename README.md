@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `805cde7f` (build 1798752410131), 2026-12-31: Fifty-sixth release: the store, road robots and plot kits, on a tidier tournaments page (#191)
+This repository holds only the built game. Release `2df74bcc` (build 1798784258530), 2027-01-01: Merge pull request #195 from n8cox/claude/project-thread-cxtcl6
