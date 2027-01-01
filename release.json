@@ -1,20 +1,20 @@
 {
   "game": "JetBike Jousting",
-  "version": "v0.185.979",
-  "commit": "2df74bcc",
-  "subject": "Merge pull request #195 from n8cox/claude/project-thread-cxtcl6",
-  "build": 1798784258530,
-  "releases": 185,
-  "builds": 979,
-  "iterations": 1807,
-  "manHours": 466,
-  "sittings": 159,
+  "version": "v0.186.113",
+  "commit": "8042681",
+  "subject": "Bug Bounty: store listing, bug report kind, house ads (#200)",
+  "build": 1798803052033,
+  "releases": 186,
+  "builds": 113,
+  "iterations": 202,
+  "manHours": 39,
+  "sittings": 17,
   "tokens": {
     "total": 6225315868,
     "output": 17771917,
     "since": "2026-11-14"
   },
   "gate": "skipped (--skip-gate)",
-  "released": "2027-01-01T06:17:44.566Z",
+  "released": "2027-01-01T11:32:18.969Z",
   "url": "https://n8cox.github.io/jetbike-play/"
 }

@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `2df74bcc` (build 1798784258530), 2027-01-01: Merge pull request #195 from n8cox/claude/project-thread-cxtcl6
+This repository holds only the built game. Release `8042681` (build 1798803052033), 2027-01-01: Bug Bounty: store listing, bug report kind, house ads (#200)
