@@ -62,4 +62,4 @@ your controller's own button names on screen.
   that same window.
 
 ---
-This repository holds only the built game. Release `35378acf` (build 1798804724872), 2027-01-01: Bug wanted card + banner template everywhere
+This repository holds only the built game. Release `23a75b7d` (build 1798810440266), 2027-01-01: Gear lockout fix + hunter/hauler portraits
