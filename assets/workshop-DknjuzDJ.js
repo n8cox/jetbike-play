@@ -1,4 +1,4 @@
-import"./modulepreload-polyfill-B5Qt9EMX.js";import{G as O,D as z,R as I,N as L,M as g,T as j,K as R,d as U,W as B,S as H,a as D,C as $,H as F,b as q,c as P,P as J,O as N,e as k,B as v,V as w,f as G,g as W}from"./market-DEsLQX4z.js";import{O as Y}from"./OutlineEffect-BxoAI3Eu.js";const K=`
+import"./modulepreload-polyfill-B5Qt9EMX.js";import{G as O,D as z,R as I,N as L,M as g,T as j,K as R,d as U,W as B,S as H,a as D,C as $,H as F,b as q,c as P,P as J,O as N,e as k,B as v,V as w,f as G,g as W}from"./market-BjWSYPmB.js";import{O as Y}from"./OutlineEffect-De0vwsYM.js";const K=`
 *{box-sizing:border-box}body{margin:0;background:#120d0a;color:#f4ece0;font:500 16px/1.45 system-ui,-apple-system,sans-serif}
 a{color:#ffc94d}button,.btn{font:700 15px system-ui;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;background:#ffc94d;color:#1a120c;text-decoration:none;display:inline-block}
 .btn.ghost,button.ghost{background:#ffffff14;color:#f4ece0}
