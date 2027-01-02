@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#120d0a" />
+  <title>JetBike Jousting: Physics Motorcycle Browser Game</title>
+  <!-- the link preview: the key art (12-10, Nathan: "the new hero image for the game ... everywhere we need it"); og.jpg is cut from art/keyart/jbj-keyart.png -->
+  <meta name="description" content="JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and dismount your rival on jet-powered bikes. Play on phone, tablet or desktop." />
+  <meta name="author" content="Nathan Cox" />
+  <link rel="help" href="bots.html" title="For AI agents: how to ride" />
+  <link rel="canonical" href="https://n8cox.github.io/jetbike-play/" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"VideoGame","name":"JetBike Jousting","url":"https://n8cox.github.io/jetbike-play/","image":"https://n8cox.github.io/jetbike-play/og.jpg","genre":["Physics game","Motorcycle game","Jousting"],"gamePlatform":["Web browser","iPad","Steam Deck"],"applicationCategory":"Game","operatingSystem":"Any (web browser)","creator":{"@type":"Person","@id":"https://n8cox.github.io/#nathan","name":"Nathan Cox","url":"https://n8cox.github.io/"},"description":"JetBike Jousting is a physics-based browser game: couch your lance, hit the boost and dismount your rival on jet-powered bikes. Play on phone, tablet or desktop."}
+  </script>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="JetBike Jousting" />
+  <meta property="og:description" content="Jousting on jet bikes — lance, launch, dismount." />
+  <meta property="og:url" content="https://n8cox.github.io/jetbike-play/" />
+  <meta property="og:image" content="https://n8cox.github.io/jetbike-play/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="JetBike Jousting key art: the title over a banded orange sunset, a rider on a jet-engine bike racing toward the sun" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="icons/icon-64.png" type="image/png" />
+  <!-- INSTALL (12-03, the iPad / Deck QA build): Add to Home Screen runs it full screen, no browser chrome -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="JetBike Jousting" />
+  <!-- THE FONT (12-13, Nathan: "placeholder font shown while game loads, then font switches"): Bangers ships in the page itself,
+       preloaded and declared here — not in the JS bundle, which arrived after the loading screen had painted in the fallback.
+       Bangers text stays hidden (never the fallback) until the face is in; html.fl lifts it (script below, 4 s safety). -->
+  <link rel="preload" href="fonts/bangers-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face { font-family: "Bangers"; font-style: normal; font-weight: 400; font-display: block;
+      src: url(fonts/bangers-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Bangers"; font-style: normal; font-weight: 400; font-display: block;
+      src: url(fonts/bangers-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+    html:not(.fl) #boot .bt { visibility: hidden; }
+  </style>
+  <script>
+    // OPENED INSIDE ANOTHER APP (12-27, Nathan: nobody plays in an app's own browser; show the trailer and a button that opens a real one). openin.js draws that page.
+    // Here only: which app is it, and if it is one, the rest of this page is turned to plain hidden text before any of it runs, so the game never starts and nothing is saved.
+    // Bots keep their seat (?bot). A guess (no app named, only the marks of a built-in browser) can be waved off by the player: ?stay. The game on a home screen has those marks too: never stopped.
+    (function () {
+      var u = navigator.userAgent, q = new URLSearchParams(location.search), app = "", ios = /iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1);
+      [["messenger", /MessengerForiOS|Orca-Android|FB\w*\/Messenger|MessengerLite/i], ["instagram", /\bInstagram\b/], ["threads", /\bBarcelona\b/], ["facebook", /\bFBA[NV]\/|\bFB_IAB\/|\bFBIOS\b|\bFB4A\b/], ["tiktok", /musical_ly|\btrill_|BytedanceWebview|\bTikTok\b/i],
+        ["x", /Twitter for i|TwitterAndroid/], ["linkedin", /LinkedInApp/], ["snapchat", /\bSnapchat\b/], ["pinterest", /\[?Pinterest\//]].some(function (a) { if (a[1].test(u)) app = a[0]; return app; });
+      var sure = !!app, home = navigator.standalone === true || matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches, stay = q.has("stay"); try { stay = stay || sessionStorage.getItem("jbj.openin.stay") === "1"; } catch (e) { /* storage blocked */ }
+      if (!sure && !stay && (/;\s*wv\)/.test(u) || (ios && /AppleWebKit/.test(u) && !/Safari\//.test(u)))) app = "other";
+      if (!app || home || q.has("bot")) return;
+      window.__openin = { app: app, ios: ios, sure: sure };
+      var s = document.createElement("script"); s.src = "openin.js"; s.onerror = function () { document.body.insertAdjacentHTML("beforeend", "<p style='color:#f4ead8;font:20px/1.5 sans-serif;padding:24px'>JetBike Jousting plays in your own browser. Open this app's menu and tap Open in browser.</p>"); };
+      document.addEventListener("DOMContentLoaded", function () { document.head.appendChild(s); });
+      document.write('<plaintext style="display:none">');
+    })();
+  </script>
+  <script>
+    // THE QA RUN'S OWN SAVE (qarun.ts, 12-17): while a QA run is on (SETTINGS → QA AUTOPLAY, or ?qaplay=skilled|clumsy|idle
+    // &path=led|joust&bouts=5), every localStorage key the game touches is read and written under "jbjqa:", so the run starts
+    // as a true new game and the player's own save is never read, written or reset. It runs before any game code.
+    (function () { try {
+      var q = new URLSearchParams(location.search), ss = sessionStorage, K = "jbj.qaplay";
+      if (q.has("qaplay")) { var pr = q.get("qaplay"); ss.setItem(K, JSON.stringify({ profile: /^(skilled|clumsy|idle)$/.test(pr) ? pr : "skilled", path: q.get("path") === "joust" ? "joust" : "led", bouts: Math.max(1, Math.min(12, +(q.get("bouts") || 5) || 5)), fresh: 1, t0: Date.now() }));
+        ss.removeItem(K + ".rep"); ["qaplay", "path", "bouts"].forEach(function (k) { q.delete(k); }); var qs = q.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); }
+      // A BOT'S OWN SAVE (bot.ts, 12-25): ?bot seats an AI agent. Its career is kept the same way, under "jbjbot:", and never emptied.
+      // ARENA PAL'S DESK (paldesk.ts, 12-29): ?pal, the same again under "jbjpal:"
+      var raw = ss.getItem(K), pal = !raw && !q.has("bot") && q.has("pal"), bot = pal || (!raw && q.has("bot")); if (!raw && !bot) return;
+      var cfg = bot ? {} : JSON.parse(raw), real = window.localStorage, P = pal ? "jbjpal:" : bot ? "jbjbot:" : "jbjqa:";
+      var mine = function () { var a = []; for (var i = 0; i < real.length; i++) { var k = real.key(i); if (k && k.indexOf(P) === 0) a.push(k); } return a; };
+      if (cfg.fresh) { mine().forEach(function (k) { real.removeItem(k); }); cfg.fresh = 0; ss.setItem(K, JSON.stringify(cfg)); }
+      var st = { getItem: function (k) { return real.getItem(P + k); }, setItem: function (k, v) { real.setItem(P + k, String(v)); }, removeItem: function (k) { real.removeItem(P + k); },
+        clear: function () { mine().forEach(function (k) { real.removeItem(k); }); }, key: function (n) { var k = mine()[n]; return k ? k.slice(P.length) : null; } };
+      Object.defineProperty(st, "length", { get: function () { return mine().length; } });
+      Object.defineProperty(window, "localStorage", { configurable: true, get: function () { return st; } });
+      if (window.localStorage !== st || localStorage !== st) { if (bot) return; ss.removeItem(K); location.reload(); return; }   // never a run, or a bot, on the player's own save
+      if (pal) window.__paldesk = 1; else if (bot) window.__bot = 1; else window.__qaplay = cfg;
+    } catch (e) { /* storage blocked: no QA run. A bot may still ride, and nothing is kept */ if (/[?&]bot\b/.test(location.search)) try { window.localStorage.length; } catch (x) { window.__bot = 1; } } })();
+  </script>
+  <script>
+    (function () { var d = document.documentElement, on = function () { d.classList.add("fl"); };
+      setTimeout(on, 4000);
+      if (document.fonts && document.fonts.load) document.fonts.load('400 40px "Bangers"', "JETBIKE").then(on, on); else on(); })();
+  </script>
+  <style>
+    :root { --ink: #0b0806; --orange: #ff7a1a; --teal: #19b3b3; --bad: #ff4d3a; --good: #6cff7a; --paper: #f4ead8; --gold: #ffd34d; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    input, textarea, [contenteditable] { -webkit-user-select: text; user-select: text; }
+    html, body { margin: 0; height: 100%; background: #120d0a; overflow: hidden; touch-action: none;
+      font-family: "Trebuchet MS", "Avenir Next Condensed", system-ui, sans-serif; color: var(--paper); }
+    #game { position: fixed; inset: 0; }
+    #ui { position: fixed; inset: 0; pointer-events: none; }
+    #ui > * { pointer-events: auto; }
+    .title, #verdict b, #verdict span, .heading, .btn, #score, #boost, .barlabel { font-family: "Bangers", "Trebuchet MS", system-ui, sans-serif; letter-spacing: .04em; font-weight: 400; }
+    .ink { -webkit-text-stroke: 1.6px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); }
+    /* HUD */
+    .bar { position: absolute; left: 14px; right: 14px; height: 18px; display: flex; gap: 4px; }
+    .bar i { flex: 1; background: #2a2622; border: 2px solid var(--ink); transform: skewX(-12deg); }
+    .bar i.on { background: var(--c); }
+    .bar i.lost { animation: lost .6s ease-out forwards; }
+    @keyframes lost { 0% { background: #fff; } 30% { background: var(--bad); } 100% { background: #2a2622; } }
+    .barlabel { position: absolute; left: 16px; font-size: 16px; letter-spacing: .1em; transform: translateY(-3px); }
+    /* GRIP (grip.ts, griphud.ts): his a bar under his armour, yours the gauge round the BOOST button */
+    .grip { position: absolute; left: 14px; height: 15px; background: #2a2622; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; pointer-events: none; }
+    .grip i { position: absolute; inset: 0; transform-origin: 0 50%; background: linear-gradient(#ffe48a, #ffc21f); } .grip.mid i { background: linear-gradient(#ffb36b, #ff7a1a); } .grip.low i { background: linear-gradient(#ff8a7a, #ff3b2a); }
+    .grip b { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; color: #fff; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; }
+    .grip.low { animation: griplow .35s steps(2) infinite; } @keyframes griplow { 50% { border-color: #fff; } }
+    #gripR { top: calc(52px + var(--sa-top, env(safe-area-inset-top))); right: calc(84px + var(--sa-right, env(safe-area-inset-right))); height: 13px; }
+    /* THE COUCH GRIP (couchgrip.ts): the lance arm's own gauge, pink as the couch cue */
+    .couch { position: absolute; height: 13px; background: #2a2622; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; pointer-events: none; box-sizing: border-box; }
+    .couch i { position: absolute; inset: 0; transform-origin: 0 50%; background: linear-gradient(#ffb8da, #ff5fa8); } .couch.low i { background: linear-gradient(#ff8a7a, #ff3b2a); } .couch.low { animation: griplow .35s steps(2) infinite; } .couch.firm { animation: couchfirm .5s; } @keyframes couchfirm { 30% { scale: 1.12 1.5; border-color: #fff; filter: brightness(1.7); } }
+    .couch b, .gring .couch b { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 400 13px/1 Bangers, sans-serif; letter-spacing: .1em; color: #fff; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; animation: none; white-space: nowrap; }
+    #couchP { left: 0; right: 0; bottom: -10px; height: 18px; } .gring .couch b { font-size: 15px; } #couchR { left: 14px; top: calc(67px + var(--sa-top, env(safe-area-inset-top))); right: calc(84px + var(--sa-right, env(safe-area-inset-right))); }
+    .grip.slip { animation: griplow .16s steps(2) infinite; background: #ff3b2a; } .grip.slip b { font-size: 15px; }
+    .prize { flex: none; align-self: center; width: min(300px, 78%); height: 92px; margin: 4px auto 6px; border: 3px solid #0b0806; border-radius: 8px; background: #120d0a center / cover url(assets/ui/prize_garage.jpg); }
+    .btn.b-squire { background-color: #0a6bff; }   /* the Squire's blue */
+    #ui #b-warm { background-color: #f06a12; }   /* the warm-up is orange (squire.ts) */
+    .nextsay { font: 400 19px/1.15 Bangers, sans-serif; letter-spacing: .05em; text-align: center; color: #fff3d6; margin: 2px 0 4px; }
+    #score { position: absolute; top: calc(70px + var(--sa-top, env(safe-area-inset-top))); left: 50%; transform: translateX(-50%); width: max-content; max-width: 94%; text-align: center; font-size: 20px; font-weight: 400; padding: 5px 16px; border-radius: 10px; background: rgba(11,8,6,.92); }
+    html[data-low][data-dummies] #score { top: calc(12px + var(--sa-top, env(safe-area-inset-top))) !important; }   /* the dummies' run has no armour bars up there, and its longer counter met the verdict (12-14) */
+    #score:empty { display: none; }
+    #barR { right: calc(84px + var(--sa-right, env(safe-area-inset-right))) !important; }
+    /* VERDICT (critic: huge lines overlapping the horizon, the second crowding the first): placed high in the sky,
+       a smaller hit callout, and the rival's line as an inked caption box with clear space beneath it */
+    #verdict { position: absolute; top: calc(19% + var(--sa-top, env(safe-area-inset-top))); left: 12px; right: 12px; text-align: center; pointer-events: none; }
+    #verdict b { display: block; font-size: min(56px, calc(8.6 * var(--vw, 1vw))); white-space: nowrap; line-height: 1; }
+    #verdict span { display: inline-block; margin-top: 12px; max-width: calc(88 * var(--vw, 1vw)); white-space: normal; line-height: 1.15; font-size: min(20px, calc(4.6 * var(--vw, 1vw))); color: var(--paper); background: var(--bad);
+      padding: 4px 12px; border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); transform: skewX(-8deg); }
+    #verdict.jest span { background: rgba(11,8,6,.82) !important; }   /* red is for what went wrong */
+    html:has(#tut-say.now:not(:empty)) #grade, html:has(#tut-held) #grade { visibility: hidden; }   /* one thing said at a time */
+    #verdict span:empty { display: none; }
+    #verdict.pop b, #verdict.pop span { animation: pop 1.5s ease-out forwards; }   /* the verdict stays up through the slowed blow (about 1.1 s), then goes */
+    @keyframes pop { 0% { transform: scale(1.18); opacity: 1; } 15% { transform: scale(1); } 75% { opacity: 1; } 100% { opacity: 0; } }
+    /* the BOOST button's own look is actbtn.ts; where it stands is here and hands.ts */
+    #boost { right: calc(32px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(44px + var(--sa-bottom, env(safe-area-inset-bottom))); }
+    .gring { position: absolute; inset: -26px; pointer-events: none; } .gring svg { width: 100%; height: 100%; overflow: visible; }
+    .gring .gf { stroke: #ffc21f; } .gring .gs { stroke: #fff0b8; opacity: .8; } .gring.mid .gf { stroke: #ff8a1f; } .gring.mid .gs { stroke: #ffd2a0; } .gring.low .gf { stroke: #ff3b2a; } .gring.low .gs { stroke: #ffb0a4; }
+    .gring b { position: absolute; left: 50%; top: 13px; transform: translate(-50%, -50%); font: 400 21px/1 Bangers, sans-serif; letter-spacing: .07em; color: #fff3d6; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; white-space: nowrap; }
+    .gring.low b { font-size: 25px; animation: gl-t .3s steps(2) infinite; } .gring.low svg { animation: gl-r .3s steps(2) infinite; } @keyframes gl-t { 0% { color: #ff3b2a; } 50% { color: #fff; } } @keyframes gl-r { 50% { filter: brightness(1.9); } }
+    .gring.slip b { font-size: 25px; color: #ff3b2a; animation-duration: .15s; } .gring.slip { animation: gl-s .1s steps(2) infinite; } @keyframes gl-s { 50% { translate: 2px -1px; } }
+    /* THE ONE BUTTON's word (actbtn.ts, 12-09): over the button and its grip ring; the timing strip stops short of it */
+    #actlbl { right: calc(32px + var(--sa-right, env(safe-area-inset-right))); width: 108px; bottom: calc(190px + var(--sa-bottom, env(safe-area-inset-bottom))); }
+    /* pure.ts (12-13): no timing bar, no strike marker, no prompts, no grade calls, no training overlays */
+    html[data-pure] :is(#timing, #marker, .ln-hint, #grade, #aimring, #tut, #tut-hand, #tut-held, #tut-say) { display: none !important; }
+    body:has(#actlbl) #timing { right: calc(160px + var(--sa-right, env(safe-area-inset-right))); }
+    /* A CONTROLLER DRIVES (gamepad.ts padhud): no touch button; the hint stays, centred in the space the button left,
+       and names the pad's button */
+    html.padhud body:has(#actlbl) #timing { right: 24px; }
+    html.padhud #actlbl { right: calc(14px + var(--sa-right, env(safe-area-inset-right))); width: 144px; bottom: calc(66px + var(--sa-bottom, env(safe-area-inset-bottom))); font-size: 36px; }   /* the square the button left */
+    html.padhud #actlbl::before { content: attr(data-btn); display: block; width: max-content; margin: 0 auto 4px; font-size: 18px; letter-spacing: .05em;
+      color: #ffd34d; background: #0b0806; padding: 2px 10px; border-radius: 9px; -webkit-text-stroke: 0; text-shadow: none; }
+    html.padhud #actlbl:not([data-btn])::before { content: none; }
+    /* the timing joust: the strip, the grade call, the dodge button */
+    #timing { position: absolute; left: 24px; right: 24px; bottom: calc(176px + var(--sa-bottom, env(safe-area-inset-bottom))); height: 22px; background: rgba(10,7,5,.78); border: 3px solid #0b0806; border-radius: 4px; transition: opacity .2s; pointer-events: none; }
+    #timing u { position: absolute; top: 0; bottom: 0; text-decoration: none; }
+    /* 12-11 (Nathan): back to bars IN the timing bar: each window a semi-transparent bar, its best moment an opaque one */
+    #timing .b, #timing .bp, #timing .eb { display: none !important; }   /* boost is free (12-11): it has no window and no mark on the bar */
+    #timing .d { background: rgba(72,214,200,.45); } #timing .dp { background: #7dfff0; }
+    #timing .c { background: rgba(255,120,170,.42); } #timing .cp { background: #ff8fc0; } #timing .ec { color: #ff8fc0; }
+    #timing i { position: absolute; top: -7px; bottom: -7px; width: 5px; margin-left: -2px; background: #fff; box-shadow: 0 0 0 2px #0b0806; }
+    #timing em { position: absolute; top: -26px; padding: 0 5px; background: rgba(11,8,6,.82); border-radius: 4px; transform: translateX(-50%); font: 400 17px Bangers, sans-serif; letter-spacing: .08em; font-style: normal; }
+    #timing .a { background: rgba(255,157,60,.45); } #timing .h { background: #fff3d6; box-shadow: 0 0 0 2px #0b0806; }   /* the aim: a semi-transparent window, then the hit */
+    #timing .eb { color: #ffd34d; } #timing .ed { color: #7dfff0; }
+    #grade { position: absolute; left: 0; right: 0; bottom: calc(236px + var(--sa-bottom, env(safe-area-inset-bottom))); text-align: center; font: 400 34px Bangers, sans-serif; letter-spacing: .05em; opacity: 0; pointer-events: none; }
+    #grade.perfect { color: var(--good); } #grade.good { color: #ffd34d; } #grade.early, #grade.late { color: var(--bad); }
+    #grade.pop { animation: pop .9s ease-out forwards; }
+    #dodge { position: absolute; left: 32px; bottom: 60px; width: 92px; height: 92px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 400 20px Bangers, sans-serif;
+      background: radial-gradient(#bff7f0, #2aa69a); border: 4px solid #0b0806; box-shadow: 0 5px 0 #0b0806; color: #0b0806; -webkit-text-stroke: 0; text-shadow: none; cursor: pointer; touch-action: none; user-select: none; }
+    #dodge:active { transform: scale(.92); }
+    /* LANCE: the left thumb's action, mirroring BOOST under the right thumb (bottom corners, same size, clear of the timing bar) */
+    /* the menu's DEMO box: every mode plays itself, real input ignored (11-29) */
+    .demo-toggle { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 2px auto 0; font: 400 18px Bangers, sans-serif; letter-spacing: .08em; color: #fff4d6; pointer-events: auto; cursor: pointer; user-select: none; -webkit-user-select: none; }
+    .demo-toggle input { display: none; }
+    .demo-toggle .box { width: 26px; height: 26px; border-radius: 6px; border: 4px solid #0b0806; background: #2a2622; box-shadow: 0 3px 0 #0b0806; position: relative; }
+    .demo-toggle input:checked + .box { background: #ffd34d; }
+    .demo-toggle input:checked + .box::after { content: ""; position: absolute; left: 6px; top: 1px; width: 6px; height: 12px; border: solid #0b0806; border-width: 0 4px 4px 0; transform: rotate(45deg); }
+    /* the speedo (11-29): between the thumbs, gold Bangers on ink (ART_STANDARDS §5), hot ember while boosting or slinging */
+    /* 12-03 Nathan: the HUD is one cluster, lower right, on every device — [speed] [COUCH] [BOOST], centres on one line */
+    #speedo { position: absolute; right: calc(266px + var(--sa-right, env(safe-area-inset-right))); transform: skewX(-8deg); bottom: calc(58px + var(--sa-bottom, env(safe-area-inset-bottom))); text-align: center; pointer-events: none; color: #ffd34d; line-height: .9; }
+    #speedo b { display: block; font: 400 40px Bangers, sans-serif; letter-spacing: .02em; }
+    #speedo small { display: block; font: 400 14px Bangers, sans-serif; letter-spacing: .14em; color: #f4ead8; }
+    #speedo span { display: block; margin-top: 3px; font: 700 13px "Trebuchet MS", system-ui, sans-serif; color: #f4ead8; -webkit-text-stroke: 0; text-shadow: 1px 1px 0 #0b0806, -1px -1px 0 #0b0806, 1px -1px 0 #0b0806, -1px 1px 0 #0b0806; }
+    #speedo.hot b { color: #ff7a1a; }
+    #lance { position: absolute; right: calc(156px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(52px + var(--sa-bottom, env(safe-area-inset-bottom))); width: 92px; height: 92px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 400 24px Bangers, sans-serif; letter-spacing: .06em; color: #fff; background: radial-gradient(circle at 35% 30%, #8ff4ff, #0f93ad 72%); text-shadow: 0 2px 0 #0b0806, 2px 0 0 #0b0806, -2px 0 0 #0b0806, 0 -2px 0 #0b0806; border: 5px solid #0b0806; box-shadow: 0 5px 0 #0b0806, inset 0 -6px 0 rgba(0,0,0,.25); pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; }
+    #lance:active { transform: scale(.92); }
+    #lance.on { transform: translateY(4px); box-shadow: 0 1px 0 #0b0806, inset 0 6px 0 rgba(0,0,0,.25), 0 0 0 5px #0b0806, 0 0 0 10px #8ff4ff; }   /* locked down: pressed in, a teal ring */
+    #marker { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; transform: rotate(45deg);
+      border: 4px solid #fff; outline: 3px solid var(--ink); pointer-events: none; }
+    #marker.on { border-color: var(--good); }
+    /* ALL THE WORDS (instructions, grades, verdicts, the launch call) sit UPPER-LEFT, padded in toward the middle: the player\'s focal area, clear of the opponent.
+       the stacked :root is only to out-rank the many per-layout placements (hands.ts, tutorial.ts) with one block */
+    :root:root:root:root:root:root:root:root :is(#tut-held, #tut-say, #verdict, #grade, .ln-g) { left: calc(16 * var(--vw, 1vw)) !important; right: auto !important; top: 14% !important; bottom: auto !important; width: max-content !important; max-width: calc(40 * var(--vw, 1vw)) !important; transform: none !important; text-align: left !important; }
+    :root:root:root:root:root:root:root:root #verdict { max-width: calc(56 * var(--vw, 1vw)) !important; } :root:root:root:root:root:root:root:root #grade { top: 30% !important; }
+    :root[data-low]:root:root:root:root:root:root:root #verdict { top: 27% !important; }   /* short screens: clear under the score */
+    html[data-low] :is(#i8msg, #jmsg) { top: calc(64px + var(--sa-top, env(safe-area-inset-top))) !important; }   /* ...and the open modes' line clear above the count */
+    #reticle { position: fixed; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 3px var(--ink), inset 0 0 0 3px var(--ink); opacity: 0; pointer-events: none; transition: opacity .12s; }
+    .hint { position: absolute; top: calc(108px + var(--sa-top, env(safe-area-inset-top))); left: 0; right: 0; text-align: center; font: 400 18px Bangers, sans-serif; letter-spacing: .08em; color: #ffd34d; pointer-events: none; }
+    /* screens */
+    .screen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+      padding: 24px 22px calc(28px + var(--sa-bottom, env(safe-area-inset-bottom))); gap: 12px;
+      background: linear-gradient(to top, rgba(10,7,5,.92) 0%, rgba(10,7,5,.35) 45%, rgba(10,7,5,0) 70%); }
+    .title { position: absolute; top: calc(4% + var(--sa-top, env(safe-area-inset-top))); left: 0; right: 0; text-align: center; font-size: 64px; line-height: .95; font-weight: 900;
+      color: var(--gold); transform: rotate(-3deg); }   /* ART_STANDARDS §5: headings are gold (orange title on the orange canyon blended, 11-29) */
+    .title small { display: block; font-size: 14px; color: var(--paper); letter-spacing: .14em; margin-top: 10px; white-space: nowrap; }
+    /* COMIC-PANEL BUTTONS (critic 10-02: "flat placeholder rectangles"): a skewed inked panel, a halftone dot fill,
+       a hard offset shadow, the label upright inside it */
+    .btn { position: relative; width: 100%; max-width: 420px; padding: 16px; font-size: 22px; letter-spacing: .08em; border: 4px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink); background-color: #3b4250; color: var(--paper); text-align: center; cursor: pointer;
+      transform: skewX(-8deg); border-radius: 3px;
+      background-image: radial-gradient(rgba(255,255,255,.16) 1.4px, transparent 1.6px), linear-gradient(180deg, rgba(255,255,255,.22), rgba(0,0,0,.22));
+      background-size: 7px 7px, 100% 100%; -webkit-text-stroke: 1.4px var(--ink); paint-order: stroke fill; text-shadow: 2px 2px 0 var(--ink); }
+    .btn > * { display: inline-block; transform: skewX(8deg); }
+    .btn::before { content: attr(data-icon); margin-right: 10px; font-size: .9em; -webkit-text-stroke: 0; }
+    /* a joust is two lances, never two swords (12-26, Nathan): every button marked ⚔ wears them */
+    .btn[data-icon="⚔"]::before { content: ""; display: inline-block; width: 1.9em; height: 1.42em; margin-block: -.3em; vertical-align: -.12em; background: url(assets/ui/lances.svg) center / contain no-repeat; }
+    .btn:active, .btn.pressed { transform: skewX(-8deg) translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
+    .btn.go { background-color: #39b964; font-size: 34px; padding: 18px; }
+    .btn.gear { background-color: #3c6fd0; }
+    .row { display: flex; gap: 10px; width: 100%; max-width: 420px; }
+    .pressed:not(.btn) { translate: 2px 3px; filter: brightness(.8); }   /* the same for what a controller presses that is not a .btn (gamepad.ts pressSeen) */
+    .btn.answering { transition: none; } .btn.sent { background: #2e7d4f; color: #fff3d6; } .btn.kept { background: #ffd34d; color: #0b0806; -webkit-text-stroke: 0; }   /* a SEND says what became of it (sent.ts) */
+    .row .btn { padding: 12px; font-size: 18px; }
+    /* MENU TILES: the secondary destinations as three equal panels, icon over label, one row above the big JOUST */
+    .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; max-width: 420px; }
+    .btn.tile { padding: 10px 4px 9px; font-size: 17px; line-height: 1.05; white-space: nowrap; }
+    .btn.tile::before { display: block; margin: 0 0 4px; font-size: 26px; }
+    .btn.tile.inf8 { background-color: #7a3fb0; } .btn.tile.journey { background-color: #c4782a; }
+    .heading, .wallet, .btn.corner { z-index: 3; }
+    #ui > .heading, #ui > .wallet, #ui > .title { pointer-events: none; }   /* full-width labels must never eat a tap meant for the corner button */   /* above a screen's dark panel (STORE dimmed its own title) */
+    .btn.corner { position: absolute; left: 12px; top: calc(12px + var(--sa-top, env(safe-area-inset-top))); width: auto; padding: 8px 14px; font-size: 16px; }
+    .btn.tile.store { background-color: #c4a32a; } .btn.tile.char { background-color: #b0405a; } .btn.tile.bike { background-color: #3c6fd0; }
+    .btn.tile.newbike { grid-column: 1 / -1; background-color: #2f9a78; }
+    .btn.tile.viewer { grid-column: 1 / -1; background-color: #4a5a8a; }
+    img.concept { width: 100%; max-width: 460px; aspect-ratio: 8 / 5; object-fit: cover; border: 3px solid #111; border-radius: 10px; background: #fff; box-shadow: 0 4px 0 #111; }
+    img.concept.picked { border-color: #ffd23c; box-shadow: 0 4px 0 #a07c00; }
+    /* THE BIKE FEATURE SCREEN (12-13, main.ts bikeAd): the bike stands in the room; this is the card under or beside it */
+    .heading.ad-head { text-align: left; left: calc(16px + var(--sa-left, env(safe-area-inset-left))); } .bikead { gap: 8px; } .ad-name { font: 400 clamp(46px, calc(15 * var(--vw, 1vw)), 76px)/.9 Bangers, sans-serif; letter-spacing: .03em; color: #ffd34d; text-align: center; transform: rotate(-2deg); }
+    .ad-name small { display: block; font-size: 17px; letter-spacing: .16em; color: var(--paper); margin-top: 6px; }
+    .ad-say { max-width: 420px; text-align: center; font-size: 15px; line-height: 1.3; opacity: .92; }
+    .ad-stats { display: grid; grid-template-columns: 1.25fr repeat(4, 1fr); gap: 5px; width: 100%; max-width: 420px; }
+    .ad-stats span { background: rgba(12,9,6,.82); border: 3px solid var(--ink); padding: 6px 2px 5px; text-align: center; font: 400 12.5px Bangers, sans-serif; letter-spacing: .03em; color: var(--paper); }
+    .ad-stats b { display: block; font-weight: 400; font-size: 21px; color: #ffd34d; }
+    .bikead .btn small, .loanend small { display: block; font-size: 16px; letter-spacing: .08em; } .bikead .row .btn { flex: 1; width: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .ad-price, .loanline { font: 400 17px Bangers, sans-serif; letter-spacing: .06em; text-align: center; color: #fff3d6; } .loanline { color: #8fd0ff; }
+    html[data-wide] .ad-name { font-size: 64px; } html[data-wide] .ad-say { font-size: 17px; } html[data-low] .ad-name { font-size: 40px; } html[data-low] .ad-name small { display: inline-block; margin: 0 0 0 10px; font-size: 14px; } html[data-low] .bikead .btn { padding: 8px; } html[data-low] .bikead .btn.go { font-size: 26px; } html[data-low] .ad-say { font-size: 14px; }
+    /* THE NEW BIKE'S AD (12-13, economy.ts bikeTile): a strip where the frame is tall, a poster at the side where it is wide */
+    .btn.adcard { padding: 0; overflow: visible; background: none; border-color: #0b0806; pointer-events: auto; font-family: Bangers, sans-serif; }
+    .btn.adcard::before { content: none; } .adcard .ad-in { display: block; transform: none; position: relative; width: 100%; height: 100%; overflow: hidden; background: linear-gradient(160deg, #ffd34d, #ff8a1a); }
+    .adcard i { position: absolute; left: 34%; top: 60%; width: 900px; height: 900px; margin: -450px; background: repeating-conic-gradient(rgba(255,243,214,.34) 0 8deg, transparent 8deg 16deg); animation: q-ray 60s linear infinite; }
+    .adcard img { position: absolute; left: 4px; bottom: 2px; height: calc(100% - 4px); width: auto; max-width: none; transform: skewX(8deg); -webkit-mask-image: linear-gradient(90deg, #000 72%, transparent 98%); mask-image: linear-gradient(90deg, #000 72%, transparent 98%); }
+    .adcard .ad-new, .adcard em { position: absolute; font-style: normal; letter-spacing: .06em; line-height: 1; white-space: nowrap; }
+    .adcard .ad-new { right: 0; top: 0; padding: 4px 10px 3px; background: #e0301e; color: #fff; font-size: 15px; -webkit-text-stroke: 0; text-shadow: none; animation: ad-blink 1.6s steps(1) infinite; } @keyframes ad-blink { 50% { background: #0b0806; } }
+    .adcard .ad-t { position: absolute; right: 12px; text-align: right; line-height: .95; } .adcard .ad-t b { display: block; font-weight: 400; font-size: 34px; color: #fff; -webkit-text-stroke: 5px #0b0806; paint-order: stroke fill; text-shadow: 3px 3px 0 #0b0806; letter-spacing: .02em; }
+    .adcard .ad-t small { display: block; font-size: 14px; letter-spacing: .1em; color: #0b0806; text-shadow: none; -webkit-text-stroke: 0; margin-top: 3px; }
+    .adcard em { right: 10px; bottom: 7px; padding: 5px 10px 3px; background: #39b964; border: 2px solid #0b0806; color: #fff; font-size: 17px; text-shadow: 1px 1px 0 #0b0806; }
+    .adcard.on-title { height: 124px; width: min(420px, calc(84 * var(--vw, 1vw))); box-sizing: border-box; } .adcard.on-title .ad-t { top: 27px; }
+    /* THE FRONT PAGE GIFT (12-26, giftui.ts): the ad's card in candy stripes; and the little hat that hangs on the corner of a FEEDBACK button and says nothing */
+    .giftcard .ad-in { background: #c4161c; } .giftcard i { background: repeating-linear-gradient(115deg, #fff3d6 0 34px, #d3171f 34px 68px); opacity: .5; animation: none; } .giftcard .ad-new { background: #1f8f4a; animation: none; }
+    .giftcard img { -webkit-mask-image: none; mask-image: none; filter: drop-shadow(3px 4px 0 rgba(11,8,6,.55)); } .adcard.giftcard .ad-t b { font-size: 29px; } html:not([data-wide]) .adcard.giftcard.on-garage .ad-t b { font-size: 25px; } html:not([data-wide]) .adcard.giftcard.on-garage .ad-t br { display: none; } .adcard.giftcard.on-garage .ad-t { top: 25px; }
+    .home-screen .btn.cup-btn small { display: block; font-size: 15px; line-height: 1.1; letter-spacing: .05em; }
+    .home-screen .btn.cup-btn { background-color: #c4161c; color: #fff3d6; font-size: min(22px, calc(5 * var(--vw, 1vw))); letter-spacing: .02em; white-space: nowrap; box-sizing: border-box; padding: 8px 10px; width: min(420px, calc(84 * var(--vw, 1vw))); }
+    .fb-hat { position: absolute; right: 2px; top: -23px; width: 34px; height: auto; transform: skewX(8deg) rotate(16deg) !important; pointer-events: none; z-index: 2; filter: drop-shadow(2px 2px 0 rgba(11,8,6,.6)); }
+    /* an answer waits in the feedback window (feedback.ts) */
+    .fb-new { position: absolute; right: -6px; top: -11px; transform: rotate(7deg); padding: 4px 8px 2px; background: #ffd34d; border: 2px solid #0b0806; border-radius: 6px; color: #0b0806; font: 400 15px/1 Bangers, sans-serif; letter-spacing: .05em; -webkit-text-stroke: 0; text-shadow: none; pointer-events: none; z-index: 2; }
+    .adcard.on-garage { transition: opacity .5s; } .adcard.gone { opacity: 0; pointer-events: none; }
+    .home-screen .ride-dock { z-index: 4; } .adcard.on-garage { position: absolute; z-index: 3; left: 14px; right: 14px; width: auto; max-width: 420px; margin: 0 auto; height: 92px; top: calc(143px + var(--sa-top, env(safe-area-inset-top))); box-sizing: border-box; } .adcard.on-garage .ad-t { top: 22px; right: 10px; } .adcard.on-garage .ad-t b { font-size: 27px; } .adcard.on-garage .ad-t small { display: none; } .adcard.on-garage em { bottom: 5px; font-size: 15px; }
+    /* a poster: the bike over its name */
+    html[data-wide] .adcard { position: absolute; width: 310px; height: 236px; max-width: none; margin: 0; } html[data-wide] .adcard.on-title { right: calc(4 * var(--vw, 1vw)); bottom: 0; } html[data-wide] .adcard.on-garage { left: 22px; right: auto; top: calc(16 * var(--vh, 1vh)); }
+    html[data-wide] .adcard img { left: 0; bottom: 64px; height: calc(100% - 66px); -webkit-mask-image: none; mask-image: none; } html[data-wide] .adcard i { left: 50%; top: 40%; }
+    html[data-wide] .adcard .ad-t, html[data-wide] .adcard.on-garage .ad-t { top: auto; right: auto; left: 12px; bottom: 9px; text-align: left; } html[data-wide] .adcard .ad-t b { font-size: 38px; } html[data-wide] .adcard .ad-t small { display: block; }
+    html[data-wide] .adcard em { font-size: 16px; right: 8px; bottom: 9px; } html[data-wide] .adcard .ad-in::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 66px; background: #ffd34d; border-top: 4px solid #0b0806; z-index: 0; } html[data-wide] .adcard :is(.ad-t, em, .ad-new) { z-index: 1; }
+    html[data-wide][data-low] .adcard { width: 176px; height: 158px; } html[data-low] .adcard.on-title { right: calc(12px + var(--sa-right, env(safe-area-inset-right))); } html[data-low] .adcard.on-garage { left: calc(14px + var(--sa-left, env(safe-area-inset-left))); top: 66px; }
+    html[data-wide][data-low] .adcard .ad-in::after { height: 60px; } html[data-wide][data-low] .adcard img { bottom: 58px; height: calc(100% - 59px); } html[data-wide][data-low] .adcard .ad-t { left: 8px; bottom: 33px; } html[data-wide][data-low] .adcard .ad-t b { font-size: 25px; } html[data-wide][data-low] .adcard .ad-t small { display: none; } html[data-wide][data-low] .adcard em { left: 7px; right: 7px; bottom: 5px; text-align: center; font-size: 15px; }
+    /* END-SCREEN TALLY: the bout's result as a scoreboard panel (critic: "no score summary, no best-of-3 result") */
+    .tally { display: grid; grid-template-columns: 1fr auto auto auto 1fr; align-items: center; gap: 10px; width: 100%; max-width: 420px;
+      padding: 10px 14px; background: rgba(12,9,6,.82); border: 4px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); transform: skewX(-8deg);
+      font-family: Bangers, sans-serif; letter-spacing: .05em; color: var(--paper); }
+    .tally span { font-size: 20px; text-align: center; } .tally b { font-size: 44px; font-weight: 400; color: #ffd34d; } .tally i { font-style: normal; font-size: 14px; opacity: .7; }
+    .tally small { grid-column: 1 / -1; text-align: center; font-size: 15px; opacity: .85; }
+    .record { font-size: 13px; opacity: .7; letter-spacing: .06em; }
+    /* THE TUTORIAL STAMP (12-13, Nathan: "doesn't look like a stamp, more like a label … haphazardly smashed over the corner"):
+       red rubber-stamp ink — a double-ruled box, crooked, hanging off the corner, the ink chipped where it didn't take */
+    #b-arm, #pz-qual, #in-map { position: relative; overflow: visible; }
+    :is(#b-arm, #pz-qual, #in-map) .tut-stamp { position: absolute; top: -6px; right: -7px; z-index: 2; transform: rotate(15deg); font: 400 15px/1 Bangers, sans-serif; font-style: normal;
+      letter-spacing: .12em; color: #ff3b24; padding: 3px 7px 2px 9px; border: 3px solid currentColor; border-radius: 5px; outline: 1.5px solid currentColor; outline-offset: 2px;
+      background: rgba(255,59,36,.08); text-shadow: none; -webkit-text-stroke: 0; box-shadow: none; pointer-events: none; mix-blend-mode: normal; filter: drop-shadow(1px 1px 0 rgba(11,8,6,.85));
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.05'/%3E%3C/filter%3E%3Crect width='120' height='40' filter='url(%23n)'/%3E%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.05'/%3E%3C/filter%3E%3Crect width='120' height='40' filter='url(%23n)'/%3E%3C/svg%3E");
+      -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+    #b-arm .tut-stamp { top: -6px; right: -6px; font-size: 11px; padding: 2px 5px 1px 6px; border-width: 2px; outline-width: 1px; outline-offset: 1.5px; }
+    .ver { position: absolute; right: calc(10px + var(--sa-right, env(safe-area-inset-right))); bottom: calc(8px + var(--sa-bottom, env(safe-area-inset-bottom))); font: 700 12px/1 system-ui, sans-serif; letter-spacing: .08em; opacity: .75; pointer-events: auto; z-index: 5; }
+    .wallet { position: absolute; top: calc(14px + var(--sa-top, env(safe-area-inset-top))); right: 16px; font-size: 18px; font-weight: 800; color: #ffd34d; }
+    .heading { position: absolute; top: calc(18px + var(--sa-top, env(safe-area-inset-top))); left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 900; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; max-width: 420px; }
+    .flavor { font-size: 13px; opacity: .85; font-style: italic; text-align: center; min-height: 2.4em; max-width: 380px; }
+    /* the result title sits BELOW the wallet's line, never beside it */
+    .title.result ~ .screen { background: linear-gradient(to top, rgba(10,7,5,.95) 0%, rgba(10,7,5,.72) 55%, rgba(10,7,5,0) 82%); }   /* the card is read, not guessed at over a lit statue */
+    .title.result { top: calc(46px + var(--sa-top, env(safe-area-inset-top))); font-size: 40px; }
+    .wallet + .title.result { top: calc(60px + var(--sa-top, env(safe-area-inset-top))); }
+    /* a phone on its side: the result beside its buttons, never over its own title (12-11) */
+    html[data-low] .title.result { top: calc(6px + var(--sa-top, env(safe-area-inset-top))); font-size: 34px; }
+    html[data-low] .title.result ~ .screen { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row dense; align-content: safe end; align-items: center; justify-items: center; gap: 6px 20px; padding-top: 52px; overflow-y: auto; }
+    html[data-low] .title.result ~ .screen > * { grid-column: 1; margin: 0; width: 100%; max-width: 420px; } html[data-low] .title.result ~ .screen > :is(.btn, .row) { grid-column: 2; } html[data-low] .title.result ~ .screen > .prize { display: none; }
+    html[data-low] #ui.sheet > .title.result ~ .screen { max-height: 66%; padding-top: 24px; }
+    html[data-low] .title.result ~ .screen .tally { padding: 4px 14px; } html[data-low] .title.result ~ .screen .tally b { font-size: 30px; } html[data-low] .title.result ~ .screen > .ink:not(.tally) { font-size: 17px !important; }
+    html[data-low] #cart > div { width: min(720px, 94vw) !important; display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px 20px !important; padding: 12px 16px !important; } html[data-low] #cart > div > :first-child { grid-column: 1 / -1; }
+    /* the pre-bout card: a plate of its own, low in the frame, clear of the arch sign */
+    /* QA-014 (12-07, a friend: "VS Vance scene seems to be missing rival model?"): the VS heading sat over YOUR garage, your
+       rider and machine, for the seconds the bout loads, so it read as the rival's scene with the rival missing. While
+       the lists load, the room goes dark behind it and it says it's loading; the face-off brings the rival in after */
+    .vsload { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgba(18,13,10,.9), #120d0a 75%); pointer-events: none; }
+    .vsload .heading.versus { bottom: 42%; }
+    .vsload .heading.versus small { display: block; font-size: 17px; letter-spacing: .16em; opacity: .85; margin-top: 6px; animation: vsl 1.1s ease-in-out infinite alternate; }
+    @keyframes vsl { from { opacity: .45; } to { opacity: .95; } }
+    .heading.versus { top: auto; bottom: 14%; font-size: 44px; } .heading.versus::before { content: ""; position: absolute; inset: -10px 12%; background: rgba(10,7,5,.78); border: 3px solid #0b0806; transform: skewX(-8deg); z-index: -1; }
+    .stats { width: 100%; max-width: 420px; font-size: 15px; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+    .stats i { display: block; height: 10px; margin-top: 4px; background: var(--orange); border: 2px solid var(--ink); }
+    /* ── WIDE (12-10, Nathan: the layouts are "good for mobile devices, but need to have adapted sets for wide screen …
+       should be part of a design standard through the games we work on"; docs/design/LAYOUT_STANDARD.md). html[data-wide]
+       (screen.ts) is a frame with room BESIDE: a sheet spreads into columns, a panel over a 3D subject goes to the side of
+       it, nothing scrolls that could fit, and text grows to be read from a couch. The phone layouts above are untouched. */
+    html[data-wide] #st .st-card { width: min(1180px, 100%); padding: 16px 24px 18px; }
+    html[data-wide] #pz .pz-card { width: min(760px, 100%); display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; padding: 16px 22px 20px; align-items: start; }
+    html[data-wide] #pz h2 { grid-column: 1 / -1; } html[data-wide] #pz #pz-screen { grid-column: 2; grid-row: 2 / span 5; }
+    html[data-wide] #pz .pz-card > :not(h2):not(#pz-screen) { grid-column: 1; }
+    html[data-wide] .gr-sheet { left: auto; top: 0; width: min(440px, 46%); max-height: none; border-top: 0; border-left: 3px solid var(--ink); box-shadow: -4px 0 0 rgba(0,0,0,.4); padding-top: calc(14px + var(--sa-top, env(safe-area-inset-top))); padding-right: calc(14px + var(--sa-right, env(safe-area-inset-right))); }
+    html[data-wide] .gr-chips { grid-template-columns: repeat(4, 1fr); gap: 6px; } html[data-wide] .gr-chip { font-size: 13px; padding: 7px 0 6px; }
+    html[data-wide] .gr-top, html[data-wide] .gr-hint { right: min(440px, 46%); } html[data-wide] .gr > .wallet { right: calc(min(440px, 46%) + 16px); }
+    html[data-wide] .gr-name small, html[data-wide] .gr-note { font-size: 13.5px; } html[data-wide] .gr-stats { font-size: 14px; }
+    html[data-wide] .screen.side { left: auto; width: min(480px, 46%); justify-content: center; background: linear-gradient(to left, rgba(10,7,5,.92) 60%, rgba(10,7,5,0)); padding-left: 40px; }
+    html[data-wide][data-low] .screen.side { justify-content: flex-start; overflow-y: auto; gap: 7px; padding-top: calc(48px + var(--sa-top, env(safe-area-inset-top))); }
+    html[data-wide] .bk.hub { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: min-content; gap: 14px 20px; padding-left: max(24px, calc(50% - 580px)); padding-right: max(24px, calc(50% - 580px)); align-items: stretch; }
+    html[data-wide] .bk.hub > * { max-width: none; box-sizing: border-box; } html[data-wide] .bk.hub > .bk-top { grid-column: 1 / -1; } html[data-wide] .bk.hub > #bk-lists { align-self: center; } html[data-wide] .bk.hub > .bk-panel { min-width: 0; overflow: hidden; }
+    html[data-wide] .hm-util .hm-chip { font-size: 16px; padding: 9px 14px; }
+    /* CONTROLLERS (gamepad.ts): the focused menu button, and the pad's own button names on the HUD while a pad drives */
+    .padfocus { outline: 5px solid #ffd34d !important; outline-offset: 3px; box-shadow: 0 0 0 9px rgba(11,8,6,.85), 0 0 26px 10px rgba(255,211,77,.55) !important; z-index: 5; }   /* never sets position: it used to make an absolute pin relative, so lighting a button moved it */
+    #padlegend { position: fixed; left: calc(14px + var(--sa-left, env(safe-area-inset-left))); bottom: calc(10px + var(--sa-bottom, env(safe-area-inset-bottom))); z-index: 90; pointer-events: none; font: 400 15px Bangers, sans-serif; letter-spacing: .06em; color: #f3e6d0; text-shadow: 1px 1px 0 #0b0806; }
+    #padlegend b { font-weight: 400; display: inline-grid; place-items: center; min-width: 22px; height: 22px; margin: 0 3px 0 8px; border-radius: 12px; background: #ffd34d; color: #0b0806; text-shadow: none; }
+    #lance.padfocus, #boost.padfocus { position: absolute; }
+    /* 12-03 Nathan: both action buttons semi-transparent, so the track reads through them; solid while pressed or locked */
+    #lance { opacity: .6; transition: opacity .12s; }
+  /* 12-03 Nathan: "make all of the map hud elements semi-transparent as well" (Infinite 8 + Out of Town minimaps) */
+  #i8map, #jtrace { opacity: .6; }
+    #lance:active, #lance.on { opacity: .95; }
+    html.qa #b-demo-wrap, html.qa #b-auto-wrap { display: none !important; }
+    .padglyph { display: none; position: absolute; left: 50%; top: -34px; transform: translateX(-50%); white-space: nowrap; z-index: 3; -webkit-text-stroke: 0;
+      font: 400 17px Bangers, sans-serif; letter-spacing: .05em; color: #ffd34d; background: #0b0806; padding: 2px 9px; border-radius: 9px; pointer-events: none; }
+    html.pad .padglyph { display: block; }
+    /* THE FINALE (bout.ts DRAMA): the result waits for the monument shot (#ui.held), then rises as a sheet from the bottom
+       (.sheet) clear of him; the bars close on the stop; the herald names him on the apex */
+    #ui.held > * { opacity: 0 !important; pointer-events: none !important; }
+    #ui.sheet > * { animation: finIn .5s ease-out both; }
+    #ui.sheet > .screen { top: auto; max-height: 40%; justify-content: flex-end; padding-top: 34px; animation: sheetUp .55s cubic-bezier(.2,.9,.3,1) both;
+      background: linear-gradient(to top, rgba(10,7,5,.94) 0%, rgba(10,7,5,.8) 70%, rgba(10,7,5,0) 100%); }
+    @keyframes sheetUp { from { transform: translateY(100%); } to { transform: none; } }
+    @keyframes finIn { from { opacity: 0; } to { opacity: 1; } }
+    .lbox { position: fixed; left: 0; right: 0; height: calc(6 * var(--vh, 1vh)); background: #050302; pointer-events: none; transition: transform .45s cubic-bezier(.2,.9,.3,1); z-index: 1; }
+    .lbox.top { top: 0; transform: translateY(-100%); } .lbox.bot { bottom: 0; transform: translateY(100%); }
+    body[data-fin] #ui.held ~ .lbox { transform: none; }
+    /* THE INSTANT REPLAY (bout.ts REPLAY): the bars close, the HUD goes, a REPLAY bug in the corner, a white wipe on each cut */
+    body[data-replay] .lbox { transform: none; }
+    body[data-replay] #ui > *, body[data-replay] [class^="ln-"] { opacity: 0 !important; pointer-events: none !important; }
+    #rptag { position: fixed; left: 16px; top: calc(calc(6 * var(--vh, 1vh)) + 10px + var(--sa-top, env(safe-area-inset-top))); font: 400 28px Bangers, sans-serif; letter-spacing: .08em;
+      color: #ffd34d; pointer-events: none; z-index: 2; opacity: 0; transform: translateX(-12px) rotate(-3deg); transition: opacity .25s, transform .35s cubic-bezier(.2,.9,.3,1); }
+    #rptag::before { content: ""; display: inline-block; width: .42em; height: .42em; border-radius: 50%; background: #ff4b3a; margin-right: .3em; vertical-align: .12em; animation: rpdot 1s steps(2) infinite; }
+    @keyframes rpdot { 50% { opacity: 0; } }
+    #rptag small { display: block; font-size: 18px; text-shadow: 0 2px 0 #0b0806, 0 0 6px #0b0806; letter-spacing: .2em; color: var(--paper, #f4ead5); opacity: 0; transition: opacity .3s; }
+    body[data-rpskip] #rptag small { opacity: 1; }   /* QA-006: only once a skip will be taken (main.ts replayPrompt) */
+    body:not([data-replay]) #rptag { transition: none; }   /* gone with the replay: it faded over the score */
+    body[data-replay] #rptag { opacity: 1; transform: rotate(-3deg); }
+    #rpflash { position: fixed; inset: 0; background: #fff8e8; opacity: 0; pointer-events: none; z-index: 3; }
+    #herald { position: fixed; left: 0; right: 0; top: calc(calc(13 * var(--vh, 1vh)) + var(--sa-top, env(safe-area-inset-top))); text-align: center; pointer-events: none; z-index: 2;
+      font: 400 56px Bangers, sans-serif; letter-spacing: .1em; color: var(--gold); opacity: 0; transform: scale(1.25); transition: opacity .35s, transform .5s cubic-bezier(.2,1.4,.4,1); }
+    #skipfin { position: fixed; left: 0; right: 0; bottom: calc(26px + var(--sa-bottom, env(safe-area-inset-bottom))); width: max-content; margin: 0 auto; padding: 8px 20px; border-radius: 10px; background: rgba(11,8,6,.78); text-align: center; pointer-events: none; z-index: 3; font: 400 20px Bangers, sans-serif; letter-spacing: .14em; color: #fff3d6; opacity: 0; }
+    #ui.held ~ #skipfin { opacity: .9; transition: opacity .4s 1.8s; }
+    #herald small { display: block; font-size: 17px; letter-spacing: .3em; color: var(--paper); margin-top: 6px; }
+    body[data-fin=herald] #ui.held ~ #herald { opacity: 1; transform: rotate(-3deg); }
+    /* QUALIFIED (12-10, main.ts qualified) */
+    #qual::before { content: ""; position: absolute; left: 50%; top: 40%; width: 220vmax; height: 220vmax; margin: -110vmax; background: repeating-conic-gradient(rgba(255,211,77,.17) 0 9deg, transparent 9deg 18deg); -webkit-mask: radial-gradient(#000 12%, transparent 46%); mask: radial-gradient(#000 12%, transparent 46%); animation: q-ray 40s linear infinite; }
+    @keyframes q-ray { to { transform: rotate(360deg); } } #qual { overflow: hidden; } #qual .q-c { position: relative; }
+    #qual { position: fixed; inset: 0; z-index: 45; display: grid; place-items: center; padding: 16px; background: linear-gradient(rgba(11,8,6,.35), rgba(11,8,6,.82)); pointer-events: auto; }
+    #qual .q-c { width: min(430px, 100%); text-align: center; font: 400 20px Bangers, sans-serif; letter-spacing: .06em; color: #fff3d6; display: flex; flex-direction: column; gap: 10px; }
+    #qual .q-open { font-size: 18px; letter-spacing: .24em; color: #ff8a1a; text-shadow: 2px 2px 0 #0b0806; }
+    #qual .q-stamp { font-size: min(calc(20 * var(--vw, 1vw)), 104px); line-height: .95; color: #46d27a; -webkit-text-stroke: 5px #0b0806; paint-order: stroke fill; text-shadow: 6px 6px 0 #0b0806; transform: rotate(-4deg); animation: q-slam .4s cubic-bezier(.5,0,.8,.4) both; }
+    @keyframes q-slam { 0% { transform: rotate(-12deg) scale(4); opacity: 0; } 60% { opacity: 1; transform: rotate(-4deg) scale(.94); } 100% { transform: rotate(-4deg) scale(1); } }
+    #qual .q-medal { --m: #d8935a; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 30px; color: var(--m); text-shadow: 3px 3px 0 #0b0806; animation: q-in .3s .5s both; }
+    #qual[data-medal=GOLD] .q-medal { --m: #ffd34d; } #qual[data-medal=SILVER] .q-medal { --m: #dfe6ee; }
+    #qual .q-medal i::after { content: "★"; display: grid; place-items: center; height: 100%; font-size: 28px; line-height: 1; color: #0b0806; font-style: normal; }
+    #qual .q-medal i { width: 46px; height: 46px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, var(--m) 45%); border: 4px solid #0b0806; box-shadow: 3px 3px 0 #0b0806; }
+    #qual .q-medal b, #qual .q-row b { font-weight: 400; }
+    #qual .q-say { font-size: 19px; line-height: 1.2; animation: q-in .3s .75s both; }
+    #qual .q-row { display: flex; justify-content: space-between; align-items: center; background: rgba(11,8,6,.82); border: 3px solid #0b0806; border-radius: 10px; padding: 8px 14px; animation: q-in .3s 1s both; } #qual .q-row b { font-size: 26px; color: #ffd34d; }
+    #qual .btn.go { font-size: 34px; margin-top: 6px; animation: q-in .3s 1.3s both; } #qual .btn small { display: block; font-size: 17px; line-height: 1.2; letter-spacing: .05em; }
+    html[data-low] #qual .q-c { width: min(560px, 100%); gap: 5px; } html[data-low] #qual .q-stamp { font-size: 56px; } html[data-low] #qual .q-medal i { width: 28px; height: 28px; }
+    @keyframes q-in { from { opacity: 0; transform: translateY(12px); } }
+    /* THE LOADING SCREEN (QA-012, 12-07, a friend on an iPhone: "Needs loading screen to wait the ~20s?"): from the
+       first paint until the garage, your machine and your rider are in. The menus never show over a half-built world */
+    #boot { position: fixed; inset: 0; z-index: 50; background: #d9560f url(boot.jpg) center bottom / cover no-repeat; display: grid; place-items: center; transition: opacity .45s; }
+    #boot.gone { opacity: 0; pointer-events: none; }
+    #boot .bt { text-align: center; align-self: start; margin-top: calc(13 * var(--vh, 1vh)); } #boot small { color: #fff3d6; text-shadow: 2px 2px 0 var(--ink); }
+    #boot b { display: block; font: 400 clamp(44px, calc(13 * var(--vw, 1vw)), 92px)/.9 Bangers, "Trebuchet MS", sans-serif; color: var(--gold); letter-spacing: .04em;
+      -webkit-text-stroke: 6px var(--ink); paint-order: stroke fill; text-shadow: 4px 4px 0 var(--ink); transform: rotate(-4deg); }
+    #boot .bm { width: min(calc(62 * var(--vw, 1vw)), 320px); height: 14px; margin: 34px auto 10px; border: 3px solid var(--ink); background: #2a2622; transform: skewX(-12deg); box-shadow: 3px 3px 0 var(--ink); }
+    #boot .bm i { display: block; height: 100%; width: 4%; background: var(--gold); transition: width .3s; }
+    #boot small { font: 400 15px Bangers, "Trebuchet MS", sans-serif; letter-spacing: .14em; opacity: .85; }
+  </style>
+  <script type="module" crossorigin src="./assets/main-D5BQ8Nip.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="ui"></div>
+  <noscript>
+    <h1>JetBike Jousting</h1>
+    <p>A physics-based browser game about jousting on jet bikes. Couch the lance, hit the boost and dismount your rival. It plays in the browser on a phone, tablet, Steam Deck or desktop, with touch or a controller, and needs JavaScript on.</p>
+    <p>Designed by <a href="https://n8cox.github.io/">Nathan Cox</a>. <a href="https://github.com/n8cox/jetbike-play#readme">Controls and tester guide</a>.</p>
+    <p>AI agents have a seat of their own: <a href="bots.html">how a bot rides</a>.</p>
+  </noscript>
+  <div id="boot"><div class="bt"><b>JETBIKE<br>JOUSTING</b><div class="bm"><i></i></div><small>LOADING THE LISTS…</small></div></div>
+  <div class="lbox top"></div><div class="lbox bot"></div>
+  <div id="rptag" class="ink">REPLAY<small></small></div><div id="rpflash"></div>
+  <div id="skipfin" class="ink">TAP TO SKIP</div>
+  <div id="herald" class="ink">CHAMPION<small>OF THE LISTS</small></div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# JetBike Jousting
+
+> A physics game about jousting on jet bikes, played in the browser. AI agents have a seat of their own, where the game waits while they think.
+
+- [How a bot rides](https://n8cox.github.io/jetbike-play/bots.html): the calls, the ride plan, and what the game tells you after each pass
+- [The bot's seat](https://n8cox.github.io/jetbike-play/?bot): opens the game ready for an agent. It needs no account, key or server
+- [The game for people](https://n8cox.github.io/jetbike-play/)

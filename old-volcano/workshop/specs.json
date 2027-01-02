@@ -1,0 +1,199 @@
+{
+ "about": "JetBike Jousting's rules for a part made outside the game. These numbers come from the game's own code, so read them fresh rather than from memory.",
+ "units": "metres",
+ "axes": "+y is up, -z is the way the bike rides (forward), x is side to side. Centre the part near 0,0,0.",
+ "triangles": {
+  "budget": 3000,
+  "too_heavy": 400000,
+  "note": "Up to about 3,000 triangles. The game slims a heavier one down to that; past 400,000 it is refused as a sculpt."
+ },
+ "paint": {
+  "one_picture_px": 1024,
+  "several_pictures_px": 512,
+  "note": "Painted colour and clear shapes read best. The game adds its own black ink outline, so don't paint one on."
+ },
+ "files": {
+  "open": [
+   ".glb",
+   ".gltf",
+   ".obj",
+   ".stl",
+   ".fbx"
+  ],
+  "best": ".glb",
+  "most_mb": 60,
+  "send_most_mb": 4,
+  "note": "One self-contained .glb is best: pictures inside it, no Draco, meshopt or KTX2 compression. .gltf must not point at other files."
+ },
+ "fit": "The game turns, sizes and seats every part itself, so close is fine. It never changes the shape beyond slimming it.",
+ "honesty": "Say how it was made: HUMAN MADE (no AI anywhere), HUMAN + AI (a person directed and revised it with AI tools) or AI SLOP (one prompt). A part an AI helped make is never HUMAN MADE.",
+ "slots": {
+  "lance": {
+   "on": "rider",
+   "what": "The whole lance, butt to tip. The point leads (-z). The widest place is the guard, nearer the fist than the tip. The game draws a long plain shaft out so the point lands where hits are scored.",
+   "length_m": 5.12,
+   "tip_ahead_of_fist_m": 4.5,
+   "behind_fist_m": 0.62,
+   "guard_width_m": 0.31
+  },
+  "engine": {
+   "on": "bike",
+   "what": "Sits on the bike's rear deck. The chase camera looks straight at it.",
+   "longest_side_m": 0.62,
+   "worn_at_m": [
+    0,
+    0.74,
+    0.61
+   ]
+  },
+  "thruster": {
+   "on": "bike",
+   "what": "A pod over the bike's two nozzles, mouths facing back (+z) at the chase camera.",
+   "longest_side_m": 0.5,
+   "worn_at_m": [
+    0,
+    0.62,
+    0.81
+   ]
+  },
+  "plating": {
+   "on": "bike",
+   "what": "Armour on the bike. One model; the game can mirror a flank piece to both sides.",
+   "longest_side_m": 0.6,
+   "worn_at_m": [
+    0,
+    0.635,
+    -0.3
+   ]
+  },
+  "bars": {
+   "on": "bike",
+   "what": "The handlebars, where the rider's hands go.",
+   "longest_side_m": 0.95,
+   "worn_at_m": [
+    0,
+    0.99,
+    -0.11
+   ]
+  },
+  "helm": {
+   "on": "rider",
+   "what": "Worn over the rider's head, centred on the head bone.",
+   "longest_side_m": 0.42,
+   "worn_at_m": [
+    0,
+    0.02,
+    0
+   ]
+  },
+  "cuirass": {
+   "on": "rider",
+   "what": "Worn over the rider's chest and back, centred on the chest bone. It leans with the rider.",
+   "longest_side_m": 0.62,
+   "worn_at_m": [
+    0,
+    -0.06,
+    0
+   ]
+  }
+ },
+ "parts": [
+  {
+   "id": "lance",
+   "name": "Lance",
+   "slot": "lance",
+   "kind": "Lance",
+   "brief": "The whole lance, from the butt to the tip. The game draws yours out along its shaft so the point lands where the game scores a hit.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/lances/lance.glb"
+  },
+  {
+   "id": "engine_t2",
+   "name": "Steel engine",
+   "slot": "engine",
+   "kind": "Bike part",
+   "brief": "Sits on the bike's rear deck. The chase camera looks straight at it.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/engine_t2.glb"
+  },
+  {
+   "id": "engine_t3",
+   "name": "Gold engine",
+   "slot": "engine",
+   "kind": "Bike part",
+   "brief": "Sits on the bike's rear deck. The chase camera looks straight at it.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/engine_t3.glb"
+  },
+  {
+   "id": "thruster_t2",
+   "name": "Steel thrusters",
+   "slot": "thruster",
+   "kind": "Bike part",
+   "brief": "A twin pod over the bike's two nozzles. Its mouths face the chase camera.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/thruster_t2.glb"
+  },
+  {
+   "id": "thruster_t3",
+   "name": "Gold thrusters",
+   "slot": "thruster",
+   "kind": "Bike part",
+   "brief": "A twin pod over the bike's two nozzles. Its mouths face the chase camera.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/thruster_t3.glb"
+  },
+  {
+   "id": "plating_t3",
+   "name": "Gold plating",
+   "slot": "plating",
+   "kind": "Bike part",
+   "brief": "Plating that armours the bike.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/plating_t3.glb"
+  },
+  {
+   "id": "bars_t2",
+   "name": "Steel handlebars",
+   "slot": "bars",
+   "kind": "Bike part",
+   "brief": "The handlebars, where the rider's hands go.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/bars_t2.glb"
+  },
+  {
+   "id": "bars_t3",
+   "name": "Gold handlebars",
+   "slot": "bars",
+   "kind": "Bike part",
+   "brief": "The handlebars, where the rider's hands go.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/bars_t3.glb"
+  },
+  {
+   "id": "helm_t2",
+   "name": "Steel helm",
+   "slot": "helm",
+   "kind": "Rider gear",
+   "brief": "Worn over the rider's head.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/helm_t2.glb"
+  },
+  {
+   "id": "helm_t3",
+   "name": "Gold helm",
+   "slot": "helm",
+   "kind": "Rider gear",
+   "brief": "Worn over the rider's head.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/helm_t3.glb"
+  },
+  {
+   "id": "cuirass_t2",
+   "name": "Steel chest plate",
+   "slot": "cuirass",
+   "kind": "Rider gear",
+   "brief": "Worn over the rider's chest and back, leaning with the rider.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/cuirass_t2.glb"
+  },
+  {
+   "id": "cuirass_t3",
+   "name": "Gold chest plate",
+   "slot": "cuirass",
+   "kind": "Rider gear",
+   "brief": "Worn over the rider's chest and back, leaning with the rider.",
+   "model": "https://n8cox.github.io/jetbike-play/assets/gear/cuirass_t3.glb"
+  }
+ ],
+ "put_it_in": "In the game: the Gear Store, MAKE IT YOURS, drop the file. With the JBJ connector: send_part. To preview it beside the game's own: the workshop page."
+}

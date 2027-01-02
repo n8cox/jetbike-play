@@ -1,0 +1,121 @@
+{
+ "pieces": [
+  {
+   "id": "lance",
+   "name": "Lance",
+   "kind": "Lance",
+   "level": "Starter",
+   "model": "assets/lances/lance.glb",
+   "brief": "The whole lance, from the butt to the tip. The game draws yours out along its shaft so the point lands where the game scores a hit.",
+   "tris": 3000
+  },
+  {
+   "id": "engine_t2",
+   "name": "Steel engine",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/engine_t2.glb",
+   "brief": "Sits on the bike's rear deck. The chase camera looks straight at it.",
+   "tris": 3000
+  },
+  {
+   "id": "engine_t3",
+   "name": "Gold engine",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/engine_t3.glb",
+   "brief": "Sits on the bike's rear deck. The chase camera looks straight at it.",
+   "tris": 3000
+  },
+  {
+   "id": "thruster_t2",
+   "name": "Steel thrusters",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/thruster_t2.glb",
+   "brief": "A twin pod over the bike's two nozzles. Its mouths face the chase camera.",
+   "tris": 3000
+  },
+  {
+   "id": "thruster_t3",
+   "name": "Gold thrusters",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/thruster_t3.glb",
+   "brief": "A twin pod over the bike's two nozzles. Its mouths face the chase camera.",
+   "tris": 3000
+  },
+  {
+   "id": "plating_t2",
+   "name": "Steel plating",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/plating_t2.glb",
+   "brief": "Plating that armours the bike.",
+   "tris": 3000
+  },
+  {
+   "id": "plating_t3",
+   "name": "Gold plating",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/plating_t3.glb",
+   "brief": "Plating that armours the bike.",
+   "tris": 3000
+  },
+  {
+   "id": "bars_t2",
+   "name": "Steel handlebars",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/bars_t2.glb",
+   "brief": "The handlebars, where the rider's hands go.",
+   "tris": 3000
+  },
+  {
+   "id": "bars_t3",
+   "name": "Gold handlebars",
+   "kind": "Bike part",
+   "level": "Starter",
+   "model": "assets/gear/bars_t3.glb",
+   "brief": "The handlebars, where the rider's hands go.",
+   "tris": 3000
+  },
+  {
+   "id": "helm_t2",
+   "name": "Steel helm",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/helm_t2.glb",
+   "brief": "Worn over the rider's head.",
+   "tris": 3000
+  },
+  {
+   "id": "helm_t3",
+   "name": "Gold helm",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/helm_t3.glb",
+   "brief": "Worn over the rider's head.",
+   "tris": 3000
+  },
+  {
+   "id": "cuirass_t2",
+   "name": "Steel chest plate",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/cuirass_t2.glb",
+   "brief": "Worn over the rider's chest and back, leaning with the rider.",
+   "tris": 3000
+  },
+  {
+   "id": "cuirass_t3",
+   "name": "Gold chest plate",
+   "kind": "Rider gear",
+   "level": "Intermediate",
+   "model": "assets/gear/cuirass_t3.glb",
+   "brief": "Worn over the rider's chest and back, leaning with the rider.",
+   "tris": 3000
+  }
+ ]
+}

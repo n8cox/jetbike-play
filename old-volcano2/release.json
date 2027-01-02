@@ -1,0 +1,20 @@
+{
+ "game": "JetBike Jousting",
+ "version": "v0.181.949",
+ "commit": "f1e8b72b",
+ "subject": "Merge cauldron slopefix (#177)",
+ "build": 1798599121896,
+ "releases": 181,
+ "builds": 949,
+ "iterations": 1757,
+ "manHours": 454,
+ "sittings": 151,
+ "tokens": {
+  "total": 6225315868,
+  "output": 17771917,
+  "since": "2026-11-14"
+ },
+ "gate": "skipped (--skip-gate)",
+ "released": "2026-12-30T02:52:01Z",
+ "url": "https://n8cox.github.io/jetbike-play/"
+}
