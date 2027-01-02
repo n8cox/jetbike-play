@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-40 -30 80 60" width="160" height="120">
-  <!-- two jousting lances crossed: the icon for a joust (12-26). Long striped shaft with a blunt crown, wide hand guard, grip, butt. Ink under, flat color over -->
+  <!-- two jousting lances crossed: the icon for a joust (12-26, Nathan). Regular version (2027-01-02): same geometry, wooden shaft and steel crown/guard like the lance in game; the candy-cane Christmas version is lances-candy.svg, worn only in the Clean Up Cup window (index.html html.cup-season, game.ts inSeason) -->
   <defs><g id="l" stroke="#0b0806" stroke-width="2.4" stroke-linejoin="round">
-    <path d="M-2.4 24H2.4V33L4 34.5V39H-4V34.5L-2.4 33Z" fill="#fff3d6"/>
-    <path d="M-1.7 -40H1.7L5.4 18H-5.4Z" fill="#fff3d6"/>
-    <path d="M-2.1 -28.5L1.8 -34L2.2 -27L-2.6 -21.5ZM-3.1 -13.5L2.7 -19L3.2 -12L-3.5 -6.5ZM-4.0 1.5L3.7 -4L4.1 3L-4.5 8.5Z" fill="#d3222a" stroke="none"/>
-    <path d="M-3.4 -40.5L-3.4 -45L-1.2 -43L0 -45.5L1.2 -43L3.4 -45V-40.5L2.4 -38H-2.4Z" fill="#ffd34d" stroke-width="2"/>
-    <path d="M-5.1 13H5.1L12 23.5L10.5 27H-10.5L-12 23.5Z" fill="#ffd34d"/>
+    <path d="M-2.4 24H2.4V33L4 34.5V39H-4V34.5L-2.4 33Z" fill="#6e3f1d"/>
+    <path d="M-1.7 -40H1.7L5.4 18H-5.4Z" fill="#9a5a2e"/>
+    <path d="M-3.4 -40.5L-3.4 -45L-1.2 -43L0 -45.5L1.2 -43L3.4 -45V-40.5L2.4 -38H-2.4Z" fill="#b8c4cc" stroke-width="2"/>
+    <path d="M-5.1 13H5.1L12 23.5L10.5 27H-10.5L-12 23.5Z" fill="#b8c4cc"/>
   </g></defs>
   <use xlink:href="#l" href="#l" transform="translate(0 1) rotate(-55) scale(.84) translate(0 3)"/>
   <use xlink:href="#l" href="#l" transform="translate(0 1) rotate(55) scale(.84) translate(0 3)"/>
